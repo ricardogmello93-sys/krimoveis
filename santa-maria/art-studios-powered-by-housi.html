@@ -704,6 +704,57 @@ fbq('track', 'PageView');
 .kv-tw{overflow-x:auto;margin:12px 0 8px;border-radius:16px;border:1px solid var(--kvb,rgba(226,199,126,.3));background:rgba(255,255,255,.03)}.kv-tb{width:100%;border-collapse:collapse;font-size:14px;min-width:460px}.kv-tb th,.kv-tb td{padding:11px 14px;border-bottom:1px solid rgba(255,255,255,.08);text-align:left}.kv-tb tr:last-child td{border-bottom:0}.kv-tb th{font-size:10.5px;letter-spacing:1.5px;text-transform:uppercase;opacity:.65;font-weight:600}.kv-tb td.n,.kv-tb th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}.kv-tb tr.hl td{color:var(--kva,#e2c77e);font-weight:600}.kv-ans{font-size:17px;line-height:1.65;padding:18px 20px;border-radius:16px;background:rgba(255,255,255,.045);border-left:3px solid var(--kva,#e2c77e);margin:8px 0 22px}.kv-mais{display:block;margin:14px 0 0;font-size:14.5px;color:var(--kva,#e2c77e);text-decoration:underline;text-decoration-color:rgba(255,255,255,.3);text-underline-offset:4px}
 @media (max-width:760px){.kv-rks{grid-template-columns:1fr}.kv-cmp{grid-template-columns:1fr}.kv-band{margin:26px 16px 0;padding:20px 16px 18px}.kv-st,.kv-st:has(>div:nth-child(3):last-child){grid-template-columns:1fr 1fr}.kv-st b{font-size:26px}.kv-st span{font-size:12.5px}.kv-f{grid-template-columns:1fr 1fr;gap:8px 10px}.kv-f label{font-size:11.5px}.kv-o b{font-size:21px}.kv-o span{font-size:11.5px}.kv-o>div{padding:12px}.kv-box{padding:18px 15px}}
 </style>
+<style id="kdcss">
+.kd{--a:#e2c77e;--b:rgba(226,199,126,.3);--f:rgba(226,199,126,.09);margin:26px 0 34px;font-family:'DM Sans',system-ui,sans-serif}
+.kd-flow{position:relative;display:grid;gap:0;margin:22px 0 8px;counter-reset:kd}
+.kd-st{position:relative;display:grid;grid-template-columns:54px 1fr;gap:0 16px;padding:0 0 22px}
+.kd-st::before{content:'';position:absolute;left:26px;top:52px;bottom:0;width:2px;background:linear-gradient(180deg,var(--a),rgba(226,199,126,.15))}
+.kd-st:last-child::before{display:none}
+.kd-n{width:54px;height:54px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Cormorant Garamond',Georgia,serif;font-size:26px;color:#0b091c;background:linear-gradient(135deg,#f3eadb,#e2c77e 60%,#c9a84c);box-shadow:0 8px 22px rgba(201,168,76,.25)}
+.kd-st.k .kd-n{background:#14112e;color:var(--a);border:1px solid var(--a)}
+.kd-c{padding:6px 0 0}
+.kd-c h3{margin:0 0 4px;font-family:'Cormorant Garamond',Georgia,serif;font-weight:400;font-size:clamp(22px,2.4vw,26px);line-height:1.15;text-transform:none;letter-spacing:0;color:inherit}
+.kd-c p{margin:0 0 8px;font-size:14.5px;line-height:1.6;opacity:.85}
+.kd-who{display:flex;flex-wrap:wrap;gap:6px}
+.kd-who span{font-size:11.5px;padding:4px 10px;border-radius:100px;border:1px solid var(--b);background:var(--f)}
+.kd-who span.v{border-color:rgba(255,255,255,.18);background:rgba(255,255,255,.04)}
+.kd-chk{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:18px 0 8px}
+.kd-q{padding:18px 18px 14px;border-radius:18px;background:rgba(255,255,255,.035);border:1px solid var(--b)}
+.kd-q h3{display:flex;gap:10px;align-items:flex-start;margin:0 0 8px;font:600 15px/1.4 'DM Sans',sans-serif;text-transform:none;letter-spacing:0;color:inherit}
+.kd-q h3 i{flex:none;width:24px;height:24px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-style:normal;font-size:13px;color:#0b091c;background:#5fd38a}
+.kd-q p{margin:0 0 8px;font-size:13.5px;line-height:1.55;opacity:.82}
+.kd-q .se{margin:0;padding:9px 11px;border-radius:10px;font-size:13px;line-height:1.5;background:var(--f);border-left:2px solid var(--a)}
+.kd-q .se b{color:var(--a)}
+.kd-pap{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:18px 0 8px}
+.kd-pap div{padding:18px 16px;border-radius:18px;background:linear-gradient(160deg,var(--f),rgba(255,255,255,.02));border:1px solid var(--b)}
+.kd-pap b{display:block;margin-bottom:6px;font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:21px;line-height:1.15;color:var(--a)}
+.kd-pap span{display:block;font-size:13.5px;line-height:1.55;opacity:.85}
+.kd-sem{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 0}
+.kd-sem span{display:inline-flex;align-items:center;gap:7px;font-size:12.5px;padding:6px 11px;border-radius:100px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1)}
+.kd-sem i{width:10px;height:10px;border-radius:50%}
+.kd-src{font-size:11.5px;line-height:1.5;opacity:.55;margin:10px 2px 0}
+.kd-band{max-width:1120px;margin:30px auto 0;padding:24px 24px 22px;border-radius:22px;border:1px solid var(--b);background:linear-gradient(150deg,var(--f),rgba(255,255,255,.02))}
+.kd-band .k{display:block;font-size:11px;letter-spacing:2.4px;text-transform:uppercase;color:var(--a);margin-bottom:6px}
+.kd-band h3{margin:0 0 14px;font-family:'Cormorant Garamond',Georgia,serif;font-weight:400;font-size:clamp(24px,2.8vw,32px);line-height:1.15}
+.kd-band h3 em{color:var(--a);font-style:italic}
+.kd-band ul{list-style:none;margin:0 0 16px;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.kd-band li{font-size:14px;line-height:1.5;padding:12px 14px;border-radius:14px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08)}
+.kd-band li b{display:block;color:var(--a);font-weight:600;margin-bottom:2px}
+.kd-ctas{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center}
+.kd-go{display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:100px;font:600 12px 'DM Sans',sans-serif;letter-spacing:1.3px;text-transform:uppercase;text-decoration:none;color:#0b091c;background:linear-gradient(135deg,#f3eadb,#e2c77e 60%,#c9a84c)}
+.kd-ln{font-size:14px;color:var(--a);text-decoration:underline;text-decoration-color:rgba(255,255,255,.3);text-underline-offset:4px}
+@media (max-width:760px){.kd-chk,.kd-pap,.kd-band ul{grid-template-columns:1fr}.kd-st{grid-template-columns:44px 1fr;gap:0 12px}.kd-n{width:44px;height:44px;font-size:21px}.kd-st::before{left:21px;top:44px}.kd-band{margin:24px 16px 0;padding:20px 16px 18px}}
+</style>
+<style id="kpcss">
+.kp-ben{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:20px 0 22px}
+.kp-ben div{padding:16px 16px 14px;border-radius:16px;background:rgba(255,255,255,.04);border:1px solid var(--kpb,rgba(226,199,126,.28))}
+.kp-ben b{display:block;margin-bottom:5px;font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:21px;line-height:1.15;color:var(--kpa,#e2c77e)}
+.kp-ben span{display:block;font-size:14px;line-height:1.55;opacity:.85}
+.kp-ben small{display:block;margin-top:6px;font-size:11px;letter-spacing:1.4px;text-transform:uppercase;opacity:.55}
+.kp-lit{--kpa:#a9dde3;--kpb:rgba(169,221,227,.3)}
+.kp-mais{font-size:14px;line-height:1.6;opacity:.8;margin:0 0 18px}
+@media (max-width:760px){.kp-ben{grid-template-columns:1fr}}
+</style>
 <style id="krsanta">
 .kr-pm{display:inline-flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:5px;margin-left:18px;padding:2px 0 2px 18px;border-left:1px solid rgba(201,168,76,.34);line-height:1;flex:none}
 .kr-pm small{font:500 8.5px/1 'DM Sans',system-ui,sans-serif;letter-spacing:2.2px;text-transform:uppercase;color:#d8cba6;opacity:.85}
@@ -732,7 +783,7 @@ fbq('track', 'PageView');
 <div class="smbar" id="smBar" aria-hidden="true"></div>
 
 <nav class="sm-nav" id="smNav">
-  <a href="../index.html" class="kr-lg sm-brand" aria-label="Kamila &amp; Ricardo · início"><img src="../images/logo-kr.svg" alt="KR · Kamila &amp; Ricardo" width="66" height="34"><span class="kr-sub">Corretores de Imóveis</span></a><span class="kr-pm"><small>Parceiros</small><img src="../images/logo-santa-branca.webp" alt="Santa Imóveis" width="64" height="27"></span>
+  <a href="../index.html" class="kr-lg sm-brand" aria-label="KR Corretores de Imóveis · início"><img src="../images/logo-kr.svg" alt="KR Corretores de Imóveis" width="66" height="34"><span class="kr-sub">Corretores de Imóveis</span></a><span class="kr-pm"><small>Parceiros</small><img src="../images/logo-santa-branca.webp" alt="Santa Imóveis" width="64" height="27"></span>
   <div class="sm-sp"></div>
   <div class="sm-reg"><a href="./" class="on">Santa Maria</a><a href="../litoral-sc/" class="sc"><i></i>Litoral SC</a></div>
 </nav>
@@ -759,7 +810,7 @@ fbq('track', 'PageView');
 </div>
 <div class="vm-lb" id="vmLb"><img alt=""></div>
 <footer class="foot">
-  <div class="foot-brand">Kamila &amp; Ricardo</div>
+  <div class="foot-brand">KR Corretores de Imóveis</div>
   <div class="foot-sub">Corretores de imóveis em Santa Maria, RS</div>
   <div class="kr-pf"><small>Parceiros</small><img src="../images/logo-santa-branca.webp" alt="Santa Imóveis" width="108" height="46" loading="lazy"></div>
   <div class="foot-links"><a href="../index.html">Início</a><a href="./">Santa Maria</a><a href="../mcmv-santa-maria.html">Minha Casa Minha Vida</a><a href="../financiamento-santa-maria.html">Financiamento e FGTS</a><a href="../imoveis-na-planta-santa-maria.html">Imóveis na planta</a><a href="../investir-em-imoveis-santa-maria.html">Investir em Santa Maria</a><a href="../comprar-imovel-santa-maria-morando-fora.html">Comprar morando em outra cidade</a><a href="../imoveis-centro-santa-maria.html">Imóveis no Centro</a><a href="../imoveis-camobi-santa-maria.html">Imóveis em Camobi</a><a href="../documentos-financiar-imovel-santa-maria.html">Documentos para financiar</a><a href="../aluguel-ou-financiamento-santa-maria.html">Aluguel ou financiamento</a><a href="../vender-imovel-santa-maria.html">Vender seu imóvel</a><a href="../apartamento-1-dormitorio-camobi-santa-maria.html">Apartamento 1 dormitório em Camobi</a><a href="../apartamento-1-dormitorio-centro-santa-maria.html">1 dormitório no Centro, perto da UFN</a><a href="../studio-kitnet-santa-maria.html">Studio e kitnet</a><a href="../apartamento-2-dormitorios-santa-maria.html">Apartamento 2 dormitórios</a><a href="../apartamento-3-dormitorios-santa-maria.html">Apartamento 3 dormitórios</a><a href="../terreno-lote-santa-maria.html">Terrenos e lotes</a><a href="../sobre.html">Sobre nós</a><a href="../litoral-sc/">Litoral SC</a></div>
