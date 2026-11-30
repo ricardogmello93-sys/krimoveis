@@ -690,6 +690,18 @@ fbq('track', 'PageView');
 .kp-mais{font-size:14px;line-height:1.6;opacity:.8;margin:0 0 18px}
 @media (max-width:760px){.kp-ben{grid-template-columns:1fr}}
 </style>
+<style id="kgcss">
+.kg-m{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:26px}
+.kg-m a{display:flex;flex-direction:column;gap:10px;padding:22px 20px 20px;border-radius:20px;text-decoration:none;color:inherit;background:linear-gradient(160deg,var(--kgf,rgba(226,199,126,.1)),rgba(255,255,255,.02));border:1px solid var(--kgb,rgba(226,199,126,.3));transition:transform .3s,border-color .3s}
+.kg-m a:hover{transform:translateY(-3px);border-color:var(--kga,#e2c77e)}
+.kg-m small{font-size:10.5px;letter-spacing:2.2px;text-transform:uppercase;color:var(--kga,#e2c77e)}
+.kg-m strong{font-family:'Cormorant Garamond',Georgia,serif;font-weight:400;font-size:25px;line-height:1.15}
+.kg-m span{font-size:14px;line-height:1.55;opacity:.82;flex:1}
+.kg-m u{font-size:13px;color:var(--kga,#e2c77e);text-decoration-color:rgba(255,255,255,.3);text-underline-offset:4px}
+.kg-lit{--kga:#a9dde3;--kgb:rgba(169,221,227,.3);--kgf:rgba(121,194,205,.1)}
+@media (max-width:1000px){.kg-m{grid-template-columns:1fr 1fr}}
+@media (max-width:620px){.kg-m{grid-template-columns:1fr}}
+</style>
 <style id="krsanta">
 .kr-pm{display:inline-flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:5px;margin-left:18px;padding:2px 0 2px 18px;border-left:1px solid rgba(201,168,76,.34);line-height:1;flex:none}
 .kr-pm small{font:500 8.5px/1 'DM Sans',system-ui,sans-serif;letter-spacing:2.2px;text-transform:uppercase;color:#d8cba6;opacity:.85}
@@ -760,7 +772,7 @@ fbq('track', 'PageView');
   <div class="hb-hero-in">
     <span class="lt-tag rv">Litoral de Santa Catarina</span>
     <h1 class="lt-h1 rv d1">Imóveis em <em>Itapema</em><br>e <em>Porto Belo</em></h1>
-    <p class="hb-lead rv d2">O litoral mais valorizado do Brasil, com quem acompanha você do primeiro contato às chaves, mesmo morando em outro estado.</p>
+    <p class="hb-lead rv d2">O seu lugar no mar, para aproveitar com a família e ver o patrimônio crescer, com quem acompanha você do primeiro contato às chaves, mesmo morando em outro estado.</p>
     <div class="hb-ctas rv d3">
       <a href="https://wa.me/5555999147822?text=Ol%C3%A1%20Ricardo!%20Vim%20pelo%20site%20e%20quero%20conhecer%20im%C3%B3veis%20em%20Itapema%20e%20Porto%20Belo." target="_blank" rel="noopener" class="lt-btn lt-btn-gold" data-corretor="Ricardo" data-origem="litoral_hub_hero"><span class="lt-dot"></span>Falar com Ricardo Mello</a>
       <a href="#empreendimentos" class="lt-btn lt-btn-ghost">Ver empreendimentos</a>
@@ -811,12 +823,19 @@ fbq('track', 'PageView');
 
 <section class="em-sec" id="empreendimentos">
   <span class="lt-tag rv">Empreendimentos em destaque</span>
-  <h2 class="lt-h2 rv d1">Escolha o seu <em>no litoral</em></h2>
+  <h2 class="lt-h2 rv d1">O seu lugar no mar, <em>do lançamento ao pronto</em></h2>
   <p class="lt-sub rv d2">Do pronto para morar ao lançamento. Toque para ver fotos, ficha, andamento da obra e a maquete em 3D.</p>
   <div class="em-3d rv"><a href="vivapark-porto-belo.html" data-origem="litoral_hub_3d_vivapark"><img src="../images/vivapark/vertice-lago-md.webp" srcset="../images/vivapark/vertice-lago-md.webp 900w, ../images/vivapark/vertice-lago.webp 1800w" sizes="(max-width: 760px) 100vw, 620px" alt="Vivapark · Porto Belo" loading="lazy"><div><strong>Vivapark · Porto Belo</strong><p>O primeiro bairro parque do Brasil, com lago, escola, PSG Academy e o Vision Home Club.</p><span>Ver empreendimento <b aria-hidden="true">→</b></span></div></a><a href="zah-empreendimentos.html" data-origem="litoral_hub_3d_zah"><img src="../images/zah/tenet2-2-md.webp" srcset="../images/zah/tenet2-2-md.webp 900w, ../images/zah/tenet2-2.webp 1800w" sizes="(max-width: 760px) 100vw, 620px" alt="ZAH Empreendimentos" loading="lazy"><div><strong>ZAH Empreendimentos</strong><p>Arte, natureza e bem-estar à beira-mar: do pronto para morar ao lançamento.</p><span>Ver empreendimento <b aria-hidden="true">→</b></span></div></a></div>
   <div class="em-bar rv"><div class="em-filt"><button type="button" data-f="todos" class="on">Todos</button><button type="button" data-f="pronto">Pronto para morar</button><button type="button" data-f="obra">Em obras</button><button type="button" data-f="lanc">Lançamento</button></div><div class="em-arr"><button type="button" data-d="-1" aria-label="Anteriores">←</button><button type="button" data-d="1" aria-label="Próximos">→</button></div></div>
   <div class="em-row" id="emRow"><a class="em-card" data-s="lanc" href="vivapark-porto-belo.html#vision" data-origem="litoral_hub_vision"><div class="em-ph"><img src="../images/vivapark/vision-piscina-md.webp" srcset="../images/vivapark/vision-piscina-md.webp 900w, ../images/vivapark/vision-piscina.webp 1800w" sizes="300px" alt="Vision Home Club" loading="lazy"><span class="em-st lanc">Lançamento</span></div><div class="em-b"><small>Vokkan · Grupo N1</small><strong>Vision Home Club</strong><em>Vivapark · Porto Belo</em><div class="em-sp"><span>103 a 180 m²</span><span>2 a 4 quartos</span><span>5.800 m² de lazer</span></div><span class="em-go">Ver empreendimento →</span></div></a><a class="em-card" data-s="pronto" href="canvas-zah-itapema.html" data-origem="litoral_hub_canvas"><div class="em-ph"><img src="../images/zah/canvas-1-md.webp" srcset="../images/zah/canvas-1-md.webp 900w, ../images/zah/canvas-1.webp 1800w" sizes="300px" alt="Canvas" loading="lazy"><span class="em-st pronto">Pronto para morar</span></div><div class="em-b"><small>ZAH</small><strong>Canvas</strong><em>Meia Praia · Itapema</em><div class="em-sp"><span>179 a 188 m²</span><span>4 suítes</span><span>Quadra do mar</span></div><span class="em-go">Ver empreendimento →</span></div></a><a class="em-card" data-s="lanc" href="tenet-fase-2-zah-itapema.html" data-origem="litoral_hub_tenet2"><div class="em-ph"><img src="../images/zah/tenet2-1-md.webp" srcset="../images/zah/tenet2-1-md.webp 900w, ../images/zah/tenet2-1.webp 1800w" sizes="300px" alt="Tenet · Fase 2" loading="lazy"><span class="em-st lanc">Lançamento</span></div><div class="em-b"><small>ZAH</small><strong>Tenet · Fase 2</strong><em>Tabuleiro das Oliveiras · Itapema</em><div class="em-sp"><span>40 a 144 m²</span><span>36 pavimentos</span><span>Parque de 12 mil m²</span></div><span class="em-go">Ver empreendimento →</span></div></a><a class="em-card" data-s="obra" href="amrita-zah-porto-belo.html" data-origem="litoral_hub_amrita"><div class="em-ph"><img src="../images/zah/amrita-2-md.webp" srcset="../images/zah/amrita-2-md.webp 900w, ../images/zah/amrita-2.webp 1800w" sizes="300px" alt="Amrita" loading="lazy"><span class="em-st obra">Em obras</span></div><div class="em-b"><small>ZAH</small><strong>Amrita</strong><em>Perequê · Porto Belo</em><div class="em-sp"><span>125 a 144 m²</span><span>3 suítes</span><span>Frente mar</span></div><span class="em-go">Ver empreendimento →</span></div></a><a class="em-card" data-s="lanc" href="veda-zah-itapema.html" data-origem="litoral_hub_veda"><div class="em-ph"><img src="../images/zah/veda-1-md.webp" srcset="../images/zah/veda-1-md.webp 900w, ../images/zah/veda-1.webp 1800w" sizes="300px" alt="Vedá" loading="lazy"><span class="em-st lanc">Lançamento</span></div><div class="em-b"><small>ZAH</small><strong>Vedá</strong><em>Canto da Praia · Itapema</em><div class="em-sp"><span>187 a 580 m²</span><span>3 a 5 suítes</span><span>Coberturas frente mar</span></div><span class="em-go">Ver empreendimento →</span></div></a><a class="em-card" data-s="lanc" href="tekoa-zah-itapema.html" data-origem="litoral_hub_tekoa"><div class="em-ph"><img src="../images/zah/tekoa-1-md.webp" srcset="../images/zah/tekoa-1-md.webp 900w, ../images/zah/tekoa-1.webp 1800w" sizes="300px" alt="Tekoā" loading="lazy"><span class="em-st lanc">Lançamento</span></div><div class="em-b"><small>ZAH</small><strong>Tekoā</strong><em>Ilhota · Itapema</em><div class="em-sp"><span>Offices de 25 a 168 m²</span><span>Torre residencial</span><span>Gestão de locação</span></div><span class="em-go">Ver empreendimento →</span></div></a><a class="em-card" data-s="lanc" href="amazonia-zah-porto-belo.html" data-origem="litoral_hub_amazonia"><div class="em-ph"><img src="../images/zah/amazonia-1-md.webp" srcset="../images/zah/amazonia-1-md.webp 900w, ../images/zah/amazonia-1.webp 1800w" sizes="300px" alt="Amazônia" loading="lazy"><span class="em-st lanc">Lançamento</span></div><div class="em-b"><small>ZAH</small><strong>Amazônia</strong><em>Frente mar · Porto Belo</em><div class="em-sp"><span>Boutique</span><span>WELL e LEED Platinum</span><span>Poucas unidades</span></div><span class="em-go">Ver empreendimento →</span></div></a></div>
 </section>
+
+<!--kg:sec--><section class="hb-sec" id="ganho">
+  <span class="lt-tag rv">O que muda para você</span>
+  <h2 class="lt-h2 rv d1">Cada um vem ao mar por um motivo. <em>Veja o que você leva.</em></h2>
+  <div class="kg-m kg-lit"><a class="rv" href="apartamento-frente-mar-itapema.html"><small>Segunda casa</small><strong>Os verões no seu lugar</strong><span>As férias com a família num endereço seu, sem hotel, sem reserva e sem depender de temporada.</span><u>Ver frente mar →</u></a><a class="rv" href="imoveis-itapema.html"><small>Morar no mar</small><strong>Qualidade de vida todo dia</strong><span>Mar calmo de enseada, orla urbanizada e uma cidade estruturada, para morar ou se aposentar bem.</span><u>Conhecer Itapema →</u></a><a class="rv" href="investir-em-itapema-porto-belo.html"><small>Quem investe</small><strong>Patrimônio que cresce</strong><span>O m² de Itapema subiu 108% em 5 anos (FipeZAP), e o imóvel ainda pode render na temporada.</span><u>Ver os números →</u></a><a class="rv" href="comprar-imovel-litoral-sc-outro-estado.html"><small>Quem mora longe</small><strong>Compra sem sair de casa</strong><span>Seleção por vídeo, visita num fim de semana quando quiser e o contrato conferido com olhar de advogado.</span><u>Ver como funciona →</u></a></div>
+</section><!--/kg:sec-->
+
 
 <section class="hb-sec">
   <div class="hb-intro">
@@ -841,7 +860,7 @@ fbq('track', 'PageView');
 <section class="hb-sec" id="mapa" style="padding-top:40px">
   <div class="hb-head">
     <span class="lt-tag rv">Guia da região</span>
-    <h2 class="lt-h2 rv d1">Itapema e Porto Belo, <em>bairro a bairro</em></h2>
+    <h2 class="lt-h2 rv d1">O bairro certo <em>para o seu jeito de viver o mar</em></h2>
     <p class="lt-sub rv d2">Toque nos números para conhecer cada bairro. Os contornos são os limites reais.</p>
   </div>
   <div class="lm-wrap">
@@ -933,7 +952,7 @@ fbq('track', 'PageView');
 <section class="hb-sec" style="padding-top:40px">
   <div class="hb-head">
     <span class="lt-tag rv">O que você encontra</span>
-    <h2 class="lt-h2 rv d1">Três caminhos <em>no litoral</em></h2>
+    <h2 class="lt-h2 rv d1">Três jeitos de ter <em>o seu lugar no mar</em></h2>
   </div>
   <div class="hb-products">
     <a class="hb-prod rv" href="lancamentos-itapema-porto-belo.html"><img src="../images/litoral/itapema-praia-reflexo.webp" srcset="../images/litoral/itapema-praia-reflexo-md.webp 900w, ../images/litoral/itapema-praia-reflexo.webp 1800w" sizes="(max-width: 1000px) 100vw, 400px" alt="Prédios de Itapema refletidos na areia" class="" loading="lazy" decoding="async"><div><span>Na planta</span><h3>Lançamentos</h3><p>Preço de lançamento e pagamento direto com a construtora durante a obra.</p><em>Ver guia →</em></div></a>
@@ -967,7 +986,7 @@ fbq('track', 'PageView');
 
 <section class="hb-sec" style="padding-top:20px">
   <a class="hb-simband rv" href="simulador-imovel-na-planta.html">
-    <div><span class="lt-tag">Simulador gratuito</span><h2 class="lt-h2">Simule o fluxo <em>na planta</em></h2><p class="lt-sub">Entrada, reforços, chaves e parcelas direto com a construtora. Mude os valores e veja na hora quanto fica cada parte.</p></div>
+    <div><span class="lt-tag">Simulador gratuito</span><h2 class="lt-h2">Veja quanto fica cada parcela <em>antes de decidir</em></h2><p class="lt-sub">Entrada, reforços, chaves e parcelas direto com a construtora. Mude os valores e veja na hora quanto fica cada parte.</p></div>
     <span class="lt-btn lt-btn-gold">Abrir o simulador →</span>
   </a>
 </section>
