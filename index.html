@@ -412,6 +412,15 @@ fbq('track', 'PageView');
 .g-pm{margin-left:0;gap:3px;padding-left:11px}.g-pm small{font-size:8px;letter-spacing:1.8px}.g-pm img{height:22px}}
 </style>
 <script id="krsanta-js">addEventListener('DOMContentLoaded',function(){var p=document.querySelector('.kr-pm');if(!p)return;var n=p.parentNode;function f(){p.classList.add('ok');p.classList.remove('off');if(n.scrollWidth>n.clientWidth+1){p.classList.remove('ok');p.classList.add('off');}}f();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(f);addEventListener('load',f);setTimeout(f,1500);addEventListener('resize',f);});</script>
+<style id="kghcss">
+.g-trust{margin:10px auto 0;max-width:760px;font-size:13.5px;line-height:1.5;color:var(--champ,#efe6d2);opacity:.85}
+.g-trust i{font-style:normal;color:var(--gold2,#e2c77e);margin:0 6px}
+.g-who{display:block;margin-top:10px;font-style:normal;font-size:12.5px;letter-spacing:.4px;opacity:.75}
+.g-mini{display:none;font-size:13.5px;line-height:1.35;color:var(--champ,#efe6d2);margin-top:6px;opacity:.9}
+@media (min-width:761px){.g-tap{display:none!important}}
+@media (max-width:1180px){.g-mini{display:block}}
+@media (max-width:760px){.g-trust{font-size:12px;margin-top:8px}.g-trust i{display:none}.g-trust span{display:inline-block;margin:0 6px}.g-mini{font-size:12.5px;margin-top:6px}.g-who{display:none}.g-tap{font-size:11px!important;letter-spacing:.8px!important}}
+</style>
 </head>
 <body>
 <div class="g">
@@ -426,7 +435,8 @@ fbq('track', 'PageView');
 
   <div class="g-head">
     <span class="g-tag">Corretores de imóveis</span>
-    <h1>Imóveis em <em class="e-sm">Santa Maria</em> e no <em class="e-sc">litoral de SC</em></h1>
+    <h1>Seu imóvel em <em class="e-sm">Santa Maria</em> ou no <em class="e-sc">litoral de SC</em></h1>
+    <p class="g-trust"><span>A gente cuida de tudo até a chave na mão</span><i>·</i><span>Avaliação gratuita</span><i>·</i><span>Atendimento pelo WhatsApp, de onde você estiver</span></p>
     <p class="g-hint"><i></i><span>Escolha onde você quer seu imóvel</span></p>
   </div>
 
@@ -451,17 +461,19 @@ fbq('track', 'PageView');
     <a class="g-info g-info-sc" href="litoral-sc/" data-r="sc" data-label="Litoral de SC" tabindex="-1">
       <span class="g-kick">Santa Catarina</span>
       <strong>Itapema e<br>Porto Belo</strong>
-      <p>Lançamentos na planta, frente mar e alto padrão, com atendimento para quem mora em outro estado.</p>
-      <span class="g-go">Entrar com o Ricardo <i>→</i></span>
+      <span class="g-mini">O seu lugar no mar</span>
+      <p>O seu lugar no mar, para aproveitar com a família e ver o patrimônio crescer. Você compra de onde estiver.</p>
+      <span class="g-go">Ver imóveis no litoral <i>→</i></span><em class="g-who">Atendimento com o Ricardo</em>
     </a>
     <a class="g-info g-info-sm" href="santa-maria/" data-r="sm" data-label="Santa Maria" tabindex="-1">
       <span class="g-kick">Rio Grande do Sul</span>
       <strong>Santa Maria</strong>
-      <p>Primeiro imóvel, financiamento com MCMV e FGTS, lançamentos e investimento perto das universidades.</p>
-      <span class="g-go">Entrar com a Kamila <i>→</i></span>
+      <span class="g-mini">Sair do aluguel ou investir</span>
+      <p>Saia do aluguel, conquiste o imóvel da família ou faça o seu dinheiro render.</p>
+      <span class="g-go">Ver imóveis em Santa Maria <i>→</i></span><em class="g-who">Atendimento com a Kamila</em>
     </a>
-    <a class="g-tap g-tap-sc" href="litoral-sc/" data-r="sc" data-label="Litoral de SC" tabindex="-1"><span class="g-ripple"></span><span class="t-click">Clique para entrar</span><span class="t-touch">Toque para entrar</span></a>
-    <a class="g-tap g-tap-sm" href="santa-maria/" data-r="sm" data-label="Santa Maria" tabindex="-1"><span class="g-ripple"></span><span class="t-click">Clique para entrar</span><span class="t-touch">Toque para entrar</span></a>
+    <a class="g-tap g-tap-sc" href="litoral-sc/" data-r="sc" data-label="Litoral de SC" tabindex="-1"><span class="g-ripple"></span><span>Ver o litoral</span></a>
+    <a class="g-tap g-tap-sm" href="santa-maria/" data-r="sm" data-label="Santa Maria" tabindex="-1"><span class="g-ripple"></span><span>Ver Santa Maria</span></a>
     <a class="g-story" href="sobre.html" aria-label="Conheça nossa história">
       <svg viewBox="0 0 100 100" aria-hidden="true"><defs><path id="ring" d="M50 50 m-37 0 a37 37 0 1 1 74 0 a37 37 0 1 1 -74 0"/></defs><text textLength="226" lengthAdjust="spacing"><textPath href="#ring" textLength="226" lengthAdjust="spacing">CONHEÇA NOSSA HISTÓRIA · </textPath></text></svg>
       <b>Quem<br>somos</b>
@@ -471,8 +483,8 @@ fbq('track', 'PageView');
   <footer class="g-foot">
     <span>KR Corretores de Imóveis · Kamila Xavier e Ricardo Mello &nbsp;·&nbsp; (55) 99914-7822 &nbsp;·&nbsp; Santa Maria, RS<br>Ricardo Mello · CRECI/RS 082996 &nbsp;·&nbsp; Kamila Xavier · CRECI/RS 78710</span>
     <div class="g-wa"><em>Prefere falar agora?</em>
-      <a href="https://wa.me/5555999147822?text=Ol%C3%A1%20Ricardo!%20Vim%20pelo%20site%20de%20voc%C3%AAs%20e%20quero%20falar%20sobre%20im%C3%B3veis." target="_blank" rel="noopener" data-corretor="Ricardo" data-origem="inicio_rodape"><i></i>Ricardo</a>
-      <a href="https://wa.me/5555991346393?text=Ol%C3%A1%20Kamila!%20Vim%20pelo%20site%20de%20voc%C3%AAs%20e%20quero%20falar%20sobre%20im%C3%B3veis." target="_blank" rel="noopener" data-corretor="Kamila" data-origem="inicio_rodape"><i></i>Kamila</a>
+      <a href="https://wa.me/5555999147822?text=Ol%C3%A1%20Ricardo!%20Vim%20pelo%20site%20de%20voc%C3%AAs%20e%20quero%20falar%20sobre%20im%C3%B3veis." target="_blank" rel="noopener" data-corretor="Ricardo" data-origem="inicio_rodape"><i></i>Ricardo · litoral</a>
+      <a href="https://wa.me/5555991346393?text=Ol%C3%A1%20Kamila!%20Vim%20pelo%20site%20de%20voc%C3%AAs%20e%20quero%20falar%20sobre%20im%C3%B3veis." target="_blank" rel="noopener" data-corretor="Kamila" data-origem="inicio_rodape"><i></i>Kamila · Santa Maria</a>
     </div>
   </footer>
 </div>
