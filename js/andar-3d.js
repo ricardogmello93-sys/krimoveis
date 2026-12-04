@@ -5,7 +5,7 @@
 // situação de venda (regra: tabela não entra no site).
 import * as THREE from 'https://cdn.jsdelivr.net/npm/three@0.160.0/+esm';
 import { OrbitControls } from 'https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/controls/OrbitControls.js/+esm';
-import { luz } from './kr-luz.js?v=1';
+import { luz } from './kr-luz.js?v=2';
 import { mergeGeometries } from 'https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/utils/BufferGeometryUtils.js/+esm';
 
 const WH = 1.5; // paredes cortadas a 1,5 m (como planta 3D: dá para ver dentro dos cômodos)

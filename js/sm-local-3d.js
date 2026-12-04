@@ -3,7 +3,7 @@
 // com fachada desenhada a partir das fotos. Escala real (1 unidade = 10 m). Dados: js/sm-local/<id>.json (C:/kr-cut/sm3d/local.mjs).
 import * as THREE from 'https://cdn.jsdelivr.net/npm/three@0.160.0/+esm';
 import { OrbitControls } from 'https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/controls/OrbitControls.js/+esm';
-import { luz } from './kr-luz.js?v=1';
+import { luz } from './kr-luz.js?v=2';
 
 const U = 10, FHM = 3.0, FH = FHM / U; // 1 unidade = 10 m; andar = 3 m
 const ST = { pronto: 0x5fd38a, obra: 0x79c2cd, lanc: 0xe2c77e };
