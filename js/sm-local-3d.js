@@ -3,6 +3,7 @@
 // com fachada desenhada a partir das fotos. Escala real (1 unidade = 10 m). Dados: js/sm-local/<id>.json (C:/kr-cut/sm3d/local.mjs).
 import * as THREE from 'https://cdn.jsdelivr.net/npm/three@0.160.0/+esm';
 import { OrbitControls } from 'https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/controls/OrbitControls.js/+esm';
+import { luz } from './kr-luz.js?v=1';
 
 const U = 10, FHM = 3.0, FH = FHM / U; // 1 unidade = 10 m; andar = 3 m
 const ST = { pronto: 0x5fd38a, obra: 0x79c2cd, lanc: 0xe2c77e };
@@ -80,11 +81,13 @@ async function towers(group, tws, f, id, col, pool) {
   for (const t of tws) {
     const fo = Object.assign({}, f, { fl: t.fl || f.fl }), cw = Math.max(2, Math.round(t.w / 5)), cd = Math.max(2, Math.round(t.d / 5));
     const fa = faceSvg(fo, cw, false, false, r), fs = faceSvg(fo, cd, true, false, r), la = faceSvg(fo, cw, false, true, r), ls = faceSvg(fo, cd, true, true, r);
-    const [ta, ts, tla, tls] = await Promise.all([svgTex(fa.svg), svgTex(fs.svg), svgTex(la.svg), svgTex(ls.svg)]);
+    // máscara do vidro: as mesmas janelas do desenho da fachada, todas marcadas (o vidro fica liso e reflete o céu; a parede segue fosca)
+    const r0 = () => 0, va = faceSvg(fo, cw, false, true, r0), vs = faceSvg(fo, cd, true, true, r0);
+    const [ta, ts, tla, tls, tva, tvs] = await Promise.all([svgTex(fa.svg), svgTex(fs.svg), svgTex(la.svg), svgTex(ls.svg), svgTex(va.svg), svgTex(vs.svg)]);
     const h = fo.fl * FH, w = t.w / U, d = t.d / U;
-    const mk = (map, em) => new THREE.MeshStandardMaterial({ map, emissiveMap: em, emissive: 0xffffff, emissiveIntensity: 0, roughness: 0.55, metalness: 0.05 });
+    const mk = (map, em, vm) => { const m = new THREE.MeshStandardMaterial({ map, emissiveMap: em, emissive: 0xffffff, emissiveIntensity: 0, roughness: 0.6, metalness: 0.02 }); if (vm) { m.userData.vm = vm; m.onBeforeCompile = (sh) => { sh.uniforms.uVid = { value: vm }; sh.fragmentShader = 'uniform sampler2D uVid;\n' + sh.fragmentShader.replace('#include <metalnessmap_fragment>', '#include <metalnessmap_fragment>\n float kVd = texture2D(uVid, vMapUv).r; roughnessFactor = mix(roughnessFactor, 0.07, kVd); metalnessFactor = mix(metalnessFactor, 0.45, kVd);'); }; } return m; };
     const roofM = new THREE.MeshStandardMaterial({ color: new THREE.Color(f.crown || '#7a7680'), roughness: 0.8 });
-    const mats = [mk(ts, tls), mk(ts, tls), roofM, roofM, mk(ta, tla), mk(ta, tla)];
+    const mats = [mk(ts, tls, tvs), mk(ts, tls, tvs), roofM, roofM, mk(ta, tla, tva), mk(ta, tla, tva)];
     const geo = new THREE.BoxGeometry(w, h, d); geo.translate(0, h / 2, 0);
     const m = new THREE.Mesh(geo, mats); m.castShadow = true; m.receiveShadow = true;
     const pv = new THREE.Group(); pv.position.set(t.x / U, 0, t.z / U); pv.rotation.y = -t.a; pv.add(m); group.add(pv);
@@ -332,6 +335,9 @@ export async function init(stage, o) {
   const H0 = home(), HR = AND ? home(true) : H0; controls.target.copy(H0.tg); camera.position.copy(H0.tg).add(H0.p.clone().sub(H0.tg).multiplyScalar(2.2).setY(H0.p.y * 2.6));
   controls.maxDistance = Math.min(RG * 1.15, Math.max(40, Math.max(H0.p.distanceTo(H0.tg), HR.p.distanceTo(HR.tg)) * 1.6));
 
+  // luz comum das maquetes: reflexo do céu, vidro, grão, sombra de contato, Dia/Noite e brilho (só computador, só à noite)
+  const under0 = under.material.color.clone(), underN = new THREE.Color(0x0c1426);
+  const L = luz({ renderer, scene, camera, stage, sky, skyU, m: 1 / U, chao: 0, pos: 'top:12px;right:12px', onNoite: (t) => { under.material.color.copy(under0).lerp(underN, t); dirty = true; } });
   let t0 = null, alive = true, visible = true, raf = 0;
   const io = new IntersectionObserver((es) => { visible = es[0].isIntersecting; }); io.observe(stage);
   const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2), clock = new THREE.Clock();
@@ -343,13 +349,14 @@ export async function init(stage, o) {
     // andares: depois que o prédio sobe, a faixa percorre os andares uma vez (mostra que dá para escolher) e pulsa no andar aceso
     if (AND && t0 && !AND.done) { const s = (now - t0 - 3300) / 1900; if (s >= 1) { AND.done = true; if (!AND.hov && !AND.picked) setBand(0); } else if (s > 0) { const k = Math.round(A.de + s * (A.ate - A.de)); if (k !== AND.k && !AND.hov) setBand(k); } }
     if (AND) AND.bm.opacity = AND.k ? 0.34 + 0.16 * Math.sin(now / 240) : 0;
-    const anim = (t0 && now - t0 < 4200) || fly || (sway && t0) || pathMesh.visible || Math.abs(zq) > 1e-4 || (AND && (AND.k || (t0 && !AND.done)));
+    const anim = (t0 && now - t0 < 4200) || fly || (sway && t0) || pathMesh.visible || Math.abs(zq) > 1e-4 || (AND && (AND.k || (t0 && !AND.done))) || L.ativo();
     if (!anim && !dirty) { controls.update(); if (!dirty) return; }
     dirty = false;
     // sobe andar por andar e as janelas acendem
     const k = t0 ? Math.max(0, Math.min(1, (now - t0 - 900) / 1800)) : 0, e = 1 - Math.pow(1 - k, 3), lk = t0 ? Math.max(0, Math.min(1, (now - t0 - 2600) / 1200)) : 0;
-    emp.children.forEach((ch) => { if (ch.userData.m) { ch.scale.y = Math.max(0.001, e); ch.userData.mats.forEach((m) => { if (m.emissiveMap) m.emissiveIntensity = 0.9 * lk; }); } });
-    oth.children.forEach((g) => g.children.forEach((ch) => { if (ch.userData.mats) ch.userData.mats.forEach((m) => { if (m.emissiveMap) m.emissiveIntensity = 0.9 * lk; }); }));
+    const lkn = 0.9 * lk * (1 + 1.1 * L.n()); // à noite as janelas acesas brilham mais
+    emp.children.forEach((ch) => { if (ch.userData.m) { ch.scale.y = Math.max(0.001, e); ch.userData.mats.forEach((m) => { if (m.emissiveMap) m.emissiveIntensity = lkn; }); } });
+    oth.children.forEach((g) => g.children.forEach((ch) => { if (ch.userData.mats) ch.userData.mats.forEach((m) => { if (m.emissiveMap) m.emissiveIntensity = lkn; }); }));
     beam.visible = e > 0.95; ring.material.opacity = 0.5 + 0.35 * Math.sin(now / 500);
     if (fly) { const kk = Math.min(1, (now - fly.t0) / fly.d), ee = ease(kk); camera.position.lerpVectors(fly.p0, fly.p1, ee); controls.target.lerpVectors(fly.q0, fly.q1, ee); if (kk >= 1) { fly = null; swayBase = null; } }
     else if (sway && t0) { if (!swayBase) { swayBase = camera.position.clone().sub(controls.target); swayT0 = now; } camera.position.copy(swayBase).applyAxisAngle(UP, 0.22 * Math.sin((now - swayT0) / 5200)).add(controls.target); }
@@ -358,7 +365,7 @@ export async function init(stage, o) {
     const cd = camera.position.distanceTo(tt); scene.fog.near = cd + 25; scene.fog.far = cd + 110;
     sun.position.copy(tt).add(sunOff); sun.target.position.copy(tt); const sr = Math.max(25, Math.min(90, cd * 1.2)); const sc = sun.shadow.camera; sc.left = sc.bottom = -sr; sc.right = sc.top = sr; sc.updateProjectionMatrix();
     sky.position.copy(camera.position);
-    renderer.render(scene, camera);
+    L.render();
     const w = stage.clientWidth, h = stage.clientHeight, used = []; let tagXY = null;
     pins.forEach((p) => {
       v.copy(p.v).project(camera); const on = v.z < 1 && Math.abs(v.x) < 1.02 && Math.abs(v.y) < 1.02;
@@ -378,6 +385,6 @@ export async function init(stage, o) {
     vista: (v) => { fly = null; sway = false; if (v === 'regiao') go(HR === H0 ? H0 : HR, 1500); else if (AND) go(H0, 1400); else zoomIn(); },
     volta: () => { if (!AND) return; AND.picked = 0; setBand(0); go(H0, 1400); },
     dist: () => camera.position.distanceTo(controls.target),
-    destroy() { alive = false; cancelAnimationFrame(raf); io.disconnect(); ro.disconnect(); controls.dispose(); scene.traverse((x) => { if (x.geometry) x.geometry.dispose(); if (x.material) [].concat(x.material).forEach((m) => { if (m.map) m.map.dispose(); if (m.emissiveMap) m.emissiveMap.dispose(); m.dispose(); }); }); renderer.dispose(); try { renderer.forceContextLoss(); } catch (_) {} const nc = document.createElement('canvas'); canvas.replaceWith(nc); /* tela nova: a antiga perdeu o contexto */ pinBox.innerHTML = ''; stage.querySelectorAll('.ml-af, .ml-at, .ml-ah').forEach((x) => x.remove()); stage.classList.remove('gl', 'on'); },
+    destroy() { alive = false; cancelAnimationFrame(raf); io.disconnect(); ro.disconnect(); controls.dispose(); scene.traverse((x) => { if (x.geometry) x.geometry.dispose(); if (x.material) [].concat(x.material).forEach((m) => { if (m.map) m.map.dispose(); if (m.emissiveMap) m.emissiveMap.dispose(); if (m.userData.vm) m.userData.vm.dispose(); m.dispose(); }); }); if (scene.environment) scene.environment.dispose(); renderer.dispose(); try { renderer.forceContextLoss(); } catch (_) {} const nc = document.createElement('canvas'); canvas.replaceWith(nc); /* tela nova: a antiga perdeu o contexto */ pinBox.innerHTML = ''; stage.querySelectorAll('.ml-af, .ml-at, .ml-ah').forEach((x) => x.remove()); stage.classList.remove('gl', 'on'); },
   };
 }

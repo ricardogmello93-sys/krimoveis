@@ -1,8 +1,9 @@
-﻿// Maquete do portfólio ZAH: relevo real de Itapema e Porto Belo (SRTM), linha da costa, praias, ruas e o contorno real
+// Maquete do portfólio ZAH: relevo real de Itapema e Porto Belo (SRTM), linha da costa, praias, ruas e o contorno real
 // de cada construção (OpenStreetMap), mar com raso turquesa e ondas quebrando na areia, janelas acendendo no fim de tarde,
 // e os prédios da ZAH subindo nos endereços. Alturas aproximadas; o relevo é exagerado 2x e as alturas dos prédios 1,8x.
 import * as THREE from 'https://cdn.jsdelivr.net/npm/three@0.160.0/+esm';
 import { OrbitControls } from 'https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/controls/OrbitControls.js/+esm';
+import { luz } from './kr-luz.js?v=1';
 
 const VE = 2.0, BX = 1.8; // exagero do relevo e da altura dos prédios
 const FH = 3 * BX / 100; // altura de um andar (unidades: 1 = 100 m)
@@ -99,11 +100,12 @@ export async function init(stage, opts = {}) {
   const land = new THREE.Mesh(geo, landMat);
   land.rotation.x = -Math.PI / 2; land.receiveShadow = true; scene.add(land);
 
+  const uNt = { value: 0 }; // noite (0 = dia, 1 = noite), ligada pelo botão Dia/Noite
   // mar: fundo raso turquesa perto da areia, azul profundo longe; ondas que quebram em espuma na beira; reflexo do céu e do sol
-  const waterMat = new THREE.ShaderMaterial({ uniforms: Object.assign({ t: { value: 0 }, fN: { value: 90 }, fF: { value: 190 }, mar: { value: marT }, hasMar: { value: marT ? 1 : 0 }, box: { value: new THREE.Vector2(WU, HU) },
+  const waterMat = new THREE.ShaderMaterial({ uniforms: Object.assign({ t: { value: 0 }, uKn: uNt, fN: { value: 90 }, fF: { value: 190 }, mar: { value: marT }, hasMar: { value: marT ? 1 : 0 }, box: { value: new THREE.Vector2(WU, HU) },
       deep: { value: new THREE.Color(0x0a3d55) }, midc: { value: new THREE.Color(0x13707f) }, shal: { value: new THREE.Color(0x2fb3aa) }, sand: { value: new THREE.Color(0x8fd3c0) } }, skyU),
     vertexShader: 'varying vec3 vW; void main(){ vec4 w = modelMatrix * vec4(position,1.0); vW = w.xyz; gl_Position = projectionMatrix * viewMatrix * w; }',
-    fragmentShader: 'uniform float t, fN, fF, hasMar; uniform vec2 box; uniform sampler2D mar; uniform vec3 sunDir, zen, mid, hc, hw, glow, core, deep, midc, shal, sand; varying vec3 vW; ' + HZ +
+    fragmentShader: 'uniform float t, fN, fF, hasMar, uKn; uniform vec2 box; uniform sampler2D mar; uniform vec3 sunDir, zen, mid, hc, hw, glow, core, deep, midc, shal, sand; varying vec3 vW; ' + HZ +
       ' float h21(vec2 p){ return fract(sin(dot(p, vec2(127.1, 311.7))) * 43758.5453); }' +
       ' float vn(vec2 p){ vec2 i = floor(p), f = fract(p); f = f*f*(3.0-2.0*f); return mix(mix(h21(i), h21(i+vec2(1,0)), f.x), mix(h21(i+vec2(0,1)), h21(i+vec2(1,1)), f.x), f.y); }' +
       ' void main(){ vec2 uv = vec2((vW.x + box.x*0.5)/box.x, 1.0 - (vW.z + box.y*0.5)/box.y); vec2 m = vec2(1.0); if (hasMar > 0.5 && uv.x > 0.0 && uv.x < 1.0 && uv.y > 0.0 && uv.y < 1.0) { m = texture2D(mar, uv).rg; float eg = smoothstep(0.0, 0.12, min(min(uv.x, 1.0 - uv.x), min(uv.y, 1.0 - uv.y))); m.g = mix(1.0, m.g, eg); } ' +
@@ -116,7 +118,7 @@ export async function init(stage, opts = {}) {
       // ondas: faixas que andam em direção à praia e se desfazem em espuma na areia
       ' float w1 = dS * 70.0 - t * 1.25 + vn(q*4.0) * 2.5; float crest = pow(max(sin(w1), 0.0), 14.0) * (1.0 - smoothstep(0.03, 0.16, dS)) * smoothstep(0.004, 0.02, dS); ' +
       ' float br = vn(q*60.0 + t*0.6); float shore = (1.0 - smoothstep(0.0, 0.022 + 0.012 * sin(t*1.25 + vn(q*6.0)*6.0), dS)) * (0.55 + 0.45 * br); ' +
-      ' float foam = clamp(crest * (0.5 + 0.7 * br) + shore, 0.0, 1.0); float px = fwidth(dS * 70.0); foam *= 1.0 - smoothstep(0.6, 2.5, px); c = mix(c, vec3(0.96, 0.98, 0.97), foam * 0.85); ' +
+      ' float foam = clamp(crest * (0.5 + 0.7 * br) + shore, 0.0, 1.0); float px = fwidth(dS * 70.0); foam *= 1.0 - smoothstep(0.6, 2.5, px); c = mix(c, vec3(0.96, 0.98, 0.97), foam * 0.85); c *= 1.0 - 0.5 * uKn; ' +
       ' float d = length(vW - cameraPosition); c = mix(c, hz(v), smoothstep(fN, fF, d)); gl_FragColor = vec4(c, 1.0);\n#include <tonemapping_fragment>\n#include <colorspace_fragment>\n}' });
   waterMat.extensions = { derivatives: true };
   const water = new THREE.Mesh(new THREE.PlaneGeometry(3000, 3000), waterMat); water.rotation.x = -Math.PI / 2; water.position.y = 0.0; scene.add(water);
@@ -150,9 +152,9 @@ export async function init(stage, opts = {}) {
     g.setIndex(vp.length / 3 > 65535 ? new THREE.Uint32BufferAttribute(ix, 1) : new THREE.Uint16BufferAttribute(ix, 1));
     const cm = new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 0.7, metalness: 0.02, flatShading: true });
     cm.onBeforeCompile = (sh) => {
-      sh.uniforms.uFH = { value: FH };
+      sh.uniforms.uFH = { value: FH }; sh.uniforms.uNt = uNt;
       sh.vertexShader = 'attribute vec3 aI; varying vec3 vI; varying vec3 vWp;\n' + sh.vertexShader.replace('#include <worldpos_vertex>', '#include <worldpos_vertex>\n vWp = (modelMatrix * vec4(transformed, 1.0)).xyz; vI = aI;');
-      sh.fragmentShader = 'uniform float uFH; varying vec3 vI; varying vec3 vWp;\n float hh(vec2 p){ return fract(sin(dot(p, vec2(12.9898, 78.233))) * 43758.5453); }\n' + sh.fragmentShader.replace('#include <emissivemap_fragment>', `#include <emissivemap_fragment>
+      sh.fragmentShader = 'uniform float uFH, uNt; varying vec3 vI; varying vec3 vWp;\n float hh(vec2 p){ return fract(sin(dot(p, vec2(12.9898, 78.233))) * 43758.5453); }\n' + sh.fragmentShader.replace('#include <emissivemap_fragment>', `#include <emissivemap_fragment>
         if (vI.z > -0.5) {
           vec3 wn = normalize((vec4(normal, 0.0) * viewMatrix).xyz);
           if (abs(wn.y) < 0.5) {
@@ -160,11 +162,12 @@ export async function init(stage, opts = {}) {
             vec2 cell = floor(vec2(u, v)), f = fract(vec2(u, v));
             float win = step(0.2, f.x) * step(f.x, 0.8) * step(0.3, f.y) * step(f.y, 0.85) * step(0.6, v);
             float aa = clamp(1.0 - (max(fwidth(u), fwidth(v)) - 0.1) * 4.5, 0.0, 1.0);
-            float lit = step(vI.z > 0.5 ? 0.62 : 0.8, hh(cell + vI.y * 97.0));
+            float lit = step((vI.z > 0.5 ? 0.62 : 0.8) - 0.1 * uNt, hh(cell + vI.y * 97.0));
             float wm = mix(0.33, win, aa) * (vI.z > 0.5 ? 1.0 : 0.6);
             diffuseColor.rgb = mix(diffuseColor.rgb, vec3(0.16, 0.22, 0.27), wm * 0.8);
-            roughnessFactor = mix(roughnessFactor, 0.18, wm);
-            totalEmissiveRadiance += vec3(1.0, 0.7, 0.4) * mix(0.33 * (vI.z > 0.5 ? 0.38 : 0.2), win * lit, aa) * 1.1;
+            diffuseColor.rgb *= mix(0.62, 1.0, smoothstep(0.0, 1.4, v)); // sombra de contato no pé do prédio
+            roughnessFactor = mix(roughnessFactor, 0.12, wm); metalnessFactor = mix(metalnessFactor, 0.35, wm * 0.8);
+            totalEmissiveRadiance += vec3(1.0, 0.7, 0.4) * mix(0.33 * (vI.z > 0.5 ? 0.38 : 0.2) * (1.0 + 0.5 * uNt), win * lit * (1.0 + 0.9 * uNt), aa) * 1.1;
           }
         }`);
     };
@@ -565,6 +568,9 @@ export async function init(stage, opts = {}) {
   new ResizeObserver(resize).observe(stage); resize();
   { const gv = geralView(); controls.target.copy(gv.tgt); camera.position.copy(gv.tgt).add(gv.off.clone().multiplyScalar(1.7)); }
   go('geral'); risers.forEach((r, i) => { r.t0 = performance.now() + 900 + i * 260; });
+  // luz comum das maquetes: reflexo do céu, grão, Dia/Noite e brilho (só computador, só à noite)
+  const MAR = ['deep', 'midc', 'shal', 'sand'].map((n) => [waterMat.uniforms[n].value, waterMat.uniforms[n].value.clone()]); // à noite o mar escurece (o raso turquesa não "acende")
+  const L = luz({ renderer, scene, camera, stage, sky, skyU, m: 0.01, fogAuto: true, uNoite: uNt, onNoite: (t) => MAR.forEach(([v, a]) => v.copy(a).multiplyScalar(1 - 0.72 * t)), ao: '.vp-3d-fs', acorda: () => { busy.until = performance.now() + 1500; } });
   try { if (renderer.compileAsync) await renderer.compileAsync(scene, camera); } catch (_) {}
   try { renderer.render(scene, camera); } catch (_) {}
   stage.classList.add('gl', 'ready');
@@ -574,7 +580,7 @@ export async function init(stage, opts = {}) {
   new IntersectionObserver((es) => { visible = es[0].isIntersecting; }).observe(stage);
   let lastR = 0;
   function frame() {
-    if (touch) { const nw = performance.now(); if (!fly && !ride && Math.abs(zq) < 1e-4 && nw > busy.until && nw - lastR < 30) return; lastR = nw; }
+    if (touch) { const nw = performance.now(); if (!fly && !ride && Math.abs(zq) < 1e-4 && nw > busy.until && !L.ativo() && nw - lastR < 30) return; lastR = nw; }
     const dtv = Math.min(clock.getDelta(), 0.05); waterMat.uniforms.t.value += dtv; if (vidaTick) vidaTick(dtv);
     const now = performance.now();
     risers.forEach((r) => { const k = r.t0 == null ? 0 : Math.max(0, Math.min(1, (now - r.t0) / 1600)); const e = 1 - Math.pow(1 - k, 3); r.g.children.forEach((ch) => { if (ch !== r.g.userData.ring && ch !== r.g.userData.beam) ch.scale.y = Math.max(0.001, e); }); r.g.userData.beam.visible = e > 0.95; r.g.userData.ring.material.opacity = 0.5 + 0.4 * Math.sin(now / 500); });
@@ -597,7 +603,7 @@ export async function init(stage, opts = {}) {
     const nn = Math.max(0.03, Math.min(0.5, cd * 0.012)); if (Math.abs(camera.near - nn) > 0.005) { camera.near = nn; camera.updateProjectionMatrix(); }
     shadowFit(controls.target, Math.max(6, Math.min(70, cd * 1.3)));
     sky.position.copy(camera.position); camera.getWorldDirection(fwd); fwd.y = 0; fwd.normalize(); sh.set(sunDir.x, sunDir.z).normalize(); scene.fog.color.copy(SKY.hc).lerp(SKY.hw, Math.pow(Math.max(fwd.x * sh.x + fwd.z * sh.y, 0), 2.5));
-    renderer.render(scene, camera);
+    L.render();
     const w = stage.clientWidth, h = stage.clientHeight;
     pins.forEach((p) => { v.copy(p.v).project(camera); let on = v.z < 1 && Math.abs(v.x) < 1.05 && Math.abs(v.y) < 1.05; if (p.poi) { const d = camera.position.distanceTo(p.v); on = on && poiOn && d < (p.poi.t === 1 ? 30 : 12); p.el.classList.toggle('lab', d < (p.poi.t === 1 ? 8 : 5)); } p.el.style.opacity = on ? '1' : '0'; p.el.style.transform = 'translate(' + ((v.x + 1) / 2 * w).toFixed(1) + 'px,' + ((1 - v.y) / 2 * h).toFixed(1) + 'px)'; });
   }

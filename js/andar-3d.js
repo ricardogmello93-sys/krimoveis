@@ -5,6 +5,7 @@
 // situação de venda (regra: tabela não entra no site).
 import * as THREE from 'https://cdn.jsdelivr.net/npm/three@0.160.0/+esm';
 import { OrbitControls } from 'https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/controls/OrbitControls.js/+esm';
+import { luz } from './kr-luz.js?v=1';
 import { mergeGeometries } from 'https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/utils/BufferGeometryUtils.js/+esm';
 
 const WH = 1.5; // paredes cortadas a 1,5 m (como planta 3D: dá para ver dentro dos cômodos)
@@ -475,7 +476,7 @@ export async function abrir(cfg) {
     dirty = false;
     if (fly) { const k = Math.min(1, (now - fly.t0) / fly.d), e = ease(k); camera.position.lerpVectors(fly.p0, fly.p1, e); controls.target.lerpVectors(fly.q0, fly.q1, e); if (k >= 1) { const t = fly.then; fly = null; if (t) t(); } }
     stepZoom(); controls.update();
-    renderer.render(scene, camera);
+    L.render();
     if (U && U.rm.length) { // metragens: a etiqueta que bateria em outra (cômodo maior primeiro) some até a pessoa aproximar
       const w = root.clientWidth, h = root.clientHeight, ok = uK > 0.9 && !fly, put = [];
       U.rm.forEach((r) => { v.copy(r.p); v.project(camera); r.x = (v.x + 1) / 2 * w; r.y = (1 - v.y) / 2 * h; r.on = ok && v.z < 1 && r.x > 0 && r.x < w && r.y > 60 && r.y < h - 70; });
@@ -483,6 +484,8 @@ export async function abrir(cfg) {
         r.e.style.opacity = r.on ? '1' : '0'; r.e.style.transform = 'translate(' + r.x.toFixed(1) + 'px,' + r.y.toFixed(1) + 'px)'; }); }
     if (P && !U) { const w = root.clientWidth, h = root.clientHeight, ok = riseK > 0.85; Object.values(P.zs).forEach((z) => { if (!z.pin) return; v.copy(z.c); v.y += world.position.y; v.project(camera); const x = (v.x + 1) / 2 * w, y = (1 - v.y) / 2 * h, on = ok && v.z < 1 && x > -40 && x < w + 40 && y > 40 && y < h + 40; z.pin.style.opacity = on ? '' : '0'; z.pin.style.pointerEvents = on ? '' : 'none'; z.pin.style.transform = 'translate(' + x.toFixed(1) + 'px,' + y.toFixed(1) + 'px)'; z.pin.classList.toggle('on', z === sel); z.pin.classList.toggle('dim', !!sel && z !== sel); }); }
   }
+  // luz comum das maquetes: reflexo suave, grão nos materiais e sombra de contato no pé das paredes e dos móveis
+  const L = luz({ renderer, scene, camera, stage: null, noite: false, m: 1, chao: 0, aoH: 0.9, aoMin: 0.66, grao: 0.05, envI: 0.45 });
   raf = requestAnimationFrame(frame);
   try { gtag('event', 'predio_andar', { emp: D.id, andar }); } catch (_) {}
   return { fecha, andar: vaiAndar };

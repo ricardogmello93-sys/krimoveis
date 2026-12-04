@@ -3,6 +3,7 @@
 // Maquete ilustrativa feita a partir das imagens do projeto (Satre / Studio Prudêncio); proporções aproximadas.
 import * as THREE from 'https://cdn.jsdelivr.net/npm/three@0.160.0/+esm';
 import { OrbitControls } from 'https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/controls/OrbitControls.js/+esm';
+import { luz, vidro } from './kr-luz.js?v=1';
 
 const W = 8, D = 2.8, NB = 8, FH = 0.6, HG = 0.9, TS = 0.1, NF = 8; // largura, profundidade, vãos, altura do andar, térreo, laje, andares
 const WA = '5555991346393';
@@ -26,7 +27,7 @@ function box(a, cx, cy, cz, sx, sy, sz, col) { // cy = base da caixa
 }
 const toGeo = (a) => { const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(a.p, 3)); g.setAttribute('normal', new THREE.Float32BufferAttribute(a.n, 3)); g.setAttribute('color', new THREE.Float32BufferAttribute(a.c, 3)); g.setIndex(a.i); return g; };
 let sd = 7; const rnd = () => ((sd = (sd * 16807) % 2147483647) / 2147483647);
-const CONC = 0xf0ece4, COL = 0xb9b6b0, GLASS = 0x8a99a3, WALL = 0x5a6167, RUST = 0xa5563b, DARK = 0x2e3236;
+const CONC = 0xf0ece4, COL = 0xb9b6b0, GLASS = 0x62747c, WALL = 0x5a6167, RUST = 0xa5563b, DARK = 0x2e3236;
 const greens = [0x4d7a3a, 0x5d8a43, 0x6b9a4b, 0x3f6a33, 0x7aa356];
 const bayX = (k) => -W / 2 + (k + 0.5) * (W / NB), BW = W / NB;
 
@@ -37,7 +38,7 @@ function floorAccs(n) { // andar tipo, base em y = 0: laje com beiral, pilares, 
   for (const z of [D / 2 - 0.08, -D / 2 + 0.08]) for (let k = 0; k <= NB; k++) box(A.conc, -W / 2 + k * BW, TS, z, 0.14, H, 0.14, COL);
   for (const x of [-W / 2 + 0.07, W / 2 - 0.07]) for (const z of [-D / 2 + 0.08, 0, D / 2 - 0.08]) box(A.conc, x, TS, z, 0.14, H, 0.14, COL);
   for (const s of [1, -1]) {
-    const zw = s * (D / 2 - rec); box(A.glass, 0, TS, zw, W - 0.12, H, 0.05, WALL); // parede recuada
+    const zw = s * (D / 2 - rec); box(A.conc, 0, TS, zw, W - 0.12, H, 0.05, WALL); // parede recuada (fosca; só os vidros refletem)
     for (let k = 0; k < NB; k++) {
       const x = bayX(k), r = rnd();
       box(A.glass, x, TS + 0.07, zw + s * 0.03, BW * 0.56, H * 0.6, 0.02, GLASS);
@@ -47,7 +48,7 @@ function floorAccs(n) { // andar tipo, base em y = 0: laje com beiral, pilares, 
       if (rnd() < 0.72) box(A.plant, x + (rnd() - 0.5) * 0.2, TS, s * (D / 2 + 0.07), BW * (0.34 + rnd() * 0.34), 0.12 + rnd() * 0.1, 0.1, greens[(rnd() * greens.length) | 0]);
     }
   }
-  for (const s of [1, -1]) { const x = s * (W / 2 - 0.2); box(A.glass, x, TS, 0, 0.05, H, D * 0.8, WALL); box(A.glass, x - s * 0.03, TS + 0.07, 0, 0.02, H * 0.58, D * 0.5, GLASS); if (rnd() < 0.5) box(A.lit, x - s * 0.045, TS + 0.1, 0, 0.004, H * 0.32, D * 0.3, 0xf2c78c); }
+  for (const s of [1, -1]) { const x = s * (W / 2 - 0.2); box(A.conc, x, TS, 0, 0.05, H, D * 0.8, WALL); box(A.glass, x - s * 0.03, TS + 0.07, 0, 0.02, H * 0.58, D * 0.5, GLASS); if (rnd() < 0.5) box(A.lit, x - s * 0.045, TS + 0.1, 0, 0.004, H * 0.32, D * 0.3, 0xf2c78c); }
   return A;
 }
 function terreoAccs() {
@@ -95,7 +96,7 @@ export function init(stage) {
   const floors = {}; const MATS = [['conc', 0.85], ['glass', 0.25], ['lit', 0], ['rust', 0.9], ['plant', 1], ['water', 0.15]];
   function mkFloor(key, accs, y0) {
     const g = new THREE.Group(); g.position.y = y0; const meshes = [];
-    for (const [nm, rough] of MATS) { const a = accs[nm]; if (!a || !a.p.length) continue; const mat = nm === 'lit' ? new THREE.MeshBasicMaterial({ vertexColors: true }) : new THREE.MeshStandardMaterial({ vertexColors: true, roughness: rough, metalness: nm === 'glass' ? 0.3 : 0 }); const m = new THREE.Mesh(toGeo(a), mat); m.castShadow = nm !== 'lit' && !touch; m.receiveShadow = true; m.userData.key = key; g.add(m); meshes.push(m); }
+    for (const [nm, rough] of MATS) { const a = accs[nm]; if (!a || !a.p.length) continue; const mat = nm === 'lit' ? new THREE.MeshBasicMaterial({ vertexColors: true }) : nm === 'glass' ? vidro(0xffffff, { vertexColors: true }) : new THREE.MeshStandardMaterial({ vertexColors: true, roughness: rough, metalness: 0 }); const m = new THREE.Mesh(toGeo(a), mat); m.castShadow = nm !== 'lit' && !touch; m.receiveShadow = true; m.userData.key = key; g.add(m); meshes.push(m); }
     scene.add(g); floors[key] = { key, g, meshes, y0, lift: 0, ghost: 0 };
   }
   mkFloor('terreo', terreoAccs(), 0);
@@ -174,8 +175,10 @@ export function init(stage) {
     }
     const fo = sel !== null ? sel : hov; if (fo !== null && fo !== undefined) { outl.visible = true; outl.scale.y = hOf(fo) / FH; outl.position.set(0, floors[fo].y0 + floors[fo].lift + hOf(fo) / 2, 0); outl.material.opacity = 1; } else outl.visible = false;
     if (fly) { const k = Math.min(1, (nw - fly.t0) / fly.d), e = ease(k); camera.position.lerpVectors(fly.p0, fly.p1, e); controls.target.lerpVectors(fly.q0, fly.q1, e); if (k >= 1) fly = null; }
-    controls.update(); renderer.render(scene, camera);
+    controls.update(); L.render();
   }
+  // luz comum das maquetes: reflexo, vidro, grão e sombra de contato (aqui sem Dia/Noite: o foco é escolher o andar)
+  const L = luz({ renderer, scene, camera, stage, noite: false, m: FH / 3, chao: 0, aoH: 1.2 });
   stage._frame = frame;
   (function loop() { requestAnimationFrame(loop); if (visible) frame(); })();
   stage.classList.add('gl', 'ready');

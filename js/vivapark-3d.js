@@ -2,6 +2,7 @@
 // passeio guiado por botões e giro livre (arrastar / pinça). Ilustrativa: posições e alturas aproximadas.
 import * as THREE from 'https://cdn.jsdelivr.net/npm/three@0.160.0/+esm';
 import { OrbitControls } from 'https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/controls/OrbitControls.js/+esm';
+import { luz, vidro } from './kr-luz.js?v=1';
 
 const IMG_W = 1860, IMG_H = 1202, S = 100; // 1 unidade = 100 px da planta
 const P = (px, py, y = 0) => new THREE.Vector3((px - IMG_W / 2) / S, y, (py - IMG_H / 2) / S);
@@ -57,15 +58,16 @@ export function init(stage) {
   // matas e construções do OpenStreetMap. Dados em js/vivapark-mapa.json (C:/kr-cut/viva/maquete-dados.mjs).
   scene.fog = new THREE.Fog(0xcbb79b, 26, 120);
   camera.far = 400; camera.updateProjectionMatrix();
+  const uNt = { value: 0 }; // noite (0 = dia, 1 = noite), ligada pelo botão Dia/Noite
   const waterMat = new THREE.ShaderMaterial({
-    transparent: true, side: THREE.DoubleSide, uniforms: { t: { value: 0 } },
+    transparent: true, side: THREE.DoubleSide, uniforms: { t: { value: 0 }, uKn: uNt },
     vertexShader: 'varying vec3 vW; void main(){ vec4 w = modelMatrix * vec4(position,1.0); vW = w.xyz; gl_Position = projectionMatrix * viewMatrix * w; }',
-    fragmentShader: 'uniform float t; varying vec3 vW; void main(){ vec2 p = vW.xz * 4.0; float w = sin(p.x*1.7 + t*0.9) * sin(p.y*2.3 - t*0.7) + sin((p.x+p.y)*1.3 + t*1.2)*0.6; float s = smoothstep(0.75, 1.45, w); vec3 c = mix(vec3(0.09,0.33,0.38), vec3(0.17,0.50,0.55), 0.5 + 0.3*sin(p.x*0.35 + p.y*0.2 + t*0.25)); c += s * vec3(0.75,0.72,0.6) * 0.35; gl_FragColor = vec4(c, 0.94); }'
+    fragmentShader: 'uniform float t, uKn; varying vec3 vW; void main(){ vec2 p = vW.xz * 4.0; float w = sin(p.x*1.7 + t*0.9) * sin(p.y*2.3 - t*0.7) + sin((p.x+p.y)*1.3 + t*1.2)*0.6; float s = smoothstep(0.75, 1.45, w); vec3 c = mix(vec3(0.09,0.33,0.38), vec3(0.17,0.50,0.55), 0.5 + 0.3*sin(p.x*0.35 + p.y*0.2 + t*0.25)); c += s * vec3(0.75,0.72,0.6) * 0.35; c *= 1.0 - 0.78 * uKn; gl_FragColor = vec4(c, 0.94); }'
   });
   const seaMat = new THREE.ShaderMaterial({
-    uniforms: { t: waterMat.uniforms.t },
+    uniforms: { t: waterMat.uniforms.t, uKn: uNt },
     vertexShader: 'varying vec3 vW; void main(){ vec4 w = modelMatrix * vec4(position,1.0); vW = w.xyz; gl_Position = projectionMatrix * viewMatrix * w; }',
-    fragmentShader: 'uniform float t; varying vec3 vW; void main(){ vec2 p = vW.xz * 0.9; float w = sin(p.x*1.1 + t*0.6) * sin(p.y*1.5 - t*0.45) + sin((p.x-p.y)*0.8 + t*0.8)*0.5; vec3 c = mix(vec3(0.05,0.24,0.33), vec3(0.10,0.38,0.45), 0.5 + 0.25*w); c += smoothstep(1.0, 1.45, w) * vec3(0.9,0.75,0.55) * 0.25; gl_FragColor = vec4(c, 1.0); }'
+    fragmentShader: 'uniform float t, uKn; varying vec3 vW; void main(){ vec2 p = vW.xz * 0.9; float w = sin(p.x*1.1 + t*0.6) * sin(p.y*1.5 - t*0.45) + sin((p.x-p.y)*0.8 + t*0.8)*0.5; vec3 c = mix(vec3(0.05,0.24,0.33), vec3(0.10,0.38,0.45), 0.5 + 0.25*w); c += smoothstep(1.0, 1.45, w) * vec3(0.9,0.75,0.55) * 0.25; c *= 1.0 - 0.8 * uKn; gl_FragColor = vec4(c, 1.0); }'
   });
   let ground = null, tick = null;
   const loadGround = fetch(stage.getAttribute('data-mapa')).then((r) => r.json()).then((M) => {
@@ -300,7 +302,7 @@ export function init(stage) {
 
   // materiais
   const white = new THREE.MeshStandardMaterial({ color: 0xf1ece2, roughness: 0.55, metalness: 0.04 });
-  const glass = new THREE.MeshStandardMaterial({ color: 0xc9d6d3, roughness: 0.35, metalness: 0.2 });
+  const glass = vidro(0x8fa6a4);
   const green = new THREE.MeshStandardMaterial({ color: 0x4f8a3f, roughness: 0.9 });
   const roof = new THREE.MeshStandardMaterial({ color: 0x6b7378, roughness: 0.7 });
   const box = (w, h, d, mat) => { const g = new THREE.BoxGeometry(w, h, d); g.translate(0, h / 2, 0); const m = new THREE.Mesh(g, mat); m.castShadow = true; m.receiveShadow = true; return m; };
@@ -327,7 +329,8 @@ export function init(stage) {
         pp.push({ g: new THREE.BoxGeometry(0.06, 0.03, dd * 0.96).translate(0, 0.015, 0).translate(px - side * (ww / 2 - 0.03), py + fh * 0.82, pz), i, by: py });
       });
     }
-    g.add(riseMesh(sp, white, uN, true)); g.add(riseMesh(pp, green, uN, true)); const lm = new THREE.LineSegments(mergeA(lp), riseMat(lineMat, uN)); g.add(lm);
+    const wm = white.clone(); wm.userData = { jan: { w: fh * 1.15, y0: c.y + pod, fh } }; // à noite, janelas acesas andar por andar
+    g.add(riseMesh(sp, wm, uN, true)); g.add(riseMesh(pp, green, uN, true)); const lm = new THREE.LineSegments(mergeA(lp), riseMat(lineMat, uN)); g.add(lm);
     scene.add(g); risers.push({ N, p: 0, uN });
   }
   vertice(560, 725, 455, 615); vertice(755, 915, 455, 615);
@@ -581,13 +584,15 @@ export function init(stage) {
   function resize() { const w = stage.clientWidth, h = stage.clientHeight; if (!w || !h) return; renderer.setSize(w, h, false); camera.aspect = w / h; camera.updateProjectionMatrix(); }
   new ResizeObserver(resize).observe(stage); resize();
 
+  // luz comum das maquetes: reflexo do céu, vidro, grão, Dia/Noite e brilho (só computador, só à noite)
+  const L = luz({ renderer, scene, camera, stage, sky, m: 0.07 / 3, uNoite: uNt, ao: '.vp-3d-fs', acorda: () => { busy.until = performance.now() + 1500; } });
   // começo: câmera desce do alto e os prédios sobem do chão
   go('geral'); card.classList.remove('show');
   const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
   const v = new THREE.Vector3(); const clock = new THREE.Clock(); let visible = true;
   new IntersectionObserver((es) => { visible = es[0].isIntersecting; }).observe(stage);
   function frame() {
-    if (touch) { const nw = performance.now(); if (!fly && Math.abs(zq) < 1e-4 && nw > busy.until && nw - lastR.t < 30) return; lastR.t = nw; }
+    if (touch) { const nw = performance.now(); if (!fly && Math.abs(zq) < 1e-4 && nw > busy.until && !L.ativo() && nw - lastR.t < 30) return; lastR.t = nw; }
     const dt = Math.min(clock.getDelta(), 0.05); waterMat.uniforms.t.value += dt; if (tick) tick(dt);
     risers.forEach((r) => { if (r.t0 == null) r.t0 = performance.now(); r.p = Math.min(1, (performance.now() - r.t0) / 2200); const n = Math.max(0, r.p) * r.N; r.uN.value = n; });
     // obras: cada prédio "imprime" andar por andar, com a faixa de luz subindo; depois a faixa passeia pelo prédio pronto
@@ -603,7 +608,7 @@ export function init(stage) {
     cranes.forEach((c) => { c.top.rotation.y = Math.sin(now / 3200 + c.ph) * 1.1; });
     games.forEach((f) => f(now));
     if (fly) { const k = Math.min(1, (performance.now() - fly.t0) / fly.d), e = ease(k); camera.position.lerpVectors(fly.p0, fly.p1, e); controls.target.lerpVectors(fly.q0, fly.q1, e); if (k >= 1) fly = null; }
-    stepZoom(); controls.update(); holdTarget(); sky.position.copy(camera.position); renderer.render(scene, camera);
+    stepZoom(); controls.update(); holdTarget(); sky.position.copy(camera.position); L.render();
     const w = stage.clientWidth, h = stage.clientHeight;
     const placed = [];
     pins.forEach((p) => {
