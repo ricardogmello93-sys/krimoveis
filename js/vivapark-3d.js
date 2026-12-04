@@ -2,7 +2,7 @@
 // passeio guiado por botões e giro livre (arrastar / pinça). Ilustrativa: posições e alturas aproximadas.
 import * as THREE from 'https://cdn.jsdelivr.net/npm/three@0.160.0/+esm';
 import { OrbitControls } from 'https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/controls/OrbitControls.js/+esm';
-import { luz, vidro } from './kr-luz.js?v=2';
+import { luz, vidro } from './kr-luz.js?v=3';
 
 const IMG_W = 1860, IMG_H = 1202, S = 100; // 1 unidade = 100 px da planta
 const P = (px, py, y = 0) => new THREE.Vector3((px - IMG_W / 2) / S, y, (py - IMG_H / 2) / S);

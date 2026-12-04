@@ -3,7 +3,7 @@
 // e os prédios da ZAH subindo nos endereços. Alturas aproximadas; o relevo é exagerado 2x e as alturas dos prédios 1,8x.
 import * as THREE from 'https://cdn.jsdelivr.net/npm/three@0.160.0/+esm';
 import { OrbitControls } from 'https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/controls/OrbitControls.js/+esm';
-import { luz } from './kr-luz.js?v=2';
+import { luz } from './kr-luz.js?v=3';
 
 const VE = 2.0, BX = 1.8; // exagero do relevo e da altura dos prédios
 const FH = 3 * BX / 100; // altura de um andar (unidades: 1 = 100 m)

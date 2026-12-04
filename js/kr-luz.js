@@ -118,7 +118,7 @@ export function luz(o) {
     btn.addEventListener('pointerdown', (e) => e.stopPropagation());
     btn.addEventListener('click', (e) => { e.stopPropagation(); alvo = alvo ? 0 : 1; tA = performance.now(); kA = k; if (alvo) carregaFx(); rot(); try { gtag('event', 'maquete_noite', { on: alvo }); } catch (_) {} if (o.acorda) o.acorda(); });
     stage.appendChild(btn);
-    const lugar = () => { const ref = o.ao && stage.querySelector(o.ao); if (o.pos) { btn.style.cssText = o.pos; return; } if (ref && ref.offsetParent) { btn.style.left = ref.offsetLeft + 'px'; btn.style.top = (ref.offsetTop - ref.offsetHeight - 8) + 'px'; /* logo acima do Tela cheia: ao lado dele fica o "Toque para explorar" no celular */ btn.style.bottom = 'auto'; btn.style.height = ref.offsetHeight + 'px'; } else { btn.style.left = '16px'; btn.style.bottom = '16px'; } };
+    const lugar = () => { const ref = o.ao && stage.querySelector(o.ao); if (o.pos) { btn.style.cssText = typeof o.pos === 'function' ? o.pos() : o.pos; return; } if (ref && ref.offsetParent) { btn.style.left = ref.offsetLeft + 'px'; btn.style.top = (ref.offsetTop - ref.offsetHeight - 8) + 'px'; /* logo acima do Tela cheia: ao lado dele fica o "Toque para explorar" no celular */ btn.style.bottom = 'auto'; btn.style.height = ref.offsetHeight + 'px'; } else { btn.style.left = '16px'; btn.style.bottom = '16px'; } };
     lugar(); new ResizeObserver(lugar).observe(stage); if (o.ao) { const ref = stage.querySelector(o.ao); if (ref) new ResizeObserver(lugar).observe(ref); }
   }
 

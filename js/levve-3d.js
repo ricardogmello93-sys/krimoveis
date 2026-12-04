@@ -3,7 +3,7 @@
 // Maquete ilustrativa feita a partir das imagens do projeto (Satre / Studio Prudêncio); proporções aproximadas.
 import * as THREE from 'https://cdn.jsdelivr.net/npm/three@0.160.0/+esm';
 import { OrbitControls } from 'https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/controls/OrbitControls.js/+esm';
-import { luz, vidro } from './kr-luz.js?v=2';
+import { luz, vidro } from './kr-luz.js?v=3';
 
 const W = 8, D = 2.8, NB = 8, FH = 0.6, HG = 0.9, TS = 0.1, NF = 8; // largura, profundidade, vãos, altura do andar, térreo, laje, andares
 const WA = '5555991346393';

@@ -3,7 +3,7 @@
 // com fachada desenhada a partir das fotos. Escala real (1 unidade = 10 m). Dados: js/sm-local/<id>.json (C:/kr-cut/sm3d/local.mjs).
 import * as THREE from 'https://cdn.jsdelivr.net/npm/three@0.160.0/+esm';
 import { OrbitControls } from 'https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/controls/OrbitControls.js/+esm';
-import { luz } from './kr-luz.js?v=2';
+import { luz } from './kr-luz.js?v=3';
 
 const U = 10, FHM = 3.0, FH = FHM / U; // 1 unidade = 10 m; andar = 3 m
 const ST = { pronto: 0x5fd38a, obra: 0x79c2cd, lanc: 0xe2c77e };
@@ -337,7 +337,8 @@ export async function init(stage, o) {
 
   // luz comum das maquetes: reflexo do céu, vidro, grão, sombra de contato, Dia/Noite e brilho (só computador, só à noite)
   const under0 = under.material.color.clone(), underN = new THREE.Color(0x0c1426);
-  const L = luz({ renderer, scene, camera, stage, sky, skyU, m: 1 / U, chao: 0, pos: 'top:12px;right:12px', onNoite: (t) => { under.material.color.copy(under0).lerp(underN, t); dirty = true; } });
+  const L = luz({ renderer, scene, camera, stage, sky, skyU, m: 1 / U, chao: 0, pos: () => { // canto de baixo à direita (a coluna de andares ocupa o lado direito de cima); no celular, logo acima da barra Ver a região / Ver o prédio
+    const vw = stage.querySelector('.ml-vw'); return window.innerWidth <= 760 ? `right:12px;bottom:${(vw ? vw.offsetHeight : 46) + 20}px` : 'right:12px;bottom:12px'; }, onNoite: (t) => { under.material.color.copy(under0).lerp(underN, t); dirty = true; } });
   let t0 = null, alive = true, visible = true, raf = 0;
   const io = new IntersectionObserver((es) => { visible = es[0].isIntersecting; }); io.observe(stage);
   const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2), clock = new THREE.Clock();
