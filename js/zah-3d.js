@@ -167,7 +167,7 @@ export async function init(stage, opts = {}) {
             diffuseColor.rgb = mix(diffuseColor.rgb, vec3(0.16, 0.22, 0.27), wm * 0.8);
             diffuseColor.rgb *= mix(0.62, 1.0, smoothstep(0.0, 1.4, v)); // sombra de contato no pé do prédio
             roughnessFactor = mix(roughnessFactor, 0.12, wm); metalnessFactor = mix(metalnessFactor, 0.35, wm * 0.8);
-            totalEmissiveRadiance += vec3(1.0, 0.7, 0.4) * mix(0.33 * (vI.z > 0.5 ? 0.38 : 0.2) * (1.0 + 0.5 * uNt), win * lit * (1.0 + 0.9 * uNt), aa) * 1.1;
+            totalEmissiveRadiance += vec3(1.0, 0.7, 0.4) * mix(0.33 * (vI.z > 0.5 ? 0.38 : 0.2) * (1.0 - 0.72 * uNt), win * lit * (1.0 + 0.9 * uNt), aa) * 1.1;
           }
         }`);
     };

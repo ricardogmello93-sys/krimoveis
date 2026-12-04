@@ -130,7 +130,7 @@ export function luz(o) {
       const want = env[k > 0.5 ? 1 : 0]; if (want && scene.environment !== want) scene.environment = want;
     }
   }
-  return {
+  const api = {
     render() {
       passo();
       if (fx && k > 0.02) {
@@ -144,4 +144,6 @@ export function luz(o) {
     noite: (on) => { alvo = on ? 1 : 0; tA = performance.now(); kA = k; if (alvo) carregaFx(); },
     btn,
   };
+  if (/[?&]dbg3d/.test(location.search)) (window.__krL = window.__krL || []).push(Object.assign(api, { fx: () => fx, L, scene, renderer })); // só para teste
+  return api;
 }
