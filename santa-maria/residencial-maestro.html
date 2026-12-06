@@ -1020,7 +1020,11 @@ fbq('track', 'PageView');
   if (smBar) { var smProg = function () { var h = document.documentElement, max = h.scrollHeight - h.clientHeight; smBar.style.transform = 'scaleX(' + (max > 0 ? h.scrollTop / max : 0).toFixed(4) + ')'; }; window.addEventListener('scroll', smProg, { passive: true }); smProg(); }
 })();
 </script>
-<script id="kr-wa">(function(){var N="Você recebe plantas, condições de pagamento e uma simulação sem compromisso. Sem ligação, só pelo WhatsApp.";
+<script id="katl-js">(function(){var M={prontos:'pronto',lancamentos:'lanc','em-obras':'obra'};
+function go(){var h=(location.hash||'').slice(1),v=M[h];if(!v)return;var b=document.querySelector('.vt-fg[data-g="f"] [data-v="'+v+'"]');if(!b)return;b.click();
+var t=document.querySelector('.vt-find');if(t)setTimeout(function(){t.scrollIntoView({behavior:'smooth',block:'start'});},60);
+try{gtag('event','sm_atalho',{fase:v});}catch(_){}}
+addEventListener('hashchange',go);if(document.readyState==='loading')addEventListener('DOMContentLoaded',function(){setTimeout(go,350)});else setTimeout(go,350);})();</script><script id="kr-wa">(function(){var N="Você recebe plantas, condições de pagamento e uma simulação sem compromisso. Sem ligação, só pelo WhatsApp.";
 if(N){var L=[].filter.call(document.querySelectorAll('a.sm-btn-gold[href*="wa.me/"],a.lt-btn-gold[href*="wa.me/"]'),function(a){
 if(/sticky/.test(a.getAttribute('data-origem')||''))return false;
 for(var e=a;e&&e!==document.body;e=e.parentElement){var p=getComputedStyle(e).position;if((p==='fixed'||p==='sticky')&&e.offsetHeight<200)return false;}return true;});
