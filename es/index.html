@@ -473,7 +473,7 @@ fbq('track', 'PageView');
 .g-pm{margin-left:0;gap:3px;padding-left:11px}.g-pm small{font-size:8px;letter-spacing:1.8px}.g-pm img{height:22px}}
 </style>
 <script id="krsanta-js">addEventListener('DOMContentLoaded',function(){var p=document.querySelector('.kr-pm');if(!p)return;var n=p.parentNode;function f(){p.classList.add('ok');p.classList.remove('off');if(n.scrollWidth>n.clientWidth+1){p.classList.remove('ok');p.classList.add('off');}}f();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(f);addEventListener('load',f);setTimeout(f,1500);addEventListener('resize',f);});</script>
-</head>
+<style id="kr-simf">@media (min-width:901px){#fForm.lf,#sForm.sim-form{grid-template-columns:1fr auto}#sForm.sim-form.c3{grid-template-columns:1fr 1fr auto}}</style></head>
 <body>
 <nav class="lt-nav" id="ltNav">
   <a href="./" class="kr-lg lt-brand" aria-label="KR Corretores de Imóveis"><img src="../images/logo-kr.svg" alt="KR Corretores de Imóveis" width="66" height="34"><span class="kr-sub">Corredores Inmobiliarios</span></a><span class="kr-pm"><small>Socios</small><img src="../images/logo-santa-branca.webp" alt="Santa Imóveis" width="64" height="27"></span>
@@ -616,9 +616,9 @@ fbq('track', 'PageView');
     <p>Ricardo selecciona proyectos en Itapema y Porto Belo para su plan y se los envía por WhatsApp.</p>
     <ul class="sim-perks"><li>3 proyectos reales, con precios y condiciones</li><li>Su simulación en PDF, con nuestra marca, para descargar</li><li>Sin compromiso</li></ul>
     <form class="sim-form c3" id="sForm" novalidate>
-      <div><label for="sName">Su nombre</label><input id="sName" autocomplete="name" required></div>
+      <div><label for="sName">Su nombre <small>(opcional)</small></label><input id="sName" autocomplete="name"></div>
       <div><label for="sCountry">País</label><select id="sCountry"><option>Argentina</option><option>Uruguay</option><option>Paraguay</option><option>Chile</option><option>España</option><option>Estados Unidos</option><option>México</option><option>Colombia</option><option>Perú</option><option>Bolivia</option><option>Otro</option></select></div>
-      <div><label for="sPhone">Su WhatsApp con código de país</label><input id="sPhone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+54 9 11 1234 5678" required></div>
+      <input id="sPhone" type="hidden" value="">
       <button type="submit" class="lt-btn lt-btn-gold"><span class="lt-dot"></span>Quiero los 3 proyectos</button>
     </form>
     <p class="sim-err" id="sErr"></p>
@@ -791,11 +791,11 @@ fbq('track', 'PageView');
     e.preventDefault(); calc();
     var name = $('sName').value.trim(), phone = $('sPhone').value.trim(), digits = phone.replace(/\D/g, ''), err = $('sErr');
     var okPhone = lang === 'pt' ? (digits.length >= 10 && digits.length <= 13) : (digits.length >= 8 && digits.length <= 15);
-    if (!name) { err.textContent = L.badName; err.style.display = 'block'; $('sName').focus(); return; }
-    if (!okPhone) { err.textContent = L.bad; err.style.display = 'block'; $('sPhone').focus(); return; }
+    
+    
     err.style.display = 'none';
     var c = $('sCountry'); var d = Object.assign({}, last, { name: name, phone: phone, country: c ? c.value : '' });
-    var url = 'https://wa.me/5555999147822?text=' + encodeURIComponent(MSG(d));
+    var url = 'https://wa.me/5555999147822?text=' + encodeURIComponent(MSG(d).replace(/^[^:\n]+: *\n/gm, ''));
     try {
       gtag('event', 'generate_lead', { simulador: 'fluxo_construtora', idioma: lang, valor_imovel: cur === 'USD' ? Math.round(num($('sPrice').value) * rate) : num($('sPrice').value) });
       gtag('event', 'conversion', { 'send_to': 'AW-18162751528/-g3KCPn-ksAcEKiw1tRD', 'value': 1.0, 'currency': 'BRL' });
