@@ -554,7 +554,7 @@ fbq('track', 'PageView');
 </footer>
 <div class="lt-sticky" id="ltSticky" role="region" aria-label="Falar com Ricardo Mello">
   <span>Ricardo atende o litoral de SC · resposta pelo WhatsApp</span>
-  <a href="https://wa.me/5555999147822?text=Ol%C3%A1%20Ricardo!%20Vim%20pela%20p%C3%A1gina%20%22Comprar%20no%20litoral%20morando%20longe%22%20do%20site%20e%20quero%20conversar%20sobre%20im%C3%B3veis%20no%20litoral%20de%20SC." target="_blank" rel="noopener" class="lt-btn lt-btn-gold" data-corretor="Ricardo" data-origem="litoral_comprar-imovel-litoral-sc-outro-estado_sticky"><span class="lt-dot"></span>Falar com Ricardo Mello</a>
+  <a href="https://wa.me/5555999147822?text=Ol%C3%A1%20Ricardo!%20Vim%20pelo%20site%20e%20quero%20conversar%20sobre%20im%C3%B3veis%20no%20litoral%20de%20SC." target="_blank" rel="noopener" class="lt-btn lt-btn-gold" data-corretor="Ricardo" data-origem="litoral_comprar-imovel-litoral-sc-outro-estado_sticky"><span class="lt-dot"></span>Falar com Ricardo Mello</a>
 </div>
 <script>
 (function () {
@@ -587,5 +587,29 @@ fbq('track', 'PageView');
   });
 })();
 </script>
-</body>
+<script id="kr-wa">(function(){var N="Você recebe uma simulação de pagamento sem compromisso, com entrada e parcelas. Sem ligação, só pelo WhatsApp.";
+if(N){var L=[].filter.call(document.querySelectorAll('a.sm-btn-gold[href*="wa.me/"],a.lt-btn-gold[href*="wa.me/"]'),function(a){
+if(/sticky/.test(a.getAttribute('data-origem')||''))return false;
+for(var e=a;e&&e!==document.body;e=e.parentElement){var p=getComputedStyle(e).position;if((p==='fixed'||p==='sticky')&&e.offsetHeight<200)return false;}return true;});
+if(L.length>1)L=[L[0],L[L.length-1]];L.forEach(function(a){
+var c=a.parentElement,soLinks=c&&c!==document.body&&[].every.call(c.children,function(x){return x.tagName==='A'||x.tagName==='BUTTON'});
+var alvo=soLinks?c:a;if(alvo.nextElementSibling&&alvo.nextElementSibling.className==='kr-wa-nota')return;
+var s=document.createElement('p');s.className='kr-wa-nota';s.textContent=N;
+var ce=getComputedStyle(alvo.parentElement||alvo),cen=ce.textAlign==='center'||(ce.display.indexOf('flex')>=0&&ce.alignItems==='center'&&ce.flexDirection.indexOf('column')===0);s.style.cssText='margin:10px '+(cen?'auto':'0')+' 0;max-width:520px;font-size:13px;line-height:1.45;opacity:.78;text-align:'+(cen?'center':'left');
+alvo.insertAdjacentElement('afterend',s);});}
+var ua=navigator.userAgent,cel=/Android|iPhone|iPad|iPod|Mobile/i.test(ua)||(navigator.maxTouchPoints>1&&/Mac/.test(ua));
+var F=function fixMsg(s) {
+  const SIM = '$1 Vim pelo site. Pode me fazer uma simulação sem compromisso?';
+  return s
+    .replace(/^(Olá \S+!) Vim pela página do .+? no site\. (Vi .+)$/, '$1 $2')
+    .replace(/^(Olá \S+!) Vim pela página (?:".+?"|de Santa Maria) do site e quero uma simulação gratuita\.$/, SIM)
+    .replace(/^(Olá \S+!) Vim pela página ".+?" do site e quero (.+)$/, '$1 Vim pelo site e quero $2')
+    .replace(/^(Olá \S+!) Vim pela página ".+?" do site\. /, '$1 ')
+    .replace(/ no site e quero saber mais detalhes( de cada planta)?\.$/, (m, p) => ` no site. Pode me mandar mais detalhes${p || ''}?`);
+};
+document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.target.closest('a[href*="wa.me/"],a[href*="web.whatsapp.com/send"]');if(!a)return;
+var m=a.href.match(/(?:wa\.me\/|phone=)(\d+)(?:[?&]text=([^#&]*))?/);if(!m)return;var t='';
+if(m[2]){try{t=encodeURIComponent(F(decodeURIComponent(m[2])));}catch(e){t=m[2];}}
+a.href=cel?'https://wa.me/'+m[1]+(t?'?text='+t:''):'https://web.whatsapp.com/send?phone='+m[1]+(t?'&text='+t:'');a.target='_blank';},true);
+})();</script></body>
 </html>

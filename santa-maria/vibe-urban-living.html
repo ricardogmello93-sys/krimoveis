@@ -841,7 +841,7 @@ fbq('track', 'PageView');
     <div class="vm-sec vm-s-obra"><h4>Andamento da obra</h4><div class="vm-obra"><div><i></i></div><p class="vm-sub"></p></div></div>
     <div class="vm-sec vm-s-mais"><h4></h4><div class="vm-mini"></div></div>
     <div class="vm-sec vm-s-viz"><h4>Outros empreendimentos por perto</h4><div class="vm-mini"></div></div>
-    <div class="vm-cta"><p class="vm-ctap">Quer saber mais sobre este empreendimento?</p><a class="sm-btn sm-btn-gold vm-wa" href="https://wa.me/5555991346393?text=Ol%C3%A1%20Kamila!%20Vi%20o%20Vibe%20Urban%20Living%20no%20site%20e%20quero%20saber%20mais%20detalhes." data-origem="sm_pagina_vibe" target="_blank" rel="noopener" data-corretor="Kamila"><span class="sm-dot"></span>Quero saber mais detalhes com a Kamila</a><a class="vm-prop" href="#" hidden></a></div>
+    <div class="vm-cta"><p class="vm-ctap">Quer saber mais sobre este empreendimento?</p><a class="sm-btn sm-btn-gold vm-wa" href="https://wa.me/5555991346393?text=Ol%C3%A1%20Kamila!%20Vi%20o%20Vibe%20Urban%20Living%20no%20site.%20Pode%20me%20mandar%20mais%20detalhes%3F" data-origem="sm_pagina_vibe" target="_blank" rel="noopener" data-corretor="Kamila"><span class="sm-dot"></span>Quero saber mais detalhes com a Kamila</a><a class="vm-prop" href="#" hidden></a></div>
   </div>
 </div>
 <div class="vm-lb" id="vmLb"><img alt=""></div>
@@ -856,7 +856,7 @@ fbq('track', 'PageView');
 
 <div class="sticky" id="smSticky" role="region" aria-label="Falar com os corretores">
   <span>Simulação gratuita e sem compromisso</span>
-  <a href="https://wa.me/5555991346393?text=Ol%C3%A1%20Kamila!%20Vim%20pela%20p%C3%A1gina%20de%20Santa%20Maria%20do%20site%20e%20quero%20uma%20simula%C3%A7%C3%A3o%20gratuita." target="_blank" rel="noopener" class="sm-btn sm-btn-gold" data-corretor="Kamila" data-origem="sm_pagina_vibe_sticky"><span class="sm-dot"></span>Falar com Kamila Xavier</a>
+  <a href="https://wa.me/5555991346393?text=Ol%C3%A1%20Kamila!%20Vim%20pelo%20site.%20Pode%20me%20fazer%20uma%20simula%C3%A7%C3%A3o%20sem%20compromisso%3F" target="_blank" rel="noopener" class="sm-btn sm-btn-gold" data-corretor="Kamila" data-origem="sm_pagina_vibe_sticky"><span class="sm-dot"></span>Falar com Kamila Xavier</a>
 </div>
 
 <script>
@@ -1020,5 +1020,29 @@ fbq('track', 'PageView');
   if (smBar) { var smProg = function () { var h = document.documentElement, max = h.scrollHeight - h.clientHeight; smBar.style.transform = 'scaleX(' + (max > 0 ? h.scrollTop / max : 0).toFixed(4) + ')'; }; window.addEventListener('scroll', smProg, { passive: true }); smProg(); }
 })();
 </script>
-</body>
+<script id="kr-wa">(function(){var N="Você recebe plantas, condições de pagamento e uma simulação sem compromisso. Sem ligação, só pelo WhatsApp.";
+if(N){var L=[].filter.call(document.querySelectorAll('a.sm-btn-gold[href*="wa.me/"],a.lt-btn-gold[href*="wa.me/"]'),function(a){
+if(/sticky/.test(a.getAttribute('data-origem')||''))return false;
+for(var e=a;e&&e!==document.body;e=e.parentElement){var p=getComputedStyle(e).position;if((p==='fixed'||p==='sticky')&&e.offsetHeight<200)return false;}return true;});
+if(L.length>1)L=[L[0],L[L.length-1]];L.forEach(function(a){
+var c=a.parentElement,soLinks=c&&c!==document.body&&[].every.call(c.children,function(x){return x.tagName==='A'||x.tagName==='BUTTON'});
+var alvo=soLinks?c:a;if(alvo.nextElementSibling&&alvo.nextElementSibling.className==='kr-wa-nota')return;
+var s=document.createElement('p');s.className='kr-wa-nota';s.textContent=N;
+var ce=getComputedStyle(alvo.parentElement||alvo),cen=ce.textAlign==='center'||(ce.display.indexOf('flex')>=0&&ce.alignItems==='center'&&ce.flexDirection.indexOf('column')===0);s.style.cssText='margin:10px '+(cen?'auto':'0')+' 0;max-width:520px;font-size:13px;line-height:1.45;opacity:.78;text-align:'+(cen?'center':'left');
+alvo.insertAdjacentElement('afterend',s);});}
+var ua=navigator.userAgent,cel=/Android|iPhone|iPad|iPod|Mobile/i.test(ua)||(navigator.maxTouchPoints>1&&/Mac/.test(ua));
+var F=function fixMsg(s) {
+  const SIM = '$1 Vim pelo site. Pode me fazer uma simulação sem compromisso?';
+  return s
+    .replace(/^(Olá \S+!) Vim pela página do .+? no site\. (Vi .+)$/, '$1 $2')
+    .replace(/^(Olá \S+!) Vim pela página (?:".+?"|de Santa Maria) do site e quero uma simulação gratuita\.$/, SIM)
+    .replace(/^(Olá \S+!) Vim pela página ".+?" do site e quero (.+)$/, '$1 Vim pelo site e quero $2')
+    .replace(/^(Olá \S+!) Vim pela página ".+?" do site\. /, '$1 ')
+    .replace(/ no site e quero saber mais detalhes( de cada planta)?\.$/, (m, p) => ` no site. Pode me mandar mais detalhes${p || ''}?`);
+};
+document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.target.closest('a[href*="wa.me/"],a[href*="web.whatsapp.com/send"]');if(!a)return;
+var m=a.href.match(/(?:wa\.me\/|phone=)(\d+)(?:[?&]text=([^#&]*))?/);if(!m)return;var t='';
+if(m[2]){try{t=encodeURIComponent(F(decodeURIComponent(m[2])));}catch(e){t=m[2];}}
+a.href=cel?'https://wa.me/'+m[1]+(t?'?text='+t:''):'https://web.whatsapp.com/send?phone='+m[1]+(t?'&text='+t:'');a.target='_blank';},true);
+})();</script></body>
 </html>
