@@ -524,7 +524,26 @@ var c=a.parentElement,soLinks=c&&c!==document.body&&[].every.call(c.children,fun
 var alvo=soLinks?c:a;if(alvo.nextElementSibling&&alvo.nextElementSibling.className==='kr-wa-nota')return;
 var s=document.createElement('p');s.className='kr-wa-nota';s.textContent=N;
 var ce=getComputedStyle(alvo.parentElement||alvo),cen=ce.textAlign==='center'||(ce.display.indexOf('flex')>=0&&ce.alignItems==='center'&&ce.flexDirection.indexOf('column')===0);s.style.cssText='margin:10px '+(cen?'auto':'0')+' 0;max-width:520px;font-size:13px;line-height:1.45;opacity:.78;text-align:'+(cen?'center':'left');
-alvo.insertAdjacentElement('afterend',s);});}
+alvo.insertAdjacentElement('afterend',s);});
+var U="https://script.google.com/macros/s/AKfycbzglRu7GqfGnwZvC8NIXlja0rDWqe_Q1pTRtV4xoQJsDpF8ijOevOcq3TUI6jmsHug/exec",ul=L[L.length-1],nt=document.querySelectorAll('.kr-wa-nota');nt=nt[nt.length-1];
+if(U&&ul&&nt){var nm=ul.getAttribute('data-corretor')||(/999147822/.test(ul.href)?'Ricardo':'Kamila'),art=nm==='Ricardo'?'o':'a',al=nt.style.textAlign;
+var w=document.createElement('div');w.className='kr-chame';w.style.cssText='margin:12px '+(al==='center'?'auto':'0')+' 0;max-width:520px;font-size:14px;text-align:'+al;
+w.innerHTML='<button type="button" class="kr-ch-ab" style="background:none;border:0;padding:0;color:inherit;font:inherit;text-decoration:underline;text-underline-offset:3px;cursor:pointer;opacity:.9">Prefere que '+art+' '+nm+' te chame? Deixe seu WhatsApp</button>'
++'<form class="kr-ch-f" hidden style="margin-top:10px;text-align:left"><input name="site_url" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">'
++'<input name="nome" placeholder="Seu nome (opcional)" autocomplete="name" style="'+'width:100%;margin:0 0 8px;padding:12px 14px;border-radius:12px;border:1px solid rgba(127,127,127,.45);background:rgba(127,127,127,.08);color:inherit;font:inherit">'
++'<input name="whatsapp" type="tel" inputmode="tel" autocomplete="tel" placeholder="Seu WhatsApp com DDD" required style="width:100%;margin:0 0 8px;padding:12px 14px;border-radius:12px;border:1px solid rgba(127,127,127,.45);background:rgba(127,127,127,.08);color:inherit;font:inherit">'
++'<label style="display:flex;gap:8px;align-items:flex-start;font-size:13px;opacity:.85;margin:2px 0 12px;cursor:pointer"><input type="checkbox" name="novidades" value="sim" style="margin-top:3px"> Quero receber lançamentos e oportunidades pelo WhatsApp</label>'
++'<button type="submit" class="'+ul.className.replace(/\b(vm-wa|ltm-wa)\b/g,'')+'" style="width:100%;border:0;cursor:pointer">Quero que '+art+' '+nm+' me chame</button>'
++'<p class="kr-ch-m" style="font-size:13px;margin:8px 0 0;opacity:.85"></p></form>';
+nt.insertAdjacentElement('afterend',w);var f=w.querySelector('form'),mg=w.querySelector('.kr-ch-m');
+w.querySelector('.kr-ch-ab').onclick=function(){f.hidden=!f.hidden;if(!f.hidden)f.whatsapp.focus();};
+f.onsubmit=function(ev){ev.preventDefault();var d=f.whatsapp.value.replace(/\D/g,'');if(d.length<10||d.length>13){mg.textContent='Confira o WhatsApp: precisa ter DDD e número.';return;}
+var b=new URLSearchParams();b.append('nome',f.nome.value);b.append('whatsapp',f.whatsapp.value);b.append('novidades',f.novidades.checked?'sim':'');b.append('site_url',f.site_url.value);
+b.append('pedido','Pediu para ser chamado');b.append('pagina',location.pathname);b.append('corretor',nm);
+f.querySelector('[type=submit]').disabled=true;mg.textContent='Enviando...';
+fetch(U,{method:'POST',mode:'no-cors',body:b}).then(function(){f.innerHTML='<p style="margin:0;font-size:14px">Pronto! '+(art==='a'?'A ':'O ')+nm+' vai te chamar no WhatsApp em breve.</p>';
+try{gtag('event','generate_lead',{origem:'me_chame',corretor:nm});fbq('track','Lead',{content_name:'me_chame'});}catch(_){}})
+.catch(function(){f.querySelector('[type=submit]').disabled=false;mg.textContent='Não consegui enviar. Tente de novo ou use o botão do WhatsApp.';});};}}
 var ua=navigator.userAgent,cel=/Android|iPhone|iPad|iPod|Mobile/i.test(ua)||(navigator.maxTouchPoints>1&&/Mac/.test(ua));
 var F=function fixMsg(s) {
   const SIM = '$1 Vim pelo site. Pode me fazer uma simulação sem compromisso?';
