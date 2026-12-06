@@ -531,7 +531,7 @@ fbq('track', 'PageView');
 @media (max-width:760px){.kx-emps{grid-template-columns:1fr 1fr}.kx-emps img{height:96px}}
 @media (max-width:760px){.kx-emps b{font-size:17px}.kx-emps div{padding:10px 11px 12px}.kx-emps span{font-size:12px}}
 </style>
-<style id="kr-simf">@media (min-width:901px){#fForm.lf,#sForm.sim-form{grid-template-columns:1fr auto}#sForm.sim-form.c3{grid-template-columns:1fr 1fr auto}}</style><style id="krsanta">
+<style id="krsanta">
 .kr-pm{display:inline-flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:5px;margin-left:18px;padding:2px 0 2px 18px;border-left:1px solid rgba(201,168,76,.34);line-height:1;flex:none}
 .kr-pm small{font:500 8.5px/1 'DM Sans',system-ui,sans-serif;letter-spacing:2.2px;text-transform:uppercase;color:#d8cba6;opacity:.85}
 .kr-pm img{display:block;height:27px;width:auto;opacity:.95}
@@ -551,7 +551,7 @@ fbq('track', 'PageView');
 .g-pm{margin-left:0;gap:3px;padding-left:11px}.g-pm small{font-size:8px;letter-spacing:1.8px}.g-pm img{height:22px}}
 </style>
 <script id="krsanta-js">addEventListener('DOMContentLoaded',function(){var p=document.querySelector('.kr-pm');if(!p)return;var n=p.parentNode;function f(){p.classList.add('ok');p.classList.remove('off');if(n.scrollWidth>n.clientWidth+1){p.classList.remove('ok');p.classList.add('off');}}f();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(f);addEventListener('load',f);setTimeout(f,1500);addEventListener('resize',f);});</script>
-<style id="kr-ltmfix">.ltm a.lt-btn-gold,.ltm a.sm-btn-gold{color:#14110a!important}</style></head>
+<style id="kr-ltmfix">.ltm a.lt-btn-gold,.ltm a.sm-btn-gold{color:#14110a!important}</style><style id="kr-simf">#fForm.lf,#sForm.sim-form{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end}#sForm.sim-form>div{flex:1 1 220px}#fForm.lf>button,#sForm.sim-form>button{width:auto;min-width:280px}@media (max-width:900px){#fForm.lf>button,#sForm.sim-form>button{width:100%}}</style></head>
 <body>
 <nav class="sm-nav" id="smNav">
   <a href="./" class="kr-lg sm-brand" aria-label="KR Corretores de Imóveis · início"><img src="images/logo-kr.svg" alt="KR Corretores de Imóveis" width="66" height="34"><span class="kr-sub">Corretores de Imóveis</span></a><span class="kr-pm"><small>Parceiros</small><img src="images/logo-santa-branca.webp" alt="Santa Imóveis" width="64" height="27"></span>
@@ -604,7 +604,7 @@ fbq('track', 'PageView');
     <p>A Kamila calcula com os bancos e responde pelo WhatsApp, sem custo:</p>
     <ul><li>Quanto o banco financia</li><li>Valor da parcela</li><li>Entrada necessária</li><li>Se você tem direito a subsídio</li></ul>
     <form class="lf" id="fForm" novalidate>
-      <div><label for="fNome">Seu nome <small>(opcional)</small></label><input id="fNome" autocomplete="name"></div>
+      <input id="fNome" type="hidden" value="">
       <input id="fFone" type="hidden" value="">
       <button type="submit" class="sm-btn sm-btn-gold"><span class="sm-dot"></span>Receber no WhatsApp</button>
     </form>
@@ -659,7 +659,7 @@ fbq('track', 'PageView');
     <p>A Kamila responde pelo WhatsApp com lançamentos reais de Santa Maria e as condições de hoje. Durante a obra, as construtoras avaliam propostas.</p>
     <ul class="sim-perks"><li>Lançamentos de Santa Maria que cabem na parcela</li><li>Sua simulação em PDF para baixar</li><li>Sem compromisso</li></ul>
     <form class="sim-form" id="sForm" novalidate>
-      <div><label for="sName">Seu nome <small>(opcional)</small></label><input id="sName" autocomplete="name"></div>
+      <input id="sName" type="hidden" value="">
       
       <input id="sPhone" type="hidden" value="">
       <button type="submit" class="sm-btn sm-btn-gold"><span class="sm-dot"></span>Receber no WhatsApp</button>

@@ -461,7 +461,7 @@ fbq('track', 'PageView');
   gtag('config', 'AW-18162751528');
 </script>
 <style id="krsub">.kr-lg{display:inline-flex;flex-direction:column;align-items:center;gap:3px;line-height:1}.kr-sub{display:block;font:500 9.5px/1 'DM Sans',system-ui,sans-serif;letter-spacing:.9px;color:#e8d9b0;white-space:nowrap;opacity:.92}.sm-nav,.lt-nav{padding-top:11px!important;padding-bottom:11px!important}@media (max-width:760px){.kr-sub{font-size:8.5px;letter-spacing:.6px}.sm-nav,.lt-nav{padding-top:8px!important;padding-bottom:8px!important}}</style>
-<style id="kr-simf">@media (min-width:901px){#fForm.lf,#sForm.sim-form{grid-template-columns:1fr auto}#sForm.sim-form.c3{grid-template-columns:1fr 1fr auto}}</style><style id="krsanta">
+<style id="krsanta">
 .kr-pm{display:inline-flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:5px;margin-left:18px;padding:2px 0 2px 18px;border-left:1px solid rgba(201,168,76,.34);line-height:1;flex:none}
 .kr-pm small{font:500 8.5px/1 'DM Sans',system-ui,sans-serif;letter-spacing:2.2px;text-transform:uppercase;color:#d8cba6;opacity:.85}
 .kr-pm img{display:block;height:27px;width:auto;opacity:.95}
@@ -481,7 +481,7 @@ fbq('track', 'PageView');
 .g-pm{margin-left:0;gap:3px;padding-left:11px}.g-pm small{font-size:8px;letter-spacing:1.8px}.g-pm img{height:22px}}
 </style>
 <script id="krsanta-js">addEventListener('DOMContentLoaded',function(){var p=document.querySelector('.kr-pm');if(!p)return;var n=p.parentNode;function f(){p.classList.add('ok');p.classList.remove('off');if(n.scrollWidth>n.clientWidth+1){p.classList.remove('ok');p.classList.add('off');}}f();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(f);addEventListener('load',f);setTimeout(f,1500);addEventListener('resize',f);});</script>
-<style id="kr-ltmfix">.ltm a.lt-btn-gold,.ltm a.sm-btn-gold{color:#14110a!important}</style></head>
+<style id="kr-ltmfix">.ltm a.lt-btn-gold,.ltm a.sm-btn-gold{color:#14110a!important}</style><style id="kr-simf">#fForm.lf,#sForm.sim-form{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end}#sForm.sim-form>div{flex:1 1 220px}#fForm.lf>button,#sForm.sim-form>button{width:auto;min-width:280px}@media (max-width:900px){#fForm.lf>button,#sForm.sim-form>button{width:100%}}</style></head>
 <body>
 <nav class="lt-nav sub" id="ltNav">
   <a href="../" class="kr-lg lt-brand" aria-label="KR Corretores de Imóveis · início"><img src="../images/logo-kr.svg" alt="KR Corretores de Imóveis" width="66" height="34"><span class="kr-sub">Corretores de Imóveis</span></a><span class="kr-pm"><small>Parceiros</small><img src="../images/logo-santa-branca.webp" alt="Santa Imóveis" width="64" height="27"></span>
@@ -574,7 +574,7 @@ fbq('track', 'PageView');
     <p>O Ricardo calcula com os bancos e responde pelo WhatsApp, sem custo, com imóveis em Itapema e Porto Belo que cabem na parcela:</p>
     <ul><li>Quanto o banco financia</li><li>Valor da parcela</li><li>Entrada necessária</li><li>Se você tem direito a subsídio</li></ul>
     <form class="lf" id="fForm" novalidate>
-      <div><label for="fNome">Seu nome <small>(opcional)</small></label><input id="fNome" autocomplete="name"></div>
+      <input id="fNome" type="hidden" value="">
       <input id="fFone" type="hidden" value="">
       <button type="submit" class="lt-btn lt-btn-gold"><span class="lt-dot"></span>Receber no WhatsApp</button>
     </form>
@@ -622,7 +622,7 @@ fbq('track', 'PageView');
     <p>O Ricardo seleciona empreendimentos de Itapema e Porto Belo para o seu fluxo e manda pelo WhatsApp.</p>
     <ul class="sim-perks"><li>3 lançamentos reais, com valores e condições</li><li>Sua simulação em PDF, com a nossa marca, para baixar</li><li>Sem compromisso</li></ul>
     <form class="sim-form" id="sForm" novalidate>
-      <div><label for="sName">Seu nome <small>(opcional)</small></label><input id="sName" autocomplete="name"></div>
+      <input id="sName" type="hidden" value="">
       
       <input id="sPhone" type="hidden" value="">
       <button type="submit" class="lt-btn lt-btn-gold"><span class="lt-dot"></span>Quero os 3 lançamentos</button>
