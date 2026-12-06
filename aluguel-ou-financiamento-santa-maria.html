@@ -341,13 +341,47 @@ fbq('track', 'PageView');
 .g-pm{margin-left:0;gap:3px;padding-left:11px}.g-pm small{font-size:8px;letter-spacing:1.8px}.g-pm img{height:22px}}
 </style>
 <script id="krsanta-js">addEventListener('DOMContentLoaded',function(){var p=document.querySelector('.kr-pm');if(!p)return;var n=p.parentNode;function f(){p.classList.add('ok');p.classList.remove('off');if(n.scrollWidth>n.clientWidth+1){p.classList.remove('ok');p.classList.add('off');}}f();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(f);addEventListener('load',f);setTimeout(f,1500);addEventListener('resize',f);});</script>
-<style id="kr-ltmfix">.ltm a.lt-btn-gold,.ltm a.sm-btn-gold{color:#14110a!important}</style></head>
+<style id="kr-ltmfix">.ltm a.lt-btn-gold,.ltm a.sm-btn-gold{color:#14110a!important}</style><style id="smn-css">
+.smn-link{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:rgba(244,242,238,.62);text-decoration:none;white-space:nowrap;transition:color .2s;margin-right:18px}
+.smn-link:hover,.smn-link.on{color:#f4f2ee}
+.smn-cta{display:inline-flex;align-items:center;gap:8px;margin-left:12px;font-size:12px;font-weight:500;letter-spacing:1.5px;text-transform:uppercase;text-decoration:none;color:#14110a;background:linear-gradient(135deg,#f3eadb,#e2c77e);padding:9px 16px;border-radius:100px;white-space:nowrap}
+.smn-dot{width:8px;height:8px;border-radius:50%;background:#25D366;box-shadow:0 0 0 3px rgba(37,211,102,.2);flex-shrink:0}
+.smn-btn{display:inline-flex;align-items:center;gap:8px;margin-left:10px;padding:8px 14px;border-radius:100px;border:1px solid rgba(226,199,126,.5);background:rgba(226,199,126,.08);color:#e2c77e;font:500 12px 'DM Sans',sans-serif;letter-spacing:1.5px;text-transform:uppercase;cursor:pointer;white-space:nowrap}
+.smn-btn:hover{background:rgba(226,199,126,.16)}
+.smn-btn svg{width:16px;height:16px}
+html.smn-lock{overflow:hidden}
+.smn{position:fixed;inset:0;z-index:300;background:rgba(6,4,16,0);transition:background .3s}
+.smn.open{background:rgba(6,4,16,.62)}
+.smn-p{position:absolute;top:0;right:0;bottom:0;width:min(440px,100vw);overflow-y:auto;overscroll-behavior:contain;padding:18px 22px calc(28px + env(safe-area-inset-bottom));background:linear-gradient(180deg,#1b1442,#0b091c 60%);border-left:1px solid rgba(226,199,126,.25);box-shadow:-30px 0 60px rgba(0,0,0,.45);transform:translateX(104%);transition:transform .32s cubic-bezier(.2,.7,.2,1);font-family:'DM Sans',system-ui,sans-serif}
+.smn.open .smn-p{transform:none}
+.smn-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:14px}
+.smn-top span{font-size:11px;letter-spacing:3px;text-transform:uppercase;color:#c4b8f7}
+.smn-x{width:40px;height:40px;border-radius:50%;border:1px solid rgba(196,184,247,.2);background:rgba(255,255,255,.05);color:#f4f2ee;font-size:24px;line-height:1;cursor:pointer}
+.smn a{text-decoration:none;color:#f4f2ee}
+.smn-home{display:block;padding:16px 18px;border-radius:18px;border:1px solid rgba(196,184,247,.2);background:rgba(157,147,237,.1)}
+.smn-home.on{border-color:rgba(226,199,126,.6);background:rgba(226,199,126,.08)}
+.smn-home strong{display:block;font-family:'Cormorant Garamond',Georgia,serif;font-size:26px;font-weight:400}
+.smn-home span{display:block;font-size:13px;color:rgba(244,242,238,.72);margin-top:2px}
+.smn-home em{display:inline-block;margin-top:6px;font-style:normal;font-size:9.5px;letter-spacing:1.6px;text-transform:uppercase;color:#14110a;background:#e2c77e;padding:3px 8px;border-radius:100px}
+.smn-h{margin:22px 0 8px;font-size:11px;letter-spacing:2.6px;text-transform:uppercase;color:#c4b8f7}
+.smn-gl{display:grid;gap:2px}
+.smn-gl a{display:block;padding:10px 14px;border-radius:12px;border:1px solid transparent}
+.smn-gl a:hover{background:rgba(255,255,255,.05)}
+.smn-gl a.on{border-color:rgba(226,199,126,.6);background:rgba(226,199,126,.08)}
+.smn-gl b{display:block;font-size:10.5px;letter-spacing:1.8px;text-transform:uppercase;color:#c4b8f7;font-weight:500}
+.smn-gl span{display:block;font-size:15px;color:#f4f2ee;margin-top:2px}
+.smn-gl a.sc b{color:#7fd3dc}
+.smn-wa{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;margin-top:24px;padding:15px;border-radius:100px;font-size:13px;font-weight:500;letter-spacing:1.6px;text-transform:uppercase;color:#14110a!important;background:linear-gradient(135deg,#f3eadb,#e2c77e 70%,#c9a84c)}
+@media (max-width:1400px){.smn-link{margin-right:12px;letter-spacing:1px}}
+@media (max-width:1120px){.smn-link{display:none}}
+@media (max-width:860px){.smn-cta{display:none}.smn-btn{padding:8px 10px;margin-left:8px}.smn-btn span{display:none}}
+</style></head>
 <body>
 <nav class="sm-nav" id="smNav">
   <a href="./" class="kr-lg sm-brand" aria-label="KR Corretores de Imóveis · início"><img src="images/logo-kr.svg" alt="KR Corretores de Imóveis" width="66" height="34"><span class="kr-sub">Corretores de Imóveis</span></a><span class="kr-pm"><small>Parceiros</small><img src="images/logo-santa-branca.webp" alt="Santa Imóveis" width="64" height="27"></span>
   <a href="santa-maria/" class="sm-back" id="smBack"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg><span>Voltar</span></a>
   <div class="sm-sp"></div>
-  <div class="sm-reg"><a href="santa-maria/" class="on">Santa Maria</a><a href="litoral-sc/" class="sc"><i></i>Litoral SC</a></div>
+  <!--smn--><a href="imoveis-na-planta-santa-maria.html" class="smn-link">Lançamentos</a><a href="santa-maria/#prontos" class="smn-link">Prontos</a><a href="mcmv-santa-maria.html" class="smn-link">MCMV</a><a href="casas-santa-maria.html" class="smn-link">Casas</a><!--/smn--><div class="sm-reg"><a href="santa-maria/" class="on">Santa Maria</a><a href="litoral-sc/" class="sc"><i></i>Litoral SC</a></div><!--smn--><a href="https://wa.me/5555991346393?text=Ol%C3%A1%20Kamila!%20Vim%20pelo%20site%20e%20quero%20ver%20im%C3%B3veis%20em%20Santa%20Maria." target="_blank" rel="noopener" class="smn-cta" data-corretor="Kamila" data-origem="sm_nav"><span class="smn-dot"></span>WhatsApp</a><button type="button" class="smn-btn" id="smnBtn" aria-controls="smnMenu" aria-expanded="false" aria-label="Menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>Menu</span></button><!--/smn-->
 </nav>
 
 <header class="g-hero">
@@ -537,5 +571,20 @@ document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.targe
 var m=a.href.match(/(?:wa\.me\/|phone=)(\d+)(?:[?&]text=([^#&]*))?/);if(!m)return;var t='';
 if(m[2]){try{t=encodeURIComponent(F(decodeURIComponent(m[2])));}catch(e){t=m[2];}}
 a.href=cel?'https://wa.me/'+m[1]+(t?'?text='+t:''):'https://web.whatsapp.com/send?phone='+m[1]+(t?'&text='+t:'');a.target='_blank';},true);
-})();</script></body>
+})();</script><div class="smn" id="smnMenu" role="dialog" aria-modal="true" aria-label="Menu" hidden>
+  <div class="smn-p">
+    <div class="smn-top"><span>Menu</span><button type="button" class="smn-x" aria-label="Fechar menu">×</button></div>
+    <a class="smn-home" href="santa-maria/"><strong>Santa Maria</strong><span>Lançamentos, prontos, casas, mapa e simulador</span></a>
+    <p class="smn-h">Comprar</p><div class="smn-gl"><a href="imoveis-na-planta-santa-maria.html"><b>Na planta</b><span>Lançamentos em Santa Maria</span></a><a href="santa-maria/#prontos"><b>Prontos</b><span>Prontos para morar</span></a><a href="mcmv-santa-maria.html"><b>MCMV</b><span>Minha Casa Minha Vida</span></a><a href="casas-santa-maria.html"><b>Casas</b><span>Casas e condomínios fechados</span></a><a href="terreno-lote-santa-maria.html"><b>Terrenos</b><span>Terrenos e lotes</span></a><a href="apartamento-2-dormitorios-santa-maria.html"><b>Apartamentos</b><span>Apartamento de 2 dormitórios</span></a></div>
+    <p class="smn-h">Bairros</p><div class="smn-gl"><a href="imoveis-camobi-santa-maria.html"><b>Camobi</b><span>Imóveis em Camobi, perto da UFSM</span></a><a href="imoveis-centro-santa-maria.html"><b>Centro</b><span>Imóveis no Centro</span></a></div>
+    <p class="smn-h">Simulador e guias</p><div class="smn-gl"><a href="simulador-financiamento-santa-maria.html"><b>Simulador</b><span>Simule financiamento ou pagamento direto</span></a><a href="financiamento-santa-maria.html"><b>Financiamento</b><span>Financiamento e FGTS em Santa Maria</span></a><a href="documentos-financiar-imovel-santa-maria.html"><b>Documentos</b><span>Documentos para financiar</span></a><a href="aluguel-ou-financiamento-santa-maria.html" class="on"><b>Aluguel</b><span>Sair do aluguel: vale a pena?</span></a><a href="investir-em-imoveis-santa-maria.html"><b>Investir</b><span>Investir em imóveis em Santa Maria</span></a><a href="comprar-imovel-santa-maria-morando-fora.html"><b>Outra cidade</b><span>Comprar morando fora</span></a><a href="vender-imovel-santa-maria.html"><b>Vender</b><span>Vender ou avaliar seu imóvel</span></a></div>
+    <p class="smn-h">Outra região</p><div class="smn-gl"><a href="litoral-sc/" class="sc"><b>Litoral SC</b><span>Itapema e Porto Belo com o Ricardo</span></a></div>
+    <a class="smn-wa" href="https://wa.me/5555991346393?text=Ol%C3%A1%20Kamila!%20Vim%20pelo%20site%20e%20quero%20ver%20im%C3%B3veis%20em%20Santa%20Maria." target="_blank" rel="noopener" data-corretor="Kamila" data-origem="sm_menu"><span class="smn-dot"></span>Falar com Kamila Xavier</a>
+  </div>
+</div><!--/smnMenu--><script id="smn-js">(function(){var m=document.getElementById('smnMenu'),o=document.getElementById('smnBtn');if(!m||!o)return;
+function set(v){if(v){m.hidden=false;requestAnimationFrame(function(){m.classList.add('open');});}else{m.classList.remove('open');setTimeout(function(){if(!m.classList.contains('open'))m.hidden=true;},320);}
+o.setAttribute('aria-expanded',v?'true':'false');document.documentElement.classList.toggle('smn-lock',v);if(v)setTimeout(function(){var x=m.querySelector('.smn-x');if(x)x.focus();},60);else o.focus();}
+o.addEventListener('click',function(){set(true);try{gtag('event','menu_open',{regiao:'sm'});}catch(_){}});
+m.addEventListener('click',function(e){if(e.target===m||e.target.closest('.smn-x'))set(false);else if(e.target.closest('a'))set(false);});
+addEventListener('keydown',function(e){if(e.key==='Escape'&&!m.hidden)set(false);});})();</script></body>
 </html>
