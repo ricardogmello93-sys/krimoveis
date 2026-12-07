@@ -776,6 +776,7 @@ fbq('track', 'PageView');
     var parts = [[d, '#e2c77e'], [bq * bp, '#79c2cd'], [k, '#9d93ed'], [pA * mA, '#e9dcc3'], [pB * mB, '#8a8476']], sum = parts.reduce(function (a, p) { return a + p[0]; }, 0) || 1;
     $('sBar').innerHTML = parts.map(function (p) { return '<i style="width:' + (p[0] / sum * 100) + '%;background:' + p[1] + '"></i>'; }).join('');
     last = window.__simLast = { parts: parts, price: money(price), alt: cur === 'USD' && rate ? '≈ ' + brl.format(price * rate) : '', downPct: d, down: f(d), boostQty: bq, boost: f(bp), every: every === 12 ? L.yearly : L.half, keysPct: k, keys: f(k), months: n, obra: M, mA: mA, mB: hasB ? mB : 0, monthly: f(pA), monthlyB: f(pB), pctObra: Math.round(pct), ok: S >= 0 };
+    try { document.dispatchEvent(new CustomEvent('sim:calc', { detail: Object.assign({ d: d, bq: bq, bp: bp, k: k, pA: pA, pB: pB }, last) })); } catch (_) {}
   }
   ['sDown', 'sBq', 'sBp', 'sKeys', 'sN', 'sObra', 'sMin'].forEach(function (id) { if ($(id)) $(id).addEventListener('input', calc); });
   // páginas em inglês e espanhol: busca a cotação do dia e passa para dólar; sem cotação, segue em reais
@@ -803,6 +804,7 @@ fbq('track', 'PageView');
     
     err.style.display = 'none';
     var c = $('sCountry'); var d = Object.assign({}, last, { name: name, phone: phone, country: c ? c.value : '' });
+    if (window.__simExtra) Object.assign(d, window.__simExtra(d));
     var url = 'https://wa.me/5555999147822?text=' + encodeURIComponent(MSG(d).replace(/^[^:\n]+: *\n/gm, ''));
     try {
       gtag('event', 'generate_lead', { simulador: 'fluxo_construtora', idioma: lang, valor_imovel: cur === 'USD' ? Math.round(num($('sPrice').value) * rate) : num($('sPrice').value) });
@@ -857,7 +859,7 @@ fbq('track', 'PageView');
       c.strokeStyle = 'rgba(226,199,126,0.55)'; c.lineWidth = 2; rr(c, 40, 40, W - 80, H - 80, 36); c.stroke();
       if (logo.naturalWidth) c.drawImage(logo, 90, 92, 140, 140 * 258 / 504);
       c.fillStyle = '#a9dde3'; c.font = '500 22px "DM Sans"'; c.textAlign = 'right'; c.fillText(L.imgSub.toUpperCase(), W - 90, 136); c.textAlign = 'left';
-      c.fillStyle = '#f4f2ee'; c.font = '300 66px "Cormorant Garamond"'; wrap(c, L.imgTitle, 90, 300, W - 180, 72);
+      c.fillStyle = '#f4f2ee'; c.font = '300 66px "Cormorant Garamond"'; wrap(c, d.imgTitle || L.imgTitle, 90, 300, W - 180, 72);
       c.fillStyle = 'rgba(230,244,245,0.7)'; c.font = '400 26px "DM Sans"'; c.fillText(L.imgFor + ' ' + d.name + ' · ' + new Date().toLocaleDateString(L.locale), 90, 360);
       c.fillStyle = 'rgba(6,24,32,0.55)'; rr(c, 90, 400, W - 180, 230, 28); c.fill(); c.strokeStyle = 'rgba(169,221,227,0.25)'; c.stroke();
       c.fillStyle = '#a9dde3'; c.font = '500 22px "DM Sans"'; c.fillText(L.monthlyA.toUpperCase(), 130, 456); c.textAlign = 'right'; c.fillText(L.imgPrice + ': ' + d.price, W - 130, 456); c.fillStyle = '#e2c77e'; c.font = '500 26px "DM Sans"'; c.fillText('✓ ' + d.pctObra + '% ' + L.imgPct, W - 130, 600); c.textAlign = 'left';
@@ -872,7 +874,7 @@ fbq('track', 'PageView');
         c.fillStyle = '#ffffff'; c.font = '500 30px "DM Sans"'; c.textAlign = 'right'; c.fillText(r[1], W - 90, y); c.textAlign = 'left';
         c.strokeStyle = 'rgba(169,221,227,0.14)'; c.lineWidth = 1; c.beginPath(); c.moveTo(90, y + 26); c.lineTo(W - 90, y + 24); c.stroke(); y += 66;
       });
-      c.fillStyle = 'rgba(230,244,245,0.55)'; c.font = '400 21px "DM Sans"'; wrap(c, L.imgNote, 90, y + 22, W - 180, 30);
+      c.fillStyle = 'rgba(230,244,245,0.55)'; c.font = '400 21px "DM Sans"'; wrap(c, d.imgNote || L.imgNote, 90, y + 22, W - 180, 30);
       c.strokeStyle = 'rgba(226,199,126,0.4)'; c.beginPath(); c.moveTo(90, 1176); c.lineTo(W - 90, 1176); c.stroke();
       c.fillStyle = '#f4f2ee'; c.font = '600 34px "Cormorant Garamond"'; c.fillText('Ricardo Mello', 90, 1226); var nw = c.measureText('Ricardo Mello').width; c.fillStyle = 'rgba(230,244,245,0.7)'; c.font = '400 22px "DM Sans"'; c.fillText('·  CRECI/RS 082996', 104 + nw, 1225);
       c.fillStyle = '#e2c77e'; c.font = '500 23px "DM Sans"'; c.fillText('WhatsApp +55 55 99914-7822 · krimoveissm.com.br', 90, 1266);
