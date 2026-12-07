@@ -854,7 +854,7 @@ fbq('track', 'PageView');
     q('.zh-bars').innerHTML = d.obra.map(function (b) { return '<div><span>' + b[0] + '<b>' + b[1] + '%</b></span><i><b data-w="' + b[1] + '"></b></i></div>'; }).join('');
     q('.zh-ficha').innerHTML = d.ficha.map(function (f) { return '<li>' + f + '</li>'; }).join('');
     q('.zh-lazer').innerHTML = d.lazer.map(function (f) { return '<span>' + f + '</span>'; }).join('');
-    q('.zh-mcta').innerHTML = waLink(d.cta || ('Olá Ricardo! Vi o ' + d.nome + ' da ZAH no site e quero saber mais detalhes.'), id + '_detalhe', d.ctaL || 'Chamar o Ricardo no WhatsApp', 'lt-btn lt-btn-gold') + (d.st !== 'pronto' && /^pt/i.test(document.documentElement.lang) ? (function (pn) { return '<a class="zh-prop" href="simulador-imovel-na-planta.html?modo=direto&emp=' + encodeURIComponent(pn) + '#direto">Montar minha proposta para o ' + pn + ' →</a>'; })(id === 'tenet' ? 'Tenet · Fase 2' : d.nome) : '');
+    q('.zh-mcta').innerHTML = waLink(d.cta || ('Olá Ricardo! Vi o ' + d.nome + ' da ZAH no site e quero saber mais detalhes.'), id + '_detalhe', d.ctaL || 'Chamar o Ricardo no WhatsApp', 'lt-btn lt-btn-gold') + (d.st !== 'pronto' && /^pt/i.test(document.documentElement.lang) ? (function (pn) { return '<a class="zh-prop" href="simulador-imovel-na-planta.html?modo=direto&emp=' + encodeURIComponent(pn) + '#direto">Montar minha proposta para o ' + pn + ' →</a>'; })(id === 'tenet' ? 'Tenet · Fase 2' : d.nome) : '') + (function () { var c = !PG && document.querySelector('.zh-more[data-open="' + id + '"]'), h = c && c.getAttribute('href'); return h && h.charAt(0) !== '#' ? '<a class="lt-btn lt-btn-ghost zh-pagina" href="' + h + '">Ver a página completa →</a>' : ''; })();
     var isT = id === 'tenet' || id === 'tenet2'; q('.zh-extra').style.display = isT ? '' : 'none';
     if (isT) setTimeout(function () { if (window.zhPanoShow) window.zhPanoShow('f2'); }, 700);
     modal.classList.add('open'); document.documentElement.style.overflow = 'hidden'; q('.zh-panel').scrollTop = 0; q('.zh-x').focus({ preventScroll: true });
@@ -865,7 +865,7 @@ fbq('track', 'PageView');
   var z3 = document.getElementById('zh3d');
   if (z3) {
     var openFromMap = function (id) { openDet(id === 'tenet' ? 'tenet2' : id); };
-    var loadZ3 = function () { import('../js/zah-3d.js?v=mxcmudvw').then(function (m) { return m.init(z3, { open: openFromMap }); }).catch(function () { z3.classList.add('nogl'); }); };
+    var loadZ3 = function () { import('../js/zah-3d.js?v=mxcq2vd5').then(function (m) { return m.init(z3, { open: openFromMap }); }).catch(function () { z3.classList.add('nogl'); }); };
     if ('IntersectionObserver' in window) { var oz = new IntersectionObserver(function (es) { if (es[0].isIntersecting) { oz.disconnect(); loadZ3(); } }, { rootMargin: '500px 0px' }); oz.observe(z3); } else loadZ3();
   }
   var vbox = modal.querySelector('.vp-video[data-yt]'), vcover = vbox ? vbox.innerHTML : '';
