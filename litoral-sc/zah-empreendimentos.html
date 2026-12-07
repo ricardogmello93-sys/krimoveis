@@ -864,16 +864,18 @@ fbq('track', 'PageView');
   // maquete do portfólio: carrega só quando a pessoa chega perto
   var z3 = document.getElementById('zh3d');
   if (z3) {
-    var openFromMap = function (id) { openDet(id === 'tenet' ? 'tenet2' : id); };
-    var loadZ3 = function () { import('../js/zah-3d.js?v=mxcq2vd5').then(function (m) { return m.init(z3, { open: openFromMap }); }).catch(function () { z3.classList.add('nogl'); }); };
+    var openFromMap = function (id) { id = id === 'tenet' ? 'tenet2' : id; var h = pagDe(id); if (h) location.href = h; else openDet(id); };
+    var loadZ3 = function () { import('../js/zah-3d.js?v=mxda5oi8').then(function (m) { return m.init(z3, { open: openFromMap }); }).catch(function () { z3.classList.add('nogl'); }); };
     if ('IntersectionObserver' in window) { var oz = new IntersectionObserver(function (es) { if (es[0].isIntersecting) { oz.disconnect(); loadZ3(); } }, { rootMargin: '500px 0px' }); oz.observe(z3); } else loadZ3();
   }
   var vbox = modal.querySelector('.vp-video[data-yt]'), vcover = vbox ? vbox.innerHTML : '';
   function closeDet() { if (vbox && vbox.querySelector('iframe')) { vbox.innerHTML = vcover; bindVideo(vbox); } modal.classList.remove('open'); document.documentElement.style.overflow = ''; if (lastFocus) try { lastFocus.focus(); } catch (_) {} }
-  document.querySelectorAll('[data-open]').forEach(function (b) { b.addEventListener('click', function (e) { if (e.metaKey || e.ctrlKey || e.shiftKey || e.button) return; e.preventDefault(); openDet(b.getAttribute('data-open')); }); });
-  document.querySelectorAll('.zh-card').forEach(function (c) { var ph = c.querySelector('.zh-ph'), id = c.querySelector('[data-open]').getAttribute('data-open'); ph.addEventListener('click', function () { openDet(id); }); c.querySelector('h3').style.cursor = 'pointer'; c.querySelector('h3').addEventListener('click', function () { openDet(id); }); });
+  /* 07/12 (usuário): em português, clicar num empreendimento abre a PÁGINA dele; a janela fica só no EN/ES (sem páginas próprias) */
+  var pagDe = function (id) { var l = document.querySelector('.zh-more[data-open="' + id + '"]'), h = l && l.getAttribute('href'); return h && h.charAt(0) !== '#' && !PG ? h : ''; };
+  document.querySelectorAll('[data-open]').forEach(function (b) { b.addEventListener('click', function (e) { if (e.metaKey || e.ctrlKey || e.shiftKey || e.button) return; if (pagDe(b.getAttribute('data-open'))) return; e.preventDefault(); openDet(b.getAttribute('data-open')); }); });
+  document.querySelectorAll('.zh-card').forEach(function (c) { var ph = c.querySelector('.zh-ph'), id = c.querySelector('[data-open]').getAttribute('data-open'); ph.addEventListener('click', function () { var h = pagDe(id); if (h) location.href = h; else openDet(id); }); c.querySelector('h3').style.cursor = 'pointer'; c.querySelector('h3').addEventListener('click', function () { var h = pagDe(id); if (h) location.href = h; else openDet(id); }); });
   q('.zh-x').addEventListener('click', function () { if (PG) location.href = 'zah-empreendimentos.html#portfolio'; else closeDet(); });
-  var hid = (location.hash || '').slice(1); if (PG && DATA[PG]) openDet(PG); else if (DATA[hid]) setTimeout(function () { var pf = document.getElementById('portfolio'); if (pf) pf.scrollIntoView(); openDet(hid); }, 350);
+  var hid = (location.hash || '').slice(1); if (PG && DATA[PG]) openDet(PG); else if (DATA[hid]) { if (pagDe(hid)) location.replace(pagDe(hid)); else setTimeout(function () { var pf = document.getElementById('portfolio'); if (pf) pf.scrollIntoView(); openDet(hid); }, 350); }
   modal.addEventListener('click', function (e) { if (e.target === modal && !PG) closeDet(); });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && modal.classList.contains('open') && !PG) closeDet(); });
   q('.zh-thumbs').addEventListener('click', function (e) { var b = e.target.closest('button'); if (!b) return; q('.zh-gal > img').src = b.getAttribute('data-src'); q('.zh-thumbs').querySelectorAll('button').forEach(function (x) { x.classList.toggle('on', x === b); }); });
