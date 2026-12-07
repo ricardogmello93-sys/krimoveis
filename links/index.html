@@ -160,9 +160,10 @@ if(/sticky/.test(a.getAttribute('data-origem')||''))return false;
 for(var e=a;e&&e!==document.body;e=e.parentElement){var p=getComputedStyle(e).position;if((p==='fixed'||p==='sticky')&&e.offsetHeight<200)return false;}return true;});
 if(G.length>1)G=[G[0],G[G.length-1]];
 G.forEach(function(a){if(a.nextElementSibling&&a.nextElementSibling.classList.contains('kr-chm-b'))return;var n=a.getAttribute('data-corretor')||(/999147822/.test(a.href)?'Ricardo':'Kamila');n=n.charAt(0).toUpperCase()+n.slice(1);var art=n==='Ricardo'?'o':'a';
-var g=document.createElement('button');g.type='button';g.className='kr-chm-b';g.textContent='Prefiro que '+art+' '+n+' me chame';
+// 06/12 (pedido do usuário): mesmo visual do botão do WhatsApp (mesmas classes douradas), não mais contornado/transparente
+var g=document.createElement('button');g.type='button';g.className=a.className.replace(/\b(vm-wa|ltm-wa)\b/g,'').trim()+' kr-chm-b';g.textContent='Prefiro que '+art+' '+n+' me chame';
 var p=a.parentElement,cp=getComputedStyle(p),fx=cp.display.indexOf('flex')>=0,cheio=a.offsetWidth>=p.clientWidth*0.85;
-g.style.cssText='display:inline-flex;align-items:center;justify-content:center;padding:14px 22px;border-radius:100px;border:1px solid rgba(226,199,126,.65);background:rgba(226,199,126,.06);color:#e2c77e;font:500 12.5px DM Sans,system-ui,sans-serif;letter-spacing:1.3px;text-transform:uppercase;cursor:pointer;white-space:normal;text-align:center;line-height:1.25;'+(cheio?'width:100%;margin-top:10px':(fx&&cp.columnGap!=='normal'&&cp.columnGap!=='0px'?'':'margin-left:10px'));
+g.style.cssText='border:0;cursor:pointer;font-family:inherit;'+(cheio?'width:100%;margin-top:10px':(fx&&cp.columnGap!=='normal'&&cp.columnGap!=='0px'?'':'margin-left:10px'));
 g.onclick=function(){abre(n,a.getAttribute('data-origem')||'');};a.insertAdjacentElement('afterend',g);});}
 poe();if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',function(){setTimeout(poe,150);});addEventListener('load',function(){setTimeout(poe,300);});}}
 var ua=navigator.userAgent,cel=/Android|iPhone|iPad|iPod|Mobile/i.test(ua)||(navigator.maxTouchPoints>1&&/Mac/.test(ua));

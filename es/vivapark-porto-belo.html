@@ -515,7 +515,14 @@ fbq('track', 'PageView');
 .g-pm{margin-left:0;gap:3px;padding-left:11px}.g-pm small{font-size:8px;letter-spacing:1.8px}.g-pm img{height:22px}}
 </style>
 <script id="krsanta-js">addEventListener('DOMContentLoaded',function(){var p=document.querySelector('.kr-pm');if(!p)return;var n=p.parentNode;function f(){p.classList.add('ok');p.classList.remove('off');if(n.scrollWidth>n.clientWidth+1){p.classList.remove('ok');p.classList.add('off');}}f();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(f);addEventListener('load',f);setTimeout(f,1500);addEventListener('resize',f);});</script>
-<style id="kr-ltmfix">.ltm a.lt-btn-gold,.ltm a.sm-btn-gold{color:#14110a!important}</style></head>
+<style id="kr-ltmfix">.ltm a.lt-btn-gold,.ltm a.sm-btn-gold{color:#14110a!important}</style><style id="ktel-css">.ktel{display:inline-flex;flex-shrink:0;align-items:center;gap:7px;margin:0 4px 0 12px;font:500 13px 'DM Sans',system-ui,sans-serif;letter-spacing:.4px;color:#e2c77e;text-decoration:none;white-space:nowrap}.ktel svg{width:16px;height:16px;flex-shrink:0}.ktel:hover{color:#f3eadb}
+/* mesmas regras nos dois lados (SM e litoral), pedido do usuário */
+.lt-nav .lt-nav-link,.smn-link{font-size:12px;letter-spacing:1.5px;margin-right:18px}
+@media (max-width:1580px){.lt-nav .lt-nav-link,.smn-link{display:none!important}}
+@media (max-width:1200px){.lt-nav .lt-nav-cta,.smn-cta{display:none!important}}
+@media (max-width:1000px){.lt-menu-btn span,.smn-btn span{display:none}.lt-menu-btn,.smn-btn{padding:8px 10px}}
+@media (max-width:1180px){.ktel span{display:none}.ktel{justify-content:center;width:38px;height:38px;margin:0 0 0 10px;border-radius:50%;border:1px solid rgba(226,199,126,.5);background:rgba(226,199,126,.08)}}
+@media (max-width:860px){.ktel{justify-content:center;width:40px;height:40px;margin:0 0 0 8px;border-radius:50%;border:1px solid rgba(226,199,126,.5);background:rgba(226,199,126,.08)}.ktel span{display:none}}</style></head>
 <body>
 <div class="vp-bar" id="vpBar" aria-hidden="true"></div>
 <nav class="lt-nav sub" id="ltNav">
@@ -524,7 +531,7 @@ fbq('track', 'PageView');
   <div class="lt-nav-sp"></div>
   <a href="./#empreendimentos" class="lt-nav-link">Emprendimientos</a>
   <div class="lang" role="navigation" aria-label="Idioma / Language"><a href="../litoral-sc/vivapark-porto-belo.html" hreflang="pt-BR" lang="pt-BR" class="" title="Português" aria-label="Português"><svg viewBox="0 0 28 20" aria-hidden="true"><rect width="28" height="20" fill="#229e45"/><path d="M14 2.6 25.4 10 14 17.4 2.6 10z" fill="#f8e509"/><circle cx="14" cy="10" r="4.6" fill="#2b49a3"/><path d="M9.5 9.2c3-.9 6.4-.5 9 1" stroke="#fff" stroke-width=".9" fill="none"/></svg><span>PT</span></a><a href="../en/vivapark-porto-belo.html" hreflang="en" lang="en" class="" title="English" aria-label="English"><svg viewBox="0 0 28 20" aria-hidden="true"><rect width="28" height="20" fill="#fff"/><rect y="0" width="28" height="1.5384615384615385" fill="#b22234"/><rect y="3.076923076923077" width="28" height="1.5384615384615385" fill="#b22234"/><rect y="6.153846153846154" width="28" height="1.5384615384615385" fill="#b22234"/><rect y="9.23076923076923" width="28" height="1.5384615384615385" fill="#b22234"/><rect y="12.307692307692308" width="28" height="1.5384615384615385" fill="#b22234"/><rect y="15.384615384615385" width="28" height="1.5384615384615385" fill="#b22234"/><rect y="18.46153846153846" width="28" height="1.5384615384615385" fill="#b22234"/><rect width="12" height="10.76923076923077" fill="#3c3b6e"/></svg><span>EN</span></a><a href="../es/vivapark-porto-belo.html" hreflang="es" lang="es" class="on" title="Español" aria-label="Español" aria-current="true"><svg viewBox="0 0 28 20" aria-hidden="true"><rect width="28" height="20" fill="#c60b1e"/><rect y="5" width="28" height="10" fill="#ffc400"/></svg><span>ES</span></a></div>
-  <a href="https://wa.me/5555999147822?text=%C2%A1Hola%20Ricardo!%20Encontr%C3%A9%20su%20sitio%20y%20me%20gustar%C3%ADa%20conocer%20inmuebles%20en%20Itapema%20y%20Porto%20Belo." target="_blank" rel="noopener" class="lt-nav-cta" data-corretor="Ricardo" data-origem="intl_es_vivapark_nav"><span class="lt-dot"></span>WhatsApp</a>
+  <!--ktel--><a href="tel:+5555999147822" class="ktel" aria-label="Llamar a Ricardo: (55) 99914-7822" data-corretor="Ricardo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 3.5h2.6l1.4 4-1.9 1.3a12 12 0 0 0 6.5 6.5l1.3-1.9 4 1.4v2.6a2 2 0 0 1-2.1 2A17 17 0 0 1 4.6 5.6a2 2 0 0 1 2-2.1z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg><span>(55) 99914-7822</span></a><!--/ktel--><a href="https://wa.me/5555999147822?text=%C2%A1Hola%20Ricardo!%20Encontr%C3%A9%20su%20sitio%20y%20me%20gustar%C3%ADa%20conocer%20inmuebles%20en%20Itapema%20y%20Porto%20Belo." target="_blank" rel="noopener" class="lt-nav-cta" data-corretor="Ricardo" data-origem="intl_es_vivapark_nav"><span class="lt-dot"></span>WhatsApp</a>
   <button type="button" class="lt-menu-btn" id="ltMenuBtn" aria-controls="ltMenu" aria-expanded="false" aria-label="Menú"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"/></svg><span>Menú</span></button>
 </nav>
 <!--LTMENU--><div class="ltm" id="ltMenu" role="dialog" aria-modal="true" aria-label="Menú" hidden>
@@ -538,7 +545,7 @@ fbq('track', 'PageView');
     <div class="ltm-gl"><a href="./#simulator"><b>Simulador de pagos</b><span>Vea cada cuota, de la entrada a las llaves</span></a></div>
     <p class="ltm-h">También en Brasil</p>
     <div class="ltm-gl"><a href="../santa-maria/" class="sm"><b>Santa Maria · RS</b><span>Sitio en portugués</span></a></div>
-    <a class="lt-btn lt-btn-gold ltm-wa" href="https://wa.me/5555999147822?text=%C2%A1Hola%20Ricardo!%20Encontr%C3%A9%20su%20sitio%20y%20me%20gustar%C3%ADa%20conocer%20inmuebles%20en%20Itapema%20y%20Porto%20Belo." target="_blank" rel="noopener" data-corretor="Ricardo" data-origem="intl_es_vivapark_menu"><span class="lt-dot"></span>Hablar con Ricardo Mello</a>
+    <a class="lt-btn lt-btn-gold ltm-wa" href="https://wa.me/5555999147822?text=%C2%A1Hola%20Ricardo!%20Encontr%C3%A9%20su%20sitio%20y%20me%20gustar%C3%ADa%20conocer%20inmuebles%20en%20Itapema%20y%20Porto%20Belo." target="_blank" rel="noopener" data-corretor="Ricardo" data-origem="intl_es_vivapark_menu"><span class="lt-dot"></span>Escribir a Ricardo por WhatsApp</a>
   </div>
 </div>
 <script>
@@ -760,7 +767,7 @@ fbq('track', 'PageView');
   <span class="lt-tag rv">Próximo paso</span>
   <h2 class="vp-h2 rv">Venga a conocer el <em>Vivapark</em> y el Vision de cerca</h2>
   <p class="vp-p rv" style="margin-left:auto;margin-right:auto">Cuénteme qué busca y le muestro las unidades disponibles, las condiciones actuales y agendo su visita al barrio.</p>
-  <div class="vp-cta rv"><a href="https://wa.me/5555999147822?text=%C2%A1Hola%20Ricardo!%20Vi%20la%20p%C3%A1gina%20del%20Vivapark%20y%20del%20Vision%20y%20quiero%20conocer%20el%20barrio%20y%20el%20emprendimiento." target="_blank" rel="noopener" class="lt-btn lt-btn-gold" data-corretor="Ricardo" data-origem="litoral_vivapark_final"><span class="lt-dot"></span>Hablar con Ricardo Mello</a></div>
+  <div class="vp-cta rv"><a href="https://wa.me/5555999147822?text=%C2%A1Hola%20Ricardo!%20Vi%20la%20p%C3%A1gina%20del%20Vivapark%20y%20del%20Vision%20y%20quiero%20conocer%20el%20barrio%20y%20el%20emprendimiento." target="_blank" rel="noopener" class="lt-btn lt-btn-gold" data-corretor="Ricardo" data-origem="litoral_vivapark_final"><span class="lt-dot"></span>Escribir a Ricardo por WhatsApp</a></div>
 </section>
 <p class="vp-note">La información sobre el Vivapark y el Vision proviene de la desarrolladora y de la prensa regional, y puede cambiar. Imágenes ilustrativas. Valores, áreas, plazos y disponibilidad deben confirmarse antes de cualquier decisión.</p>
 
@@ -896,9 +903,10 @@ if(/sticky/.test(a.getAttribute('data-origem')||''))return false;
 for(var e=a;e&&e!==document.body;e=e.parentElement){var p=getComputedStyle(e).position;if((p==='fixed'||p==='sticky')&&e.offsetHeight<200)return false;}return true;});
 if(G.length>1)G=[G[0],G[G.length-1]];
 G.forEach(function(a){if(a.nextElementSibling&&a.nextElementSibling.classList.contains('kr-chm-b'))return;var n=a.getAttribute('data-corretor')||(/999147822/.test(a.href)?'Ricardo':'Kamila');n=n.charAt(0).toUpperCase()+n.slice(1);var art=n==='Ricardo'?'o':'a';
-var g=document.createElement('button');g.type='button';g.className='kr-chm-b';g.textContent='Prefiro que '+art+' '+n+' me chame';
+// 06/12 (pedido do usuário): mesmo visual do botão do WhatsApp (mesmas classes douradas), não mais contornado/transparente
+var g=document.createElement('button');g.type='button';g.className=a.className.replace(/\b(vm-wa|ltm-wa)\b/g,'').trim()+' kr-chm-b';g.textContent='Prefiro que '+art+' '+n+' me chame';
 var p=a.parentElement,cp=getComputedStyle(p),fx=cp.display.indexOf('flex')>=0,cheio=a.offsetWidth>=p.clientWidth*0.85;
-g.style.cssText='display:inline-flex;align-items:center;justify-content:center;padding:14px 22px;border-radius:100px;border:1px solid rgba(226,199,126,.65);background:rgba(226,199,126,.06);color:#e2c77e;font:500 12.5px DM Sans,system-ui,sans-serif;letter-spacing:1.3px;text-transform:uppercase;cursor:pointer;white-space:normal;text-align:center;line-height:1.25;'+(cheio?'width:100%;margin-top:10px':(fx&&cp.columnGap!=='normal'&&cp.columnGap!=='0px'?'':'margin-left:10px'));
+g.style.cssText='border:0;cursor:pointer;font-family:inherit;'+(cheio?'width:100%;margin-top:10px':(fx&&cp.columnGap!=='normal'&&cp.columnGap!=='0px'?'':'margin-left:10px'));
 g.onclick=function(){abre(n,a.getAttribute('data-origem')||'');};a.insertAdjacentElement('afterend',g);});}
 poe();if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',function(){setTimeout(poe,150);});addEventListener('load',function(){setTimeout(poe,300);});}}
 var ua=navigator.userAgent,cel=/Android|iPhone|iPad|iPod|Mobile/i.test(ua)||(navigator.maxTouchPoints>1&&/Mac/.test(ua));
@@ -915,5 +923,5 @@ document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.targe
 var m=a.href.match(/(?:wa\.me\/|phone=)(\d+)(?:[?&]text=([^#&]*))?/);if(!m)return;var t='';
 if(m[2]){try{t=encodeURIComponent(F(decodeURIComponent(m[2])));}catch(e){t=m[2];}}
 a.href=cel?'https://wa.me/'+m[1]+(t?'?text='+t:''):'https://web.whatsapp.com/send?phone='+m[1]+(t?'&text='+t:'');a.target='_blank';},true);
-})();</script></body>
+})();</script><script id="ktel-js">document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a.ktel');if(!a)return;try{gtag('event','telefone_click',{corretor:a.getAttribute('data-corretor')});fbq('track','Contact');}catch(_){}});</script></body>
 </html>

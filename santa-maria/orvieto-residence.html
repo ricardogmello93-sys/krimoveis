@@ -841,7 +841,7 @@ fbq('track', 'PageView');
     <div class="vm-sec vm-s-obra"><h4>Andamento da obra</h4><div class="vm-obra"><div><i></i></div><p class="vm-sub"></p></div></div>
     <div class="vm-sec vm-s-mais"><h4></h4><div class="vm-mini"></div></div>
     <div class="vm-sec vm-s-viz"><h4>Outros empreendimentos por perto</h4><div class="vm-mini"></div></div>
-    <div class="vm-cta"><p class="vm-ctap">Quer saber mais sobre este empreendimento?</p><a class="sm-btn sm-btn-gold vm-wa" href="https://wa.me/5555991346393?text=Ol%C3%A1%20Kamila!%20Vi%20o%20Orvieto%20Residence%20no%20site.%20Pode%20me%20mandar%20mais%20detalhes%3F" data-origem="sm_pagina_orvieto" target="_blank" rel="noopener" data-corretor="Kamila"><span class="sm-dot"></span>Quero saber mais detalhes com a Kamila</a><a class="vm-prop" href="#" hidden></a></div>
+    <div class="vm-cta"><p class="vm-ctap">Quer saber mais sobre este empreendimento?</p><a class="sm-btn sm-btn-gold vm-wa" href="https://wa.me/5555991346393?text=Ol%C3%A1%20Kamila!%20Vi%20o%20Orvieto%20Residence%20no%20site.%20Pode%20me%20mandar%20mais%20detalhes%3F" data-origem="sm_pagina_orvieto" target="_blank" rel="noopener" data-corretor="Kamila"><span class="sm-dot"></span>Chamar a Kamila no WhatsApp</a><a class="vm-prop" href="#" hidden></a></div>
   </div>
 </div>
 <div class="vm-lb" id="vmLb"><img alt=""></div>
@@ -856,7 +856,7 @@ fbq('track', 'PageView');
 
 <div class="sticky" id="smSticky" role="region" aria-label="Falar com os corretores">
   <span>Simulação gratuita e sem compromisso</span>
-  <a href="https://wa.me/5555991346393?text=Ol%C3%A1%20Kamila!%20Vim%20pelo%20site.%20Pode%20me%20fazer%20uma%20simula%C3%A7%C3%A3o%20sem%20compromisso%3F" target="_blank" rel="noopener" class="sm-btn sm-btn-gold" data-corretor="Kamila" data-origem="sm_pagina_orvieto_sticky"><span class="sm-dot"></span>Falar com Kamila Xavier</a>
+  <a href="https://wa.me/5555991346393?text=Ol%C3%A1%20Kamila!%20Vim%20pelo%20site.%20Pode%20me%20fazer%20uma%20simula%C3%A7%C3%A3o%20sem%20compromisso%3F" target="_blank" rel="noopener" class="sm-btn sm-btn-gold" data-corretor="Kamila" data-origem="sm_pagina_orvieto_sticky"><span class="sm-dot"></span>Chamar a Kamila no WhatsApp</a>
 </div>
 
 <script>
@@ -1066,9 +1066,10 @@ if(/sticky/.test(a.getAttribute('data-origem')||''))return false;
 for(var e=a;e&&e!==document.body;e=e.parentElement){var p=getComputedStyle(e).position;if((p==='fixed'||p==='sticky')&&e.offsetHeight<200)return false;}return true;});
 if(G.length>1)G=[G[0],G[G.length-1]];
 G.forEach(function(a){if(a.nextElementSibling&&a.nextElementSibling.classList.contains('kr-chm-b'))return;var n=a.getAttribute('data-corretor')||(/999147822/.test(a.href)?'Ricardo':'Kamila');n=n.charAt(0).toUpperCase()+n.slice(1);var art=n==='Ricardo'?'o':'a';
-var g=document.createElement('button');g.type='button';g.className='kr-chm-b';g.textContent='Prefiro que '+art+' '+n+' me chame';
+// 06/12 (pedido do usuário): mesmo visual do botão do WhatsApp (mesmas classes douradas), não mais contornado/transparente
+var g=document.createElement('button');g.type='button';g.className=a.className.replace(/\b(vm-wa|ltm-wa)\b/g,'').trim()+' kr-chm-b';g.textContent='Prefiro que '+art+' '+n+' me chame';
 var p=a.parentElement,cp=getComputedStyle(p),fx=cp.display.indexOf('flex')>=0,cheio=a.offsetWidth>=p.clientWidth*0.85;
-g.style.cssText='display:inline-flex;align-items:center;justify-content:center;padding:14px 22px;border-radius:100px;border:1px solid rgba(226,199,126,.65);background:rgba(226,199,126,.06);color:#e2c77e;font:500 12.5px DM Sans,system-ui,sans-serif;letter-spacing:1.3px;text-transform:uppercase;cursor:pointer;white-space:normal;text-align:center;line-height:1.25;'+(cheio?'width:100%;margin-top:10px':(fx&&cp.columnGap!=='normal'&&cp.columnGap!=='0px'?'':'margin-left:10px'));
+g.style.cssText='border:0;cursor:pointer;font-family:inherit;'+(cheio?'width:100%;margin-top:10px':(fx&&cp.columnGap!=='normal'&&cp.columnGap!=='0px'?'':'margin-left:10px'));
 g.onclick=function(){abre(n,a.getAttribute('data-origem')||'');};a.insertAdjacentElement('afterend',g);});}
 poe();if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',function(){setTimeout(poe,150);});addEventListener('load',function(){setTimeout(poe,300);});}}
 var ua=navigator.userAgent,cel=/Android|iPhone|iPad|iPod|Mobile/i.test(ua)||(navigator.maxTouchPoints>1&&/Mac/.test(ua));

@@ -961,14 +961,21 @@ html.smn-lock{overflow:hidden}
 @media (max-width:1400px){.smn-link{margin-right:12px;letter-spacing:1px}}
 @media (max-width:1120px){.smn-link{display:none}}
 @media (max-width:860px){.smn-cta{display:none}.smn-btn{padding:8px 10px;margin-left:8px}.smn-btn span{display:none}}
-</style></head>
+</style><style id="ktel-css">.ktel{display:inline-flex;flex-shrink:0;align-items:center;gap:7px;margin:0 4px 0 12px;font:500 13px 'DM Sans',system-ui,sans-serif;letter-spacing:.4px;color:#e2c77e;text-decoration:none;white-space:nowrap}.ktel svg{width:16px;height:16px;flex-shrink:0}.ktel:hover{color:#f3eadb}
+/* mesmas regras nos dois lados (SM e litoral), pedido do usuário */
+.lt-nav .lt-nav-link,.smn-link{font-size:12px;letter-spacing:1.5px;margin-right:18px}
+@media (max-width:1580px){.lt-nav .lt-nav-link,.smn-link{display:none!important}}
+@media (max-width:1200px){.lt-nav .lt-nav-cta,.smn-cta{display:none!important}}
+@media (max-width:1000px){.lt-menu-btn span,.smn-btn span{display:none}.lt-menu-btn,.smn-btn{padding:8px 10px}}
+@media (max-width:1180px){.ktel span{display:none}.ktel{justify-content:center;width:38px;height:38px;margin:0 0 0 10px;border-radius:50%;border:1px solid rgba(226,199,126,.5);background:rgba(226,199,126,.08)}}
+@media (max-width:860px){.ktel{justify-content:center;width:40px;height:40px;margin:0 0 0 8px;border-radius:50%;border:1px solid rgba(226,199,126,.5);background:rgba(226,199,126,.08)}.ktel span{display:none}}</style></head>
 <body>
 <div class="smbar" id="smBar" aria-hidden="true"></div>
 
 <nav class="sm-nav" id="smNav">
   <a href="../" class="kr-lg sm-brand" aria-label="KR Corretores de Imóveis · início"><img src="../images/logo-kr.svg" alt="KR Corretores de Imóveis" width="66" height="34"><span class="kr-sub">Corretores de Imóveis</span></a><span class="kr-pm"><small>Parceiros</small><img src="../images/logo-santa-branca.webp" alt="Santa Imóveis" width="64" height="27"></span>
   <div class="sm-sp"></div>
-  <!--smn--><a href="../imoveis-na-planta-santa-maria.html" class="smn-link">Lançamentos</a><a href="../santa-maria/#prontos" class="smn-link">Prontos</a><a href="../mcmv-santa-maria.html" class="smn-link">MCMV</a><a href="../casas-santa-maria.html" class="smn-link">Casas</a><!--/smn--><div class="sm-reg"><a href="./" class="on">Santa Maria</a><a href="../litoral-sc/" class="sc"><i></i>Litoral SC</a></div><!--smn--><a href="https://wa.me/5555991346393?text=Ol%C3%A1%20Kamila!%20Vim%20pelo%20site%20e%20quero%20ver%20im%C3%B3veis%20em%20Santa%20Maria." target="_blank" rel="noopener" class="smn-cta" data-corretor="Kamila" data-origem="sm_nav"><span class="smn-dot"></span>WhatsApp</a><button type="button" class="smn-btn" id="smnBtn" aria-controls="smnMenu" aria-expanded="false" aria-label="Menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>Menu</span></button><!--/smn-->
+  <!--smn--><a href="../imoveis-na-planta-santa-maria.html" class="smn-link">Lançamentos</a><a href="../santa-maria/#prontos" class="smn-link">Prontos</a><a href="../mcmv-santa-maria.html" class="smn-link">MCMV</a><a href="../casas-santa-maria.html" class="smn-link">Casas</a><!--/smn--><div class="sm-reg"><a href="./" class="on">Santa Maria</a><a href="../litoral-sc/" class="sc"><i></i>Litoral SC</a></div><!--smn--><!--ktel--><a href="tel:+5555991346393" class="ktel" aria-label="Ligar para a Kamila: (55) 99134-6393" data-corretor="Kamila"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 3.5h2.6l1.4 4-1.9 1.3a12 12 0 0 0 6.5 6.5l1.3-1.9 4 1.4v2.6a2 2 0 0 1-2.1 2A17 17 0 0 1 4.6 5.6a2 2 0 0 1 2-2.1z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg><span>(55) 99134-6393</span></a><!--/ktel--><a href="https://wa.me/5555991346393?text=Ol%C3%A1%20Kamila!%20Vim%20pelo%20site%20e%20quero%20ver%20im%C3%B3veis%20em%20Santa%20Maria." target="_blank" rel="noopener" class="smn-cta" data-corretor="Kamila" data-origem="sm_nav"><span class="smn-dot"></span>WhatsApp</a><button type="button" class="smn-btn" id="smnBtn" aria-controls="smnMenu" aria-expanded="false" aria-label="Menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>Menu</span></button><!--/smn-->
 </nav>
 
 <header class="hero">
@@ -978,7 +985,7 @@ html.smn-lock{overflow:hidden}
     <h1 class="h1 rv d1">Imóveis em<br><em>Santa Maria</em></h1>
     <p class="hero-lead rv d2">Lançamentos na planta, apartamentos, casas em condomínio e terrenos. Do primeiro imóvel com o Minha Casa Minha Vida à casa da família ou ao investimento, com quem conhece cada bairro e cuida de tudo até a chave na mão.</p>
     <div class="ctas rv d3">
-      <a href="https://wa.me/5555991346393?text=Ol%C3%A1%20Kamila!%20Vim%20pelo%20site%20e%20quero%20ver%20im%C3%B3veis%20em%20Santa%20Maria." target="_blank" rel="noopener" class="sm-btn sm-btn-gold" data-corretor="Kamila" data-origem="sm_hub_hero"><span class="sm-dot"></span>Falar com Kamila Xavier</a>
+      <a href="https://wa.me/5555991346393?text=Ol%C3%A1%20Kamila!%20Vim%20pelo%20site%20e%20quero%20ver%20im%C3%B3veis%20em%20Santa%20Maria." target="_blank" rel="noopener" class="sm-btn sm-btn-gold" data-corretor="Kamila" data-origem="sm_hub_hero"><span class="sm-dot"></span>Chamar a Kamila no WhatsApp</a>
       <a href="#empreendimentos" class="sm-btn sm-btn-glass">Ver empreendimentos</a>
     </div>
     <!--katl--><nav class="katl rv d3" aria-label="Atalhos" style="display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 4px"><a href="#prontos" style="display:inline-block;padding:9px 16px;border-radius:100px;font-size:14px;text-decoration:none;color:inherit;border:1px solid #c9a84c;background:rgba(201,168,76,.16)">Prontos para morar</a><a href="#lancamentos" style="display:inline-block;padding:9px 16px;border-radius:100px;font-size:14px;text-decoration:none;color:inherit;border:1px solid rgba(255,255,255,.28);background:rgba(255,255,255,.06)">Lançamentos na planta</a><a href="../mcmv-santa-maria.html" style="display:inline-block;padding:9px 16px;border-radius:100px;font-size:14px;text-decoration:none;color:inherit;border:1px solid rgba(255,255,255,.28);background:rgba(255,255,255,.06)">Minha Casa Minha Vida</a><a href="../casas-santa-maria.html" style="display:inline-block;padding:9px 16px;border-radius:100px;font-size:14px;text-decoration:none;color:inherit;border:1px solid rgba(255,255,255,.28);background:rgba(255,255,255,.06)">Casas e condomínios</a></nav><!--/katl-->
@@ -1007,7 +1014,7 @@ html.smn-lock{overflow:hidden}
       <h2 class="h2 rv d1">Kamila <em>Xavier</em></h2>
       <p class="sub rv d2">Corretora de imóveis (CRECI/RS 78710) e engenheira civil. Em Santa Maria, quem atende você é ela, do primeiro contato até a chave na mão, com a estrutura da Santa Imóveis por trás.</p>
       <div class="kp-ben"><div><b>Olhar de engenheira antes da compra</b><span>Ela avalia a construção, o acabamento e o que um leigo não vê, e estima o custo de uma reforma. Você paga o que o imóvel realmente vale.</span></div><div><b>Financiamento sem dor de cabeça</b><span>Simula nos bancos, no Minha Casa Minha Vida e com o FGTS, organiza a documentação e acompanha até a assinatura.</span></div><div><b>Só o que faz sentido para você</b><span>Primeiro imóvel, troca por um maior ou investimento perto das universidades: a seleção parte do seu momento e do seu bolso.</span></div><div><b>E vende o seu também</b><span>Avaliação gratuita e documentação conferida antes de anunciar, para a venda não travar no meio do caminho.</span></div></div><p class="kp-mais rv">E, ao lado dela, o Ricardo cuida do litoral de SC e da estratégia de quem quer investir. Veja como trabalhamos como <a href="../imobiliaria-santa-maria.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px">imobiliária em Santa Maria</a>.</p><!--/kp:texto-->
-      <div class="rv"><a href="https://wa.me/5555991346393?text=Ol%C3%A1%20Kamila!%20Vim%20pelo%20site%20e%20quero%20ver%20im%C3%B3veis%20em%20Santa%20Maria." target="_blank" rel="noopener" class="sm-btn sm-btn-gold" data-corretor="Kamila" data-origem="sm_hub_kamila"><span class="sm-dot"></span>Falar com Kamila Xavier</a></div>
+      <div class="rv"><a href="https://wa.me/5555991346393?text=Ol%C3%A1%20Kamila!%20Vim%20pelo%20site%20e%20quero%20ver%20im%C3%B3veis%20em%20Santa%20Maria." target="_blank" rel="noopener" class="sm-btn sm-btn-gold" data-corretor="Kamila" data-origem="sm_hub_kamila"><span class="sm-dot"></span>Chamar a Kamila no WhatsApp</a></div>
     </div>
   </div>
   <div class="nx-w"><a class="nx rv" href="#levve"><span>A seguir</span>Os lançamentos em destaque<i aria-hidden="true"></i></a></div>
@@ -1275,7 +1282,7 @@ html.smn-lock{overflow:hidden}
           <div class="step"><span class="step-n">2</span><div><b>Para investir</b><span>Compactos perto das universidades, lançamentos na planta e imóveis prontos, com a conta antes da decisão.</span></div></div>
           <div class="step"><span class="step-n">3</span><div><b>Compra a distância</b><span>Seleção pelo WhatsApp com fotos e vídeos, visita em um dia só e documentação acompanhada de perto.</span></div></div>
         </div>
-        <div class="ctas" style="margin-top:26px"><a href="https://wa.me/5555991346393?text=Ol%C3%A1%20Kamila!%20Moro%20em%20outra%20cidade%20e%20quero%20comprar%20um%20im%C3%B3vel%20em%20Santa%20Maria." target="_blank" rel="noopener" class="sm-btn sm-btn-gold" data-corretor="Kamila" data-origem="sm_hub_fora"><span class="sm-dot"></span>Falar com Kamila Xavier</a><a href="../comprar-imovel-santa-maria-morando-fora.html" class="sm-btn sm-btn-glass">Ver o guia completo</a></div>
+        <div class="ctas" style="margin-top:26px"><a href="https://wa.me/5555991346393?text=Ol%C3%A1%20Kamila!%20Moro%20em%20outra%20cidade%20e%20quero%20comprar%20um%20im%C3%B3vel%20em%20Santa%20Maria." target="_blank" rel="noopener" class="sm-btn sm-btn-gold" data-corretor="Kamila" data-origem="sm_hub_fora"><span class="sm-dot"></span>Chamar a Kamila no WhatsApp</a><a href="../comprar-imovel-santa-maria-morando-fora.html" class="sm-btn sm-btn-glass">Ver o guia completo</a></div>
       </div>
     </div>
   </div>
@@ -1342,7 +1349,7 @@ html.smn-lock{overflow:hidden}
     <span class="tag rv">Vamos conversar</span>
     <h2 class="h2 rv d1">Seu próximo imóvel em Santa Maria <em>começa com uma conversa</em></h2>
     <p class="rv d2">Simulação gratuita, atendimento do início ao fim e resposta rápida pelo WhatsApp.</p>
-    <div class="ctas rv d3"><a href="https://wa.me/5555991346393?text=Ol%C3%A1%20Kamila!%20Vim%20pelo%20site%20e%20quero%20ver%20im%C3%B3veis%20em%20Santa%20Maria." target="_blank" rel="noopener" class="sm-btn sm-btn-gold" data-corretor="Kamila" data-origem="sm_hub_final"><span class="sm-dot"></span>Falar com Kamila Xavier</a></div>
+    <div class="ctas rv d3"><a href="https://wa.me/5555991346393?text=Ol%C3%A1%20Kamila!%20Vim%20pelo%20site%20e%20quero%20ver%20im%C3%B3veis%20em%20Santa%20Maria." target="_blank" rel="noopener" class="sm-btn sm-btn-gold" data-corretor="Kamila" data-origem="sm_hub_final"><span class="sm-dot"></span>Chamar a Kamila no WhatsApp</a></div>
   </div>
 </section>
 
@@ -1367,7 +1374,7 @@ html.smn-lock{overflow:hidden}
 
 <div class="sticky" id="smSticky" role="region" aria-label="Falar com os corretores">
   <span>Simulação gratuita e sem compromisso</span>
-  <a href="https://wa.me/5555991346393?text=Ol%C3%A1%20Kamila!%20Vim%20pelo%20site.%20Pode%20me%20fazer%20uma%20simula%C3%A7%C3%A3o%20sem%20compromisso%3F" target="_blank" rel="noopener" class="sm-btn sm-btn-gold" data-corretor="Kamila" data-origem="sm_hub_sticky"><span class="sm-dot"></span>Falar com Kamila Xavier</a>
+  <a href="https://wa.me/5555991346393?text=Ol%C3%A1%20Kamila!%20Vim%20pelo%20site.%20Pode%20me%20fazer%20uma%20simula%C3%A7%C3%A3o%20sem%20compromisso%3F" target="_blank" rel="noopener" class="sm-btn sm-btn-gold" data-corretor="Kamila" data-origem="sm_hub_sticky"><span class="sm-dot"></span>Chamar a Kamila no WhatsApp</a>
 </div>
 
 <script>
@@ -1592,9 +1599,10 @@ if(/sticky/.test(a.getAttribute('data-origem')||''))return false;
 for(var e=a;e&&e!==document.body;e=e.parentElement){var p=getComputedStyle(e).position;if((p==='fixed'||p==='sticky')&&e.offsetHeight<200)return false;}return true;});
 if(G.length>1)G=[G[0],G[G.length-1]];
 G.forEach(function(a){if(a.nextElementSibling&&a.nextElementSibling.classList.contains('kr-chm-b'))return;var n=a.getAttribute('data-corretor')||(/999147822/.test(a.href)?'Ricardo':'Kamila');n=n.charAt(0).toUpperCase()+n.slice(1);var art=n==='Ricardo'?'o':'a';
-var g=document.createElement('button');g.type='button';g.className='kr-chm-b';g.textContent='Prefiro que '+art+' '+n+' me chame';
+// 06/12 (pedido do usuário): mesmo visual do botão do WhatsApp (mesmas classes douradas), não mais contornado/transparente
+var g=document.createElement('button');g.type='button';g.className=a.className.replace(/\b(vm-wa|ltm-wa)\b/g,'').trim()+' kr-chm-b';g.textContent='Prefiro que '+art+' '+n+' me chame';
 var p=a.parentElement,cp=getComputedStyle(p),fx=cp.display.indexOf('flex')>=0,cheio=a.offsetWidth>=p.clientWidth*0.85;
-g.style.cssText='display:inline-flex;align-items:center;justify-content:center;padding:14px 22px;border-radius:100px;border:1px solid rgba(226,199,126,.65);background:rgba(226,199,126,.06);color:#e2c77e;font:500 12.5px DM Sans,system-ui,sans-serif;letter-spacing:1.3px;text-transform:uppercase;cursor:pointer;white-space:normal;text-align:center;line-height:1.25;'+(cheio?'width:100%;margin-top:10px':(fx&&cp.columnGap!=='normal'&&cp.columnGap!=='0px'?'':'margin-left:10px'));
+g.style.cssText='border:0;cursor:pointer;font-family:inherit;'+(cheio?'width:100%;margin-top:10px':(fx&&cp.columnGap!=='normal'&&cp.columnGap!=='0px'?'':'margin-left:10px'));
 g.onclick=function(){abre(n,a.getAttribute('data-origem')||'');};a.insertAdjacentElement('afterend',g);});}
 poe();if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',function(){setTimeout(poe,150);});addEventListener('load',function(){setTimeout(poe,300);});}}
 var ua=navigator.userAgent,cel=/Android|iPhone|iPad|iPod|Mobile/i.test(ua)||(navigator.maxTouchPoints>1&&/Mac/.test(ua));
@@ -1611,5 +1619,5 @@ document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.targe
 var m=a.href.match(/(?:wa\.me\/|phone=)(\d+)(?:[?&]text=([^#&]*))?/);if(!m)return;var t='';
 if(m[2]){try{t=encodeURIComponent(F(decodeURIComponent(m[2])));}catch(e){t=m[2];}}
 a.href=cel?'https://wa.me/'+m[1]+(t?'?text='+t:''):'https://web.whatsapp.com/send?phone='+m[1]+(t?'&text='+t:'');a.target='_blank';},true);
-})();</script></body>
+})();</script><script id="ktel-js">document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a.ktel');if(!a)return;try{gtag('event','telefone_click',{corretor:a.getAttribute('data-corretor')});fbq('track','Contact');}catch(_){}});</script></body>
 </html>
