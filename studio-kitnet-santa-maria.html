@@ -446,8 +446,7 @@ md.innerHTML='<style>.kr-chm{position:fixed;inset:0;z-index:400;display:flex;ali
 +'<form><input name="site_url" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">'
 +'<input name="whatsapp" type="tel" inputmode="tel" autocomplete="tel" placeholder="Seu WhatsApp com DDD" required style="'+IN+'">'
 +'<input name="nome" placeholder="Seu nome (opcional)" autocomplete="name" style="'+IN+'">'
-+'<label style="display:flex;gap:8px;align-items:flex-start;font-size:13px;opacity:.85;margin:4px 0 14px;cursor:pointer"><input type="checkbox" name="novidades" value="sim" style="margin-top:3px"> Quero receber lançamentos e oportunidades pelo WhatsApp</label>'
-+'<button type="submit" style="width:100%;padding:15px;border:0;border-radius:100px;cursor:pointer;font:500 13px DM Sans,sans-serif;letter-spacing:1.4px;text-transform:uppercase;color:#14110a;background:linear-gradient(135deg,#f3eadb,#e2c77e 70%,#c9a84c)"></button>'
++'<button type="submit" style="width:100%;margin-top:6px;padding:15px;border:0;border-radius:100px;cursor:pointer;font:500 13px DM Sans,sans-serif;letter-spacing:1.4px;text-transform:uppercase;color:#14110a;background:linear-gradient(135deg,#f3eadb,#e2c77e 70%,#c9a84c)"></button>'
 +'<p class="kr-chm-m" style="font-size:13px;margin:10px 0 0;opacity:.85"></p></form></div>';
 document.body.appendChild(md);var f=md.querySelector('form'),mg=md.querySelector('.kr-chm-m'),sb=f.querySelector('[type=submit]'),nm='Kamila',og='';
 function abre(n,o){nm=n;og=o;var art=n==='Ricardo'?'o':'a';md.querySelector('.kr-chm-t').textContent=(art==='a'?'A ':'O ')+n+' te chama no WhatsApp';
@@ -456,7 +455,7 @@ md.hidden=false;document.documentElement.style.overflow='hidden';setTimeout(func
 function fecha(){md.hidden=true;document.documentElement.style.overflow='';}
 md.addEventListener('click',function(e){if(e.target===md||e.target.closest('.kr-chm-x'))fecha();});addEventListener('keydown',function(e){if(e.key==='Escape'&&!md.hidden)fecha();});
 f.onsubmit=function(ev){ev.preventDefault();var d=f.whatsapp.value.replace(/\D/g,'');if(d.length<10||d.length>13){mg.textContent='Confira o WhatsApp: precisa ter DDD e número.';return;}
-var b=new URLSearchParams();b.append('nome',f.nome.value);b.append('whatsapp',f.whatsapp.value);b.append('novidades',f.novidades.checked?'sim':'');b.append('site_url',f.site_url.value);
+var b=new URLSearchParams();b.append('nome',f.nome.value);b.append('whatsapp',f.whatsapp.value);b.append('novidades','');b.append('site_url',f.site_url.value);
 b.append('pedido','Pediu para ser chamado');b.append('pagina',location.pathname);b.append('corretor',nm);sb.disabled=true;mg.textContent='Enviando...';
 fetch(U,{method:'POST',mode:'no-cors',body:b}).then(function(){f.innerHTML='<p style="margin:4px 0 0;font-size:15px;line-height:1.5">Pronto! '+(nm==='Ricardo'?'O ':'A ')+nm+' vai te chamar no WhatsApp em breve.</p>';
 try{gtag('event','generate_lead',{origem:'me_chame_'+og,corretor:nm});fbq('track','Lead',{content_name:'me_chame'});}catch(_){}})
