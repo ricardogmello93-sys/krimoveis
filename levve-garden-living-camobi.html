@@ -775,7 +775,7 @@ function set(v){if(v){m.hidden=false;requestAnimationFrame(function(){m.classLis
 o.setAttribute('aria-expanded',v?'true':'false');document.documentElement.classList.toggle('smn-lock',v);if(v)setTimeout(function(){var x=m.querySelector('.smn-x');if(x)x.focus();},60);else o.focus();}
 o.addEventListener('click',function(){set(true);try{gtag('event','menu_open',{regiao:'sm'});}catch(_){}});
 m.addEventListener('click',function(e){if(e.target===m||e.target.closest('.smn-x'))set(false);else if(e.target.closest('a'))set(false);});
-addEventListener('keydown',function(e){if(e.key==='Escape'&&!m.hidden)set(false);});})();</script><script id="kr-wa">(function(){var N="Você recebe plantas, condições de pagamento e uma simulação sem compromisso. Sem ligação, só pelo WhatsApp.";
+addEventListener('keydown',function(e){if(e.key==='Escape'&&!m.hidden)set(false);});})();</script><script id="ktel-js">document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a.ktel');if(!a)return;try{gtag('event','telefone_click',{corretor:a.getAttribute('data-corretor')});fbq('track','Contact');}catch(_){}});</script><script id="kr-wa">(function(){var N="Você recebe plantas, condições de pagamento e uma simulação sem compromisso. Sem ligação, só pelo WhatsApp.";
 if(N){var L=[].filter.call(document.querySelectorAll('a.sm-btn-gold[href*="wa.me/"],a.lt-btn-gold[href*="wa.me/"]'),function(a){
 if(/sticky/.test(a.getAttribute('data-origem')||''))return false;
 for(var e=a;e&&e!==document.body;e=e.parentElement){var p=getComputedStyle(e).position;if((p==='fixed'||p==='sticky')&&e.offsetHeight<200)return false;}return true;});
@@ -837,5 +837,5 @@ document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.targe
 var m=a.href.match(/(?:wa\.me\/|phone=)(\d+)(?:[?&]text=([^#&]*))?/);if(!m)return;var t='';
 if(m[2]){try{t=encodeURIComponent(F(decodeURIComponent(m[2])));}catch(e){t=m[2];}}
 a.href=cel?'https://wa.me/'+m[1]+(t?'?text='+t:''):'https://web.whatsapp.com/send?phone='+m[1]+(t?'&text='+t:'');a.target='_blank';},true);
-})();</script><script id="ktel-js">document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a.ktel');if(!a)return;try{gtag('event','telefone_click',{corretor:a.getAttribute('data-corretor')});fbq('track','Contact');}catch(_){}});</script></body>
+})();</script></body>
 </html>

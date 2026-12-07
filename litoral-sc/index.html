@@ -730,7 +730,7 @@ fbq('track', 'PageView');
 @media (max-width:1000px){.lt-menu-btn span,.smn-btn span{display:none}.lt-menu-btn,.smn-btn{padding:8px 10px}}
 @media (max-width:1180px){.ktel span{display:none}.ktel{justify-content:center;width:38px;height:38px;margin:0 0 0 10px;border-radius:50%;border:1px solid rgba(226,199,126,.5);background:rgba(226,199,126,.08)}}
 @media (max-width:860px){.ktel{justify-content:center;width:40px;height:40px;margin:0 0 0 8px;border-radius:50%;border:1px solid rgba(226,199,126,.5);background:rgba(226,199,126,.08)}.ktel span{display:none}}
-@media (max-width:560px){.sm-nav .sm-reg{display:none}}</style></head>
+@media (max-width:560px){.sm-nav .sm-reg{display:none}}</style><style id="kr-hsimfix">@media (min-width:901px){.hb-ctas,.hero-in>.ctas{flex-wrap:wrap;max-width:calc(100% - 400px)}}</style></head>
 <body>
 <nav class="lt-nav" id="ltNav">
   <a href="../" class="kr-lg lt-brand" aria-label="KR Corretores de Imóveis · início"><img src="../images/logo-kr.svg" alt="KR Corretores de Imóveis" width="66" height="34"><span class="kr-sub">Corretores de Imóveis</span></a><span class="kr-pm"><small>Parceiros</small><img src="../images/logo-santa-branca.webp" alt="Santa Imóveis" width="64" height="27"></span>
@@ -1111,7 +1111,7 @@ fbq('track', 'PageView');
   document.querySelectorAll('.em-card, .em-3d a').forEach(function (a) { a.addEventListener('click', function () { try { gtag('event', 'empreendimento_click', { origem: a.getAttribute('data-origem') }); } catch (_) {} }); });
 })();
 </script>
-<script id="kr-wa">(function(){var N="Você recebe uma seleção de opções com condições de pagamento e uma simulação sem compromisso. Sem ligação, só pelo WhatsApp.";
+<script id="ktel-js">document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a.ktel');if(!a)return;try{gtag('event','telefone_click',{corretor:a.getAttribute('data-corretor')});fbq('track','Contact');}catch(_){}});</script><script id="kr-wa">(function(){var N="Você recebe uma seleção de opções com condições de pagamento e uma simulação sem compromisso. Sem ligação, só pelo WhatsApp.";
 if(N){var L=[].filter.call(document.querySelectorAll('a.sm-btn-gold[href*="wa.me/"],a.lt-btn-gold[href*="wa.me/"]'),function(a){
 if(/sticky/.test(a.getAttribute('data-origem')||''))return false;
 for(var e=a;e&&e!==document.body;e=e.parentElement){var p=getComputedStyle(e).position;if((p==='fixed'||p==='sticky')&&e.offsetHeight<200)return false;}return true;});
@@ -1173,5 +1173,5 @@ document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.targe
 var m=a.href.match(/(?:wa\.me\/|phone=)(\d+)(?:[?&]text=([^#&]*))?/);if(!m)return;var t='';
 if(m[2]){try{t=encodeURIComponent(F(decodeURIComponent(m[2])));}catch(e){t=m[2];}}
 a.href=cel?'https://wa.me/'+m[1]+(t?'?text='+t:''):'https://web.whatsapp.com/send?phone='+m[1]+(t?'&text='+t:'');a.target='_blank';},true);
-})();</script><script id="ktel-js">document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a.ktel');if(!a)return;try{gtag('event','telefone_click',{corretor:a.getAttribute('data-corretor')});fbq('track','Contact');}catch(_){}});</script></body>
+})();</script></body>
 </html>

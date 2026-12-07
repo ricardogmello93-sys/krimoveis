@@ -557,7 +557,7 @@ fbq('track', 'PageView');
   });
 })();
 </script>
-<script id="kr-wa">(function(){var N="Você recebe uma seleção de opções com condições de pagamento e uma simulação sem compromisso. Sem ligação, só pelo WhatsApp.";
+<script id="ktel-js">document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a.ktel');if(!a)return;try{gtag('event','telefone_click',{corretor:a.getAttribute('data-corretor')});fbq('track','Contact');}catch(_){}});</script><script id="kr-wa">(function(){var N="Você recebe uma seleção de opções com condições de pagamento e uma simulação sem compromisso. Sem ligação, só pelo WhatsApp.";
 if(N){var L=[].filter.call(document.querySelectorAll('a.sm-btn-gold[href*="wa.me/"],a.lt-btn-gold[href*="wa.me/"]'),function(a){
 if(/sticky/.test(a.getAttribute('data-origem')||''))return false;
 for(var e=a;e&&e!==document.body;e=e.parentElement){var p=getComputedStyle(e).position;if((p==='fixed'||p==='sticky')&&e.offsetHeight<200)return false;}return true;});
@@ -619,5 +619,5 @@ document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.targe
 var m=a.href.match(/(?:wa\.me\/|phone=)(\d+)(?:[?&]text=([^#&]*))?/);if(!m)return;var t='';
 if(m[2]){try{t=encodeURIComponent(F(decodeURIComponent(m[2])));}catch(e){t=m[2];}}
 a.href=cel?'https://wa.me/'+m[1]+(t?'?text='+t:''):'https://web.whatsapp.com/send?phone='+m[1]+(t?'&text='+t:'');a.target='_blank';},true);
-})();</script><script id="ktel-js">document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a.ktel');if(!a)return;try{gtag('event','telefone_click',{corretor:a.getAttribute('data-corretor')});fbq('track','Contact');}catch(_){}});</script></body>
+})();</script></body>
 </html>
