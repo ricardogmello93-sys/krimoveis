@@ -573,25 +573,44 @@ var alvo=soLinks?c:a;if(alvo.nextElementSibling&&alvo.nextElementSibling.classNa
 var s=document.createElement('p');s.className='kr-wa-nota';s.textContent=N;
 var ce=getComputedStyle(alvo.parentElement||alvo),cen=ce.textAlign==='center'||(ce.display.indexOf('flex')>=0&&ce.alignItems==='center'&&ce.flexDirection.indexOf('column')===0);s.style.cssText='margin:10px '+(cen?'auto':'0')+' 0;max-width:520px;font-size:13px;line-height:1.45;opacity:.78;text-align:'+(cen?'center':'left');
 alvo.insertAdjacentElement('afterend',s);});
-var U="https://script.google.com/macros/s/AKfycbzglRu7GqfGnwZvC8NIXlja0rDWqe_Q1pTRtV4xoQJsDpF8ijOevOcq3TUI6jmsHug/exec",ul=L[L.length-1],nt=document.querySelectorAll('.kr-wa-nota');nt=nt[nt.length-1];
-if(U&&ul&&nt){var nm=ul.getAttribute('data-corretor')||(/999147822/.test(ul.href)?'Ricardo':'Kamila'),art=nm==='Ricardo'?'o':'a',al=nt.style.textAlign;
-var w=document.createElement('div');w.className='kr-chame';w.style.cssText='margin:12px '+(al==='center'?'auto':'0')+' 0;max-width:520px;font-size:14px;text-align:'+al;
-w.innerHTML='<button type="button" class="kr-ch-ab" style="background:none;border:0;padding:0;color:inherit;font:inherit;text-decoration:underline;text-underline-offset:3px;cursor:pointer;opacity:.9">Prefere que '+art+' '+nm+' te chame? Deixe seu WhatsApp</button>'
-+'<form class="kr-ch-f" hidden style="margin-top:10px;text-align:left"><input name="site_url" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">'
-+'<input name="nome" placeholder="Seu nome (opcional)" autocomplete="name" style="'+'width:100%;margin:0 0 8px;padding:12px 14px;border-radius:12px;border:1px solid rgba(127,127,127,.45);background:rgba(127,127,127,.08);color:inherit;font:inherit">'
-+'<input name="whatsapp" type="tel" inputmode="tel" autocomplete="tel" placeholder="Seu WhatsApp com DDD" required style="width:100%;margin:0 0 8px;padding:12px 14px;border-radius:12px;border:1px solid rgba(127,127,127,.45);background:rgba(127,127,127,.08);color:inherit;font:inherit">'
-+'<label style="display:flex;gap:8px;align-items:flex-start;font-size:13px;opacity:.85;margin:2px 0 12px;cursor:pointer"><input type="checkbox" name="novidades" value="sim" style="margin-top:3px"> Quero receber lançamentos e oportunidades pelo WhatsApp</label>'
-+'<button type="submit" class="'+ul.className.replace(/\b(vm-wa|ltm-wa)\b/g,'')+'" style="width:100%;border:0;cursor:pointer">Quero que '+art+' '+nm+' me chame</button>'
-+'<p class="kr-ch-m" style="font-size:13px;margin:8px 0 0;opacity:.85"></p></form>';
-nt.insertAdjacentElement('afterend',w);var f=w.querySelector('form'),mg=w.querySelector('.kr-ch-m');
-w.querySelector('.kr-ch-ab').onclick=function(){f.hidden=!f.hidden;if(!f.hidden)f.whatsapp.focus();};
+// 06/12 (pedido do usuário): "Prefiro que a Kamila me chame" é BOTÃO ao lado de cada botão dourado de WhatsApp
+// (1º e último da página), e abre uma janela com o formulário. Antes era um link pequeno só no fim da página.
+var U="https://script.google.com/macros/s/AKfycbzglRu7GqfGnwZvC8NIXlja0rDWqe_Q1pTRtV4xoQJsDpF8ijOevOcq3TUI6jmsHug/exec";
+if(U&&L.length){var IN='width:100%;margin:0 0 8px;padding:13px 14px;border-radius:12px;border:1px solid rgba(255,255,255,.22);background:rgba(0,0,0,.25);color:#f4f2ee;font:16px DM Sans,system-ui,sans-serif';
+var md=document.createElement('div');md.className='kr-chm';md.hidden=true;md.setAttribute('role','dialog');md.setAttribute('aria-modal','true');
+md.innerHTML='<style>.kr-chm{position:fixed;inset:0;z-index:400;display:flex;align-items:center;justify-content:center;padding:16px;background:rgba(5,4,14,.66)}.kr-chm[hidden]{display:none}</style>'
++'<div style="position:relative;width:100%;max-width:400px;padding:24px 20px 20px;border-radius:20px;background:linear-gradient(180deg,#1d1745,#0f0c24);border:1px solid rgba(226,199,126,.35);color:#f4f2ee;font-family:DM Sans,system-ui,sans-serif;box-shadow:0 30px 80px rgba(0,0,0,.5)">'
++'<button type="button" class="kr-chm-x" aria-label="Fechar" style="position:absolute;top:10px;right:10px;width:36px;height:36px;border-radius:50%;border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.06);color:#f4f2ee;font-size:22px;line-height:1;cursor:pointer">×</button>'
++'<p class="kr-chm-t" style="margin:0 36px 4px 0;font:500 24px/1.2 Cormorant Garamond,Georgia,serif"></p><p class="kr-chm-s" style="margin:0 0 16px;font-size:14px;line-height:1.5;opacity:.78"></p>'
++'<form><input name="site_url" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">'
++'<input name="whatsapp" type="tel" inputmode="tel" autocomplete="tel" placeholder="Seu WhatsApp com DDD" required style="'+IN+'">'
++'<input name="nome" placeholder="Seu nome (opcional)" autocomplete="name" style="'+IN+'">'
++'<label style="display:flex;gap:8px;align-items:flex-start;font-size:13px;opacity:.85;margin:4px 0 14px;cursor:pointer"><input type="checkbox" name="novidades" value="sim" style="margin-top:3px"> Quero receber lançamentos e oportunidades pelo WhatsApp</label>'
++'<button type="submit" style="width:100%;padding:15px;border:0;border-radius:100px;cursor:pointer;font:500 13px DM Sans,sans-serif;letter-spacing:1.4px;text-transform:uppercase;color:#14110a;background:linear-gradient(135deg,#f3eadb,#e2c77e 70%,#c9a84c)"></button>'
++'<p class="kr-chm-m" style="font-size:13px;margin:10px 0 0;opacity:.85"></p></form></div>';
+document.body.appendChild(md);var f=md.querySelector('form'),mg=md.querySelector('.kr-chm-m'),sb=f.querySelector('[type=submit]'),nm='Kamila',og='';
+function abre(n,o){nm=n;og=o;var art=n==='Ricardo'?'o':'a';md.querySelector('.kr-chm-t').textContent=(art==='a'?'A ':'O ')+n+' te chama no WhatsApp';
+md.querySelector('.kr-chm-s').textContent='Deixe seu número e '+art+' '+n+' entra em contato com você. Sem ligação, só pelo WhatsApp.';sb.textContent='Quero que '+art+' '+n+' me chame';
+md.hidden=false;document.documentElement.style.overflow='hidden';setTimeout(function(){if(f.whatsapp)f.whatsapp.focus();},50);try{gtag('event','me_chame_abriu',{corretor:n,origem:o});}catch(_){}}
+function fecha(){md.hidden=true;document.documentElement.style.overflow='';}
+md.addEventListener('click',function(e){if(e.target===md||e.target.closest('.kr-chm-x'))fecha();});addEventListener('keydown',function(e){if(e.key==='Escape'&&!md.hidden)fecha();});
 f.onsubmit=function(ev){ev.preventDefault();var d=f.whatsapp.value.replace(/\D/g,'');if(d.length<10||d.length>13){mg.textContent='Confira o WhatsApp: precisa ter DDD e número.';return;}
 var b=new URLSearchParams();b.append('nome',f.nome.value);b.append('whatsapp',f.whatsapp.value);b.append('novidades',f.novidades.checked?'sim':'');b.append('site_url',f.site_url.value);
-b.append('pedido','Pediu para ser chamado');b.append('pagina',location.pathname);b.append('corretor',nm);
-f.querySelector('[type=submit]').disabled=true;mg.textContent='Enviando...';
-fetch(U,{method:'POST',mode:'no-cors',body:b}).then(function(){f.innerHTML='<p style="margin:0;font-size:14px">Pronto! '+(art==='a'?'A ':'O ')+nm+' vai te chamar no WhatsApp em breve.</p>';
-try{gtag('event','generate_lead',{origem:'me_chame',corretor:nm});fbq('track','Lead',{content_name:'me_chame'});}catch(_){}})
-.catch(function(){f.querySelector('[type=submit]').disabled=false;mg.textContent='Não consegui enviar. Tente de novo ou use o botão do WhatsApp.';});};}}
+b.append('pedido','Pediu para ser chamado');b.append('pagina',location.pathname);b.append('corretor',nm);sb.disabled=true;mg.textContent='Enviando...';
+fetch(U,{method:'POST',mode:'no-cors',body:b}).then(function(){f.innerHTML='<p style="margin:4px 0 0;font-size:15px;line-height:1.5">Pronto! '+(nm==='Ricardo'?'O ':'A ')+nm+' vai te chamar no WhatsApp em breve.</p>';
+try{gtag('event','generate_lead',{origem:'me_chame_'+og,corretor:nm});fbq('track','Lead',{content_name:'me_chame'});}catch(_){}})
+.catch(function(){sb.disabled=false;mg.textContent='Não consegui enviar. Tente de novo ou use o botão do WhatsApp.';});};
+// a ZAH (e outras) redesenham os botões no DOMContentLoaded: o botão entra depois, buscando os botões de novo
+function poe(){var G=[].filter.call(document.querySelectorAll('a.sm-btn-gold[href*="wa.me/"],a.lt-btn-gold[href*="wa.me/"]'),function(a){
+if(/sticky/.test(a.getAttribute('data-origem')||''))return false;
+for(var e=a;e&&e!==document.body;e=e.parentElement){var p=getComputedStyle(e).position;if((p==='fixed'||p==='sticky')&&e.offsetHeight<200)return false;}return true;});
+if(G.length>1)G=[G[0],G[G.length-1]];
+G.forEach(function(a){if(a.nextElementSibling&&a.nextElementSibling.classList.contains('kr-chm-b'))return;var n=a.getAttribute('data-corretor')||(/999147822/.test(a.href)?'Ricardo':'Kamila');n=n.charAt(0).toUpperCase()+n.slice(1);var art=n==='Ricardo'?'o':'a';
+var g=document.createElement('button');g.type='button';g.className='kr-chm-b';g.textContent='Prefiro que '+art+' '+n+' me chame';
+var p=a.parentElement,cp=getComputedStyle(p),fx=cp.display.indexOf('flex')>=0,cheio=a.offsetWidth>=p.clientWidth*0.85;
+g.style.cssText='display:inline-flex;align-items:center;justify-content:center;padding:14px 22px;border-radius:100px;border:1px solid rgba(226,199,126,.65);background:rgba(226,199,126,.06);color:#e2c77e;font:500 12.5px DM Sans,system-ui,sans-serif;letter-spacing:1.3px;text-transform:uppercase;cursor:pointer;white-space:normal;text-align:center;line-height:1.25;'+(cheio?'width:100%;margin-top:10px':(fx&&cp.columnGap!=='normal'&&cp.columnGap!=='0px'?'':'margin-left:10px'));
+g.onclick=function(){abre(n,a.getAttribute('data-origem')||'');};a.insertAdjacentElement('afterend',g);});}
+poe();if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',function(){setTimeout(poe,150);});addEventListener('load',function(){setTimeout(poe,300);});}}
 var ua=navigator.userAgent,cel=/Android|iPhone|iPad|iPod|Mobile/i.test(ua)||(navigator.maxTouchPoints>1&&/Mac/.test(ua));
 var F=function fixMsg(s) {
   const SIM = '$1 Vim pelo site. Pode me fazer uma simulação sem compromisso?';
