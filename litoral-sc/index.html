@@ -702,7 +702,7 @@ fbq('track', 'PageView');
 @media (max-width:1000px){.kg-m{grid-template-columns:1fr 1fr}}
 @media (max-width:620px){.kg-m{grid-template-columns:1fr}}
 </style>
-<style id="krsanta">
+<style id="kr-ltmfix">.ltm a.lt-btn-gold,.ltm a.sm-btn-gold{color:#14110a!important}</style><style id="krsanta">
 .kr-pm{display:inline-flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:5px;margin-left:18px;padding:2px 0 2px 18px;border-left:1px solid rgba(201,168,76,.34);line-height:1;flex:none}
 .kr-pm small{font:500 8.5px/1 'DM Sans',system-ui,sans-serif;letter-spacing:2.2px;text-transform:uppercase;color:#d8cba6;opacity:.85}
 .kr-pm img{display:block;height:27px;width:auto;opacity:.95}
@@ -722,7 +722,7 @@ fbq('track', 'PageView');
 .g-pm{margin-left:0;gap:3px;padding-left:11px}.g-pm small{font-size:8px;letter-spacing:1.8px}.g-pm img{height:22px}}
 </style>
 <script id="krsanta-js">addEventListener('DOMContentLoaded',function(){var p=document.querySelector('.kr-pm');if(!p)return;var n=p.parentNode;function f(){p.classList.add('ok');p.classList.remove('off');if(n.scrollWidth>n.clientWidth+1){p.classList.remove('ok');p.classList.add('off');}}f();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(f);addEventListener('load',f);setTimeout(f,1500);addEventListener('resize',f);});</script>
-<style id="kr-ltmfix">.ltm a.lt-btn-gold,.ltm a.sm-btn-gold{color:#14110a!important}</style><style id="ktel-css">.ktel{display:inline-flex;flex-shrink:0;align-items:center;gap:7px;margin:0 4px 0 12px;font:500 13px 'DM Sans',system-ui,sans-serif;letter-spacing:.4px;color:#e2c77e;text-decoration:none;white-space:nowrap}.ktel svg{width:16px;height:16px;flex-shrink:0}.ktel:hover{color:#f3eadb}
+<style id="ktel-css">.ktel{display:inline-flex;flex-shrink:0;align-items:center;gap:7px;margin:0 4px 0 12px;font:500 13px 'DM Sans',system-ui,sans-serif;letter-spacing:.4px;color:#e2c77e;text-decoration:none;white-space:nowrap}.ktel svg{width:16px;height:16px;flex-shrink:0}.ktel:hover{color:#f3eadb}
 /* mesmas regras nos dois lados (SM e litoral), pedido do usuário */
 .lt-nav .lt-nav-link,.smn-link{font-size:12px;letter-spacing:1.5px;margin-right:18px}
 @media (max-width:1580px){.lt-nav .lt-nav-link,.smn-link{display:none!important}}
@@ -1053,6 +1053,28 @@ fbq('track', 'PageView');
 
 
 
+<!--kisca--><section class="kisca" id="receber-lancamentos" aria-labelledby="kisca-t" style="max-width:1120px;margin:0 auto;padding:56px 20px 8px">
+<div style="padding:30px 26px;border-radius:24px;border:1px solid rgba(226,199,126,.35);background:linear-gradient(135deg,rgba(226,199,126,.10),rgba(255,255,255,.03))">
+<p style="margin:0;font-size:12px;letter-spacing:2.4px;text-transform:uppercase;color:#c9a84c">Novidades pelo WhatsApp</p>
+<h2 id="kisca-t" style="margin:10px 0 8px;font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:clamp(26px,3.6vw,38px);line-height:1.15">Receba os lançamentos de Itapema e Porto Belo pelo WhatsApp</h2>
+<p style="margin:0 0 18px;max-width:640px;font-size:15px;line-height:1.6;opacity:.82">Quando sair um lançamento ou uma condição boa direto com a construtora, o Ricardo te avisa. Só o que tiver a ver com você, sem spam.</p>
+<form class="kisca-f" style="display:flex;flex-wrap:wrap;gap:10px;align-items:stretch">
+<input name="site_url" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
+<input name="whatsapp" type="tel" inputmode="tel" autocomplete="tel" placeholder="Seu WhatsApp com DDD" required aria-label="Seu WhatsApp com DDD" style="flex:1 1 220px;min-width:0;padding:14px 16px;border-radius:12px;border:1px solid rgba(255,255,255,.22);background:rgba(0,0,0,.25);color:#f4f2ee;font:16px DM Sans,system-ui,sans-serif">
+<input name="nome" autocomplete="name" placeholder="Seu nome (opcional)" aria-label="Seu nome (opcional)" style="flex:1 1 220px;min-width:0;padding:14px 16px;border-radius:12px;border:1px solid rgba(255,255,255,.22);background:rgba(0,0,0,.25);color:#f4f2ee;font:16px DM Sans,system-ui,sans-serif">
+<button type="submit" style="flex:0 0 auto;padding:14px 26px;border:0;border-radius:100px;cursor:pointer;font:500 13px DM Sans,sans-serif;letter-spacing:1.4px;text-transform:uppercase;color:#14110a;background:linear-gradient(135deg,#f3eadb,#e2c77e 70%,#c9a84c)">Quero receber</button>
+</form>
+<p class="kisca-m" style="margin:10px 0 0;font-size:13px;opacity:.8"></p>
+</div>
+<script>(function(){var f=document.querySelector('.kisca-f'),m=document.querySelector('.kisca-m');if(!f)return;
+f.addEventListener('submit',function(e){e.preventDefault();var d=f.whatsapp.value.replace(/\D/g,'');if(d.length<10||d.length>13){m.textContent='Confira o WhatsApp: precisa ter DDD e número.';return;}
+var b=new URLSearchParams();b.append('nome',f.nome.value);b.append('whatsapp',f.whatsapp.value);b.append('novidades','sim');b.append('site_url',f.site_url.value);
+b.append('pedido','Quer receber lançamentos (Litoral SC)');b.append('pagina',location.pathname);b.append('corretor','Ricardo');
+f.querySelector('button').disabled=true;m.textContent='Enviando...';
+fetch("https://script.google.com/macros/s/AKfycbzglRu7GqfGnwZvC8NIXlja0rDWqe_Q1pTRtV4xoQJsDpF8ijOevOcq3TUI6jmsHug/exec",{method:'POST',mode:'no-cors',body:b}).then(function(){f.style.display='none';m.textContent='Pronto! O Ricardo vai te avisar pelo WhatsApp quando sair novidade.';
+try{gtag('event','generate_lead',{origem:'isca_hub',corretor:'Ricardo'});fbq('track','Lead',{content_name:'novidades_hub'});}catch(_){}})
+.catch(function(){f.querySelector('button').disabled=false;m.textContent='Não consegui enviar. Tente de novo.';});});})();</script>
+</section><!--/kisca-->
 <!--kdep--><section class="kdep" aria-labelledby="kdep-t" style="max-width:1120px;margin:0 auto;padding:64px 20px 56px">
 <style>.kdep-g{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:26px}.kdep-c{border:1px solid rgba(201,168,76,.28);border-radius:18px;padding:20px 18px;background:rgba(127,127,127,.06);display:flex;flex-direction:column;gap:12px}.kdep-c p{margin:0;font-size:15px;line-height:1.55;opacity:.9}.kdep-c b{font-weight:600;font-size:14px}.kdep-c figcaption{margin-top:auto}@media(max-width:900px){.kdep-g{grid-template-columns:1fr 1fr}}@media(max-width:560px){.kdep-g{grid-template-columns:1fr}}</style>
 <p style="margin:0;font-size:12px;letter-spacing:2.4px;text-transform:uppercase;color:#c9a84c">Quem já comprou com a gente</p>
