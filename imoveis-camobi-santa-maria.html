@@ -559,7 +559,7 @@ alvo.insertAdjacentElement('afterend',s);});
 // 06/12 (pedido do usuário): "Prefiro que a Kamila me chame" é BOTÃO ao lado de cada botão dourado de WhatsApp
 // (1º e último da página), e abre uma janela com o formulário. Antes era um link pequeno só no fim da página.
 var U="https://script.google.com/macros/s/AKfycbzglRu7GqfGnwZvC8NIXlja0rDWqe_Q1pTRtV4xoQJsDpF8ijOevOcq3TUI6jmsHug/exec";
-if(U&&L.length){var IN='width:100%;margin:0 0 8px;padding:13px 14px;border-radius:12px;border:1px solid rgba(255,255,255,.22);background:rgba(0,0,0,.25);color:#f4f2ee;font:16px DM Sans,system-ui,sans-serif';
+if(U&&(L.length||document.getElementById('smSticky')||document.getElementById('ltSticky'))){var IN='width:100%;margin:0 0 8px;padding:13px 14px;border-radius:12px;border:1px solid rgba(255,255,255,.22);background:rgba(0,0,0,.25);color:#f4f2ee;font:16px DM Sans,system-ui,sans-serif';
 var md=document.createElement('div');md.className='kr-chm';md.hidden=true;md.setAttribute('role','dialog');md.setAttribute('aria-modal','true');
 md.innerHTML='<style>.kr-chm{position:fixed;inset:0;z-index:400;display:flex;align-items:center;justify-content:center;padding:16px;background:rgba(5,4,14,.66)}.kr-chm[hidden]{display:none}</style>'
 +'<div style="position:relative;width:100%;max-width:400px;padding:24px 20px 20px;border-radius:20px;background:linear-gradient(180deg,#1d1745,#0f0c24);border:1px solid rgba(226,199,126,.35);color:#f4f2ee;font-family:DM Sans,system-ui,sans-serif;box-shadow:0 30px 80px rgba(0,0,0,.5)">'
@@ -576,6 +576,8 @@ md.querySelector('.kr-chm-s').textContent='Deixe seu número e '+art+' '+n+' ent
 md.hidden=false;document.documentElement.style.overflow='hidden';setTimeout(function(){if(f.whatsapp)f.whatsapp.focus();},50);try{gtag('event','me_chame_abriu',{corretor:n,origem:o});}catch(_){}}
 function fecha(){md.hidden=true;document.documentElement.style.overflow='';}
 md.addEventListener('click',function(e){if(e.target===md||e.target.closest('.kr-chm-x'))fecha();});addEventListener('keydown',function(e){if(e.key==='Escape'&&!md.hidden)fecha();});
+var sk=document.getElementById('smSticky')||document.getElementById('ltSticky');
+if(sk){var sw=sk.querySelectorAll('a[href*="wa.me/"]');if(sw.length===1&&!sk.querySelector('.kr-chm-b')){var sa=sw[0],sn=/999147822/.test(sa.href)?'Ricardo':'Kamila',sr=sn==='Ricardo'?'o':'a',sg=document.createElement('button');sg.type='button';sg.className=sa.className+' kr-chm-b';sg.textContent='Prefiro que '+sr+' '+sn+' me chame';sg.style.cssText='border:0;cursor:pointer;font-family:inherit';sg.onclick=function(){abre(sn,'sticky');};sa.insertAdjacentElement('afterend',sg);if(!document.getElementById('kr-stk-css')){var sc=document.createElement('style');sc.id='kr-stk-css';sc.textContent='@media (max-width:700px){#smSticky,#ltSticky{gap:8px;padding-left:12px;padding-right:12px}#smSticky a,#smSticky button,#ltSticky a,#ltSticky button{flex:1 1 0;min-width:0;padding:10px 8px;font-size:11px;letter-spacing:.5px;line-height:1.2;white-space:normal;text-align:center}}';document.head.appendChild(sc);}}}
 f.onsubmit=function(ev){ev.preventDefault();var d=f.whatsapp.value.replace(/\D/g,'');if(d.length<10||d.length>13){mg.textContent='Confira o WhatsApp: precisa ter DDD e número.';return;}
 var b=new URLSearchParams();b.append('nome',f.nome.value);b.append('whatsapp',f.whatsapp.value);b.append('novidades','');b.append('site_url',f.site_url.value);
 b.append('pedido','Pediu para ser chamado');b.append('pagina',location.pathname);b.append('corretor',nm);sb.disabled=true;mg.textContent='Enviando...';
