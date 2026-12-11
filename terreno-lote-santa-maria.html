@@ -362,7 +362,7 @@ html.smn-lock{overflow:hidden}
 .ab.lt .ab-l li::before{background:rgba(127,209,217,.16);border-color:rgba(127,209,217,.6)}
 .ab.lt .ab-l li::after{border-color:#9ae0e6}
 @media (max-width:640px){.ab{padding:26px 18px 20px;border-radius:20px}.ab::before{left:18px;right:18px}.ab-c{flex-direction:column;align-items:stretch}.ab-c>a.sm-btn,.ab-c>a.lt-btn{width:100%;justify-content:center;text-align:center}.ab-c .ab-s{text-align:center}}
-</style></head>
+</style><style id="kr-chmfix">.kc-cta .kr-chm-b{border:0!important;cursor:pointer;min-height:0;padding:13px 22px!important;border-radius:100px;font:600 13px "DM Sans",system-ui,sans-serif!important;letter-spacing:.3px!important;color:#0b091c;background:linear-gradient(135deg,#f3eadb,#e2c77e 65%,#c9a84c);width:100%!important;justify-content:center}.g-cta a.sm-btn-gold,.g-cta a.lt-btn-gold,.g-cta .kr-chm-b{margin:6px 5px!important}@media (max-width:640px){.g-cta a.sm-btn-gold,.g-cta a.lt-btn-gold,.g-cta .kr-chm-b{display:flex!important;width:100%!important;max-width:100%!important;margin:0 0 10px!important;justify-content:center}}</style></head>
 <body>
 <nav class="sm-nav" id="smNav">
   <a href="./" class="kr-lg sm-brand" aria-label="KR Corretores de Imóveis · início"><img src="images/logo-kr.svg" alt="KR Corretores de Imóveis" width="66" height="34"><span class="kr-sub">Corretores de Imóveis</span></a><span class="kr-pm"><small>Parceiros</small><img src="images/logo-santa-branca.webp" alt="Santa Imóveis" width="64" height="27"></span>
@@ -383,6 +383,9 @@ html.smn-lock{overflow:hidden}
 
 <main class="g-wrap">
   <section class="ab" aria-label="Atendimento com a Kamila"><p class="ab-k">Atendimento com a Kamila</p><p class="ab-h">Terreno para construir a casa do seu jeito</p><p class="ab-p">Veja lotes em condomínio e em bairro, com valores de referência e o que conferir antes de comprar.</p><ul class="ab-l"><li>Lotes em condomínio fechado e em bairro</li><li>Valores de referência por condomínio</li><li>A Kamila é engenheira civil e ajuda a comparar lote mais obra</li></ul><div class="ab-c"><a class="sm-btn sm-btn-gold" href="https://wa.me/5555991346393?text=Ol%C3%A1%20Kamila!%20Quero%20ver%20terrenos%20para%20construir%20em%20Santa%20Maria." target="_blank" rel="noopener" data-corretor="Kamila" data-origem="abertura_terreno-lote-santa-maria"><span class="sm-dot"></span>Quero ver terrenos</a></div><p class="ab-t"><span>★ 5,0 no Google</span><span>Kamila Xavier · CRECI/RS 78710</span><span>Engenheira civil</span><span>Parceira Santa Imóveis</span></p></section>
+  
+  
+  
   
   <div class="byline"><img src="images/kamila-avatar.webp" alt="Kamila Xavier" width="50" height="50"><p>Por <strong>Kamila Xavier</strong>, corretora de imóveis em Santa Maria (CRECI/RS 78710)<br>Lista atualizada em novembro de 2026</p></div>
   <p class="lead">Para quem quer construir a casa do jeito da família, Santa Maria tem condomínios fechados e loteamentos com infraestrutura pronta. Estes são os 5 empreendimentos de lotes que acompanhamos hoje, além do Bela Vista, em Camobi, ao lado da UFSM.</p>
@@ -491,10 +494,10 @@ try{gtag('event','telefone_copiar',{corretor:nm});}catch(_){}};
 bx.querySelector('.ktel-l').onclick=function(){try{gtag('event','telefone_ligar',{corretor:nm});fbq('track','Contact');}catch(_){}};}
 document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a.ktel');if(!a)return;e.preventDefault();abre(a);try{gtag('event','telefone_click',{corretor:a.getAttribute('data-corretor')});}catch(_){}});
 addEventListener('keydown',function(e){if(e.key==='Escape')fecha();});})();</script><script id="kr-wa">(function(){var N="Você recebe uma seleção de opções e uma simulação de financiamento sem compromisso. Sem ligação, só pelo WhatsApp.";
-if(N){var L=[].filter.call(document.querySelectorAll('a.sm-btn-gold[href*="wa.me/"],a.lt-btn-gold[href*="wa.me/"]'),function(a){
+{var L=[].filter.call(document.querySelectorAll('a.sm-btn-gold[href*="wa.me/"],a.lt-btn-gold[href*="wa.me/"]'),function(a){
 if(/sticky/.test(a.getAttribute('data-origem')||''))return false;
 for(var e=a;e&&e!==document.body;e=e.parentElement){var p=getComputedStyle(e).position;if((p==='fixed'||p==='sticky')&&e.offsetHeight<200)return false;}return true;});
-if(L.length>1)L=[L[0],L[L.length-1]];L.forEach(function(a){
+if(L.length>1)L=[L[0],L[L.length-1]];L.forEach(function(a){if(!N)return;
 var c=a.parentElement,soLinks=c&&c!==document.body&&[].every.call(c.children,function(x){return x.tagName==='A'||x.tagName==='BUTTON'});
 var alvo=soLinks?c:a;if(alvo.nextElementSibling&&alvo.nextElementSibling.className==='kr-wa-nota')return;
 var s=document.createElement('p');s.className='kr-wa-nota';s.textContent=N;
@@ -503,7 +506,7 @@ alvo.insertAdjacentElement('afterend',s);});
 // 06/12 (pedido do usuário): "Prefiro que a Kamila me chame" é BOTÃO ao lado de cada botão dourado de WhatsApp
 // (1º e último da página), e abre uma janela com o formulário. Antes era um link pequeno só no fim da página.
 var U="https://script.google.com/macros/s/AKfycbzglRu7GqfGnwZvC8NIXlja0rDWqe_Q1pTRtV4xoQJsDpF8ijOevOcq3TUI6jmsHug/exec";
-if(U&&(L.length||document.getElementById('smSticky')||document.getElementById('ltSticky'))){var IN='width:100%;margin:0 0 8px;padding:13px 14px;border-radius:12px;border:1px solid rgba(255,255,255,.22);background:rgba(0,0,0,.25);color:#f4f2ee;font:16px DM Sans,system-ui,sans-serif';
+if(U&&!/^[/](en|es)[/]/.test(location.pathname)&&(L.length||document.getElementById('smSticky')||document.getElementById('ltSticky'))){var IN='width:100%;margin:0 0 8px;padding:13px 14px;border-radius:12px;border:1px solid rgba(255,255,255,.22);background:rgba(0,0,0,.25);color:#f4f2ee;font:16px DM Sans,system-ui,sans-serif';
 var md=document.createElement('div');md.className='kr-chm';md.hidden=true;md.setAttribute('role','dialog');md.setAttribute('aria-modal','true');
 md.innerHTML='<style>.kr-chm{position:fixed;inset:0;z-index:400;display:flex;align-items:center;justify-content:center;padding:16px;background:rgba(5,4,14,.66)}.kr-chm[hidden]{display:none}</style>'
 +'<div style="position:relative;width:100%;max-width:400px;padding:24px 20px 20px;border-radius:20px;background:linear-gradient(180deg,#1d1745,#0f0c24);border:1px solid rgba(226,199,126,.35);color:#f4f2ee;font-family:DM Sans,system-ui,sans-serif;box-shadow:0 30px 80px rgba(0,0,0,.5)">'
