@@ -87,7 +87,7 @@
       "name": "Qual o teto do Minha Casa Minha Vida em Santa Maria?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Nas Faixas 1 e 2, o imóvel pode custar até R$ 240 mil em Santa Maria. Na Faixa 3, até R$ 400 mil, e na Faixa 4, até R$ 600 mil."
+        "text": "Nas Faixas 1 e 2, o imóvel pode custar até R$ 250 mil em Santa Maria. Na Faixa 3, até R$ 400 mil, e na Faixa 4, até R$ 600 mil."
       }
     }
   ]
@@ -539,7 +539,9 @@ fbq('track', 'PageView');
 @media (max-width:760px){.kx-fxg{grid-template-columns:1fr 1fr}.kx-fxr>*{flex:1 1 100%}.kx-emps{grid-template-columns:1fr 1fr}.kx-emps img{height:96px}}
 @media (max-width:760px){.kx-emps b{font-size:17px}.kx-emps div{padding:10px 11px 12px}.kx-emps span{font-size:12px}}
 </style>
-<style id="kr-ltmfix">.ltm a.lt-btn-gold,.ltm a.sm-btn-gold{color:#14110a!important}</style><style id="krsanta">
+<style id="kr-ltmfix">.ltm a.lt-btn-gold,.ltm a.sm-btn-gold{color:#14110a!important}</style>
+
+<style id="krsanta">
 .kr-pm{display:inline-flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:5px;margin-left:18px;padding:2px 0 2px 18px;border-left:1px solid rgba(201,168,76,.34);line-height:1;flex:none}
 .kr-pm small{font:500 8.5px/1 'DM Sans',system-ui,sans-serif;letter-spacing:2.2px;text-transform:uppercase;color:#d8cba6;opacity:.85}
 .kr-pm img{display:block;height:27px;width:auto;opacity:.95}
@@ -722,7 +724,7 @@ html.smn-lock{overflow:hidden}
   <article class="txt">
     <h2>O que o simulador <em>mostra na hora</em></h2>
     <ul>
-      <li><strong>Sua faixa do Minha Casa Minha Vida:</strong> pela renda bruta da família, com o teto do imóvel em Santa Maria (até R$ 240 mil nas Faixas 1 e 2, R$ 400 mil na Faixa 3 e R$ 600 mil na Faixa 4).</li>
+      <li><strong>Sua faixa do Minha Casa Minha Vida:</strong> pela renda bruta da família, com o teto do imóvel em Santa Maria (até R$ 250 mil nas Faixas 1 e 2, R$ 400 mil na Faixa 3 e R$ 600 mil na Faixa 4).</li>
       <li><strong>Parcela máxima:</strong> os bancos costumam aceitar uma parcela de até 30% da renda bruta familiar.</li>
       <li><strong>Prazo pela idade:</strong> na Caixa, idade mais prazo não podem passar de 80 anos e 6 meses, com prazo máximo de 35 anos.</li>
     </ul>
@@ -742,7 +744,7 @@ html.smn-lock{overflow:hidden}
     <div class="faq-item"><p class="faq-q">Qual a diferença entre a Caixa e os bancos privados?</p><p class="faq-a">A Caixa opera o Minha Casa Minha Vida, com juros menores e subsídio nas faixas de renda mais baixas. Acima do programa, Caixa e bancos privados financiam pelo SBPE, e as condições mudam de banco para banco. Por isso vale comparar.</p></div>
     <div class="faq-item"><p class="faq-q">Em quantas vezes dá para pagar direto com a construtora em Santa Maria?</p><p class="faq-a">Depende da construtora e do empreendimento. Hoje há lançamentos em até 132 parcelas, como o Eclipse, em até 120, como o NEXT 323, o Levve e o Gran Progresso, e em até 80, como o Atrium. O parcelamento começa na obra e segue depois das chaves; nos empreendimentos já em obra, o número de parcelas oferecido costuma diminuir com o tempo.</p></div>
     <div class="faq-item"><p class="faq-q">Pagar direto com a construtora precisa de aprovação no banco?</p><p class="faq-a">Não para começar: o parcelamento direto com a construtora não depende de análise bancária na assinatura. Se o saldo for financiado no banco na entrega das chaves, a análise acontece nessa etapa.</p></div>
-    <div class="faq-item"><p class="faq-q">Qual o teto do Minha Casa Minha Vida em Santa Maria?</p><p class="faq-a">Nas Faixas 1 e 2, o imóvel pode custar até R$ 240 mil em Santa Maria. Na Faixa 3, até R$ 400 mil, e na Faixa 4, até R$ 600 mil.</p></div>
+    <div class="faq-item"><p class="faq-q">Qual o teto do Minha Casa Minha Vida em Santa Maria?</p><p class="faq-a">Nas Faixas 1 e 2, o imóvel pode custar até R$ 250 mil em Santa Maria. Na Faixa 3, até R$ 400 mil, e na Faixa 4, até R$ 600 mil.</p></div>
   </article>
 </main>
 <footer class="foot">
@@ -792,7 +794,7 @@ html.smn-lock{overflow:hidden}
     g.addEventListener('click', function (e) { var b = e.target.closest('button'); if (!b) return; sel[g.id] = b.getAttribute('data-v'); [].forEach.call(g.children, function (c) { c.classList.toggle('on', c === b); c.setAttribute('aria-checked', c === b); }); calc(); });
   });
   // Faixas do MCMV (Portaria MCID 333/2026) e tetos em Santa Maria
-  function faixa(r) { if (r <= 3200) return [1, 240000]; if (r <= 5000) return [2, 240000]; if (r <= 9600) return [3, 400000]; if (r <= 13000) return [4, 600000]; return [0, 0]; }
+  function faixa(r) { if (r <= 3200) return [1, 250000]; if (r <= 5000) return [2, 250000]; if (r <= 9600) return [3, 400000]; if (r <= 13000) return [4, 600000]; return [0, 0]; }
   var R = {};
   function calc() {
     var renda = num($('fRenda').value), idade = num($('fIdade').value), valor = num($('fValor').value), entrada = num($('fEntrada').value);
