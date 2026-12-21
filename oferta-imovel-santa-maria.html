@@ -57,7 +57,7 @@ h1{font:400 clamp(32px,3.6vw,46px)/1.08 'Cormorant Garamond',Georgia,serif;lette
 .tri b{font:500 16px/1.15 'DM Sans',system-ui,sans-serif;color:var(--white)}
 .obs{font-size:11.5px;line-height:1.5;color:var(--soft);margin-bottom:20px}
 .flt>p{font:500 15.5px/1.35 'DM Sans',system-ui,sans-serif;color:var(--white);margin-bottom:4px}.flt>small{display:block;font-size:13px;line-height:1.45;color:var(--soft);margin-bottom:16px}
-.q{margin-bottom:14px;border-radius:12px;transition:box-shadow .2s}.q.falta{box-shadow:0 0 0 1.5px #e2c77e;padding:8px;margin-left:-8px;margin-right:-8px}
+.q{margin-bottom:14px;border-radius:12px;transition:box-shadow .2s}
 .q>span{display:block;font:500 10.5px/1.3 'DM Sans',system-ui,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--purple2);margin-bottom:8px}
 .ops{display:flex;flex-wrap:wrap;gap:6px}
 .ops button{font:500 13.5px/1.2 'DM Sans',system-ui,sans-serif;color:var(--muted);background:transparent;border:1px solid rgba(244,242,238,.18);border-radius:999px;padding:10px 13px;cursor:pointer;min-height:40px;transition:all .15s}
@@ -68,7 +68,7 @@ h1{font:400 clamp(32px,3.6vw,46px)/1.08 'Cormorant Garamond',Georgia,serif;lette
 .sm-btn-gold{background:linear-gradient(135deg,#ead293,#c9a84c);color:#14110a;box-shadow:0 12px 30px -10px rgba(201,168,76,.55);width:100%}.sm-btn-gold:hover{transform:translateY(-1px)}
 .sm-dot{width:7px;height:7px;flex:0 0 7px;border-radius:50%;background:#1f7a3a;box-shadow:0 0 0 3px rgba(31,122,58,.22)}
 .flt .kr-chm-b{width:100%;margin-top:10px;background:transparent!important;color:var(--champ)!important;border:1px solid rgba(226,199,126,.45)!important;box-shadow:none!important}
-.aviso{display:none;font-size:13px;color:var(--gold2);margin-top:10px;text-align:center}.aviso.on{display:block}
+.opc{margin-top:22px;padding-top:20px;border-top:1px solid var(--line)}.opc>p{font:500 15px/1.35 'DM Sans',system-ui,sans-serif;margin-bottom:4px}.opc>p i{font-style:normal;font-weight:400;color:var(--soft)}.opc>small{display:block;font-size:13px;line-height:1.45;color:var(--soft);margin-bottom:16px}
 .who{display:flex;align-items:center;gap:12px;margin-top:18px;padding-top:16px;border-top:1px solid var(--line)}.who img{width:44px;height:44px;border-radius:50%;object-fit:cover;object-position:top;border:1px solid var(--gline)}.who p{font-size:12.5px;line-height:1.45;color:var(--soft)}.who b{display:block;color:var(--white);font-weight:500;font-size:13.5px}
 .sec{padding:44px 0 6px}
 h2{font:400 clamp(27px,2.8vw,34px)/1.15 'Cormorant Garamond',Georgia,serif;margin-bottom:22px}h2 em{font-style:italic;color:var(--gold2)}
@@ -127,7 +127,7 @@ fbq('track', 'PageView');
   gtag('config', 'G-M7E90J24DT');
   gtag('config', 'AW-18162751528');
 </script>
-<style id="kr-ltmfix">.ltm a.lt-btn-gold,.ltm a.sm-btn-gold{color:#14110a!important}</style></head>
+</head>
 <body>
 <header class="of-top"><div class="lg"><img src="images/logo-kr.svg" alt="KR Corretores de Imóveis" width="62" height="32"><span>Corretores<br>de Imóveis</span></div><div class="pm"><small>Parceiros da</small><img src="images/logo-santa-branca.webp" alt="Santa Imóveis" width="74" height="31"></div></header>
 
@@ -152,12 +152,14 @@ fbq('track', 'PageView');
       <div class="cond"><div><small>Entrada de</small><b id="t-e"></b></div><span aria-hidden="true">+</span><div><small>Parcela mensal a partir de</small><b id="t-p"></b></div></div>
       <div class="tri"><div><small>Valor do imóvel</small><b id="pv"></b></div><div><small>Renda a partir de</small><b id="t-r"></b></div></div>
       <p class="obs" id="obs"></p>
-      <div class="flt" id="filtro">
-        <p>Veja se este imóvel cabe para você</p><small>Três toques e a Kamila já recebe o seu caso no WhatsApp.</small>
+      <div class="flt">
+        <a href="https://wa.me/5555991346393?text=Ol%C3%A1%20Kamila!%20Vi%20o%20an%C3%BAncio%20de%20um%20im%C3%B3vel%20pronto%20em%20Santa%20Maria%20e%20quero%20saber%20se%20consigo%20financiar." target="_blank" rel="noopener" id="wa1" class="sm-btn sm-btn-gold of-wa" data-corretor="Kamila" data-chame data-origem="oferta_topo"><span class="sm-dot"></span>Chamar a Kamila no WhatsApp</a>
+      </div>
+      <div class="opc" id="filtro">
+        <p>Quer adiantar a simulação? <i>(opcional)</i></p><small>O que você marcar já vai na mensagem para a Kamila.</small>
         <div id="qs"></div>
         <div class="lt" id="lt" aria-live="polite"></div>
-        <a href="https://wa.me/5555991346393?text=Ol%C3%A1%20Kamila!%20Vi%20o%20an%C3%BAncio%20de%20um%20im%C3%B3vel%20pronto%20em%20Santa%20Maria%20e%20quero%20saber%20se%20consigo%20financiar." target="_blank" rel="noopener" class="sm-btn sm-btn-gold of-wa" data-corretor="Kamila" data-chame data-origem="oferta_topo"><span class="sm-dot"></span>Chamar a Kamila no WhatsApp</a>
-        <p class="aviso" id="aviso" aria-live="polite"></p>
+        <a href="https://wa.me/5555991346393?text=Ol%C3%A1%20Kamila!%20Vi%20o%20an%C3%BAncio%20de%20um%20im%C3%B3vel%20pronto%20em%20Santa%20Maria%20e%20quero%20saber%20se%20consigo%20financiar." target="_blank" rel="noopener" id="env" hidden class="sm-btn sm-btn-gold of-wa" data-corretor="Kamila" data-sem-chame data-origem="oferta_respostas"><span class="sm-dot"></span>Enviar para a Kamila</a>
       </div>
       <div class="who"><img src="images/kamila-recorte.webp" alt="Kamila Xavier" width="44" height="44" loading="lazy"><p><b>Kamila Xavier</b>Corretora responsável · CRECI/RS 78710 · especialista em financiamento</p></div>
     </div>
@@ -191,13 +193,13 @@ fbq('track', 'PageView');
         <li><b>O condomínio</b> e os detalhes do prédio</li>
         <li><b>A simulação com a sua renda</b>: quanto o banco libera e a parcela real</li>
       </ul>
-      <a href="#filtro" class="sm-btn sm-btn-gold of-ir" style="width:auto;margin-top:22px;padding:16px 26px" data-sem-chame><span class="sm-dot"></span>Quero ver o resto</a>
+      <a href="https://wa.me/5555991346393?text=Ol%C3%A1%20Kamila!%20Vi%20o%20an%C3%BAncio%20de%20um%20im%C3%B3vel%20pronto%20em%20Santa%20Maria%20e%20quero%20saber%20se%20consigo%20financiar." target="_blank" rel="noopener" class="sm-btn sm-btn-gold of-wa" data-corretor="Kamila" style="width:auto;margin-top:22px;padding:16px 26px" data-sem-chame><span class="sm-dot"></span>Quero ver o resto</a>
     </section>
 
     <section class="sec">
       <h2>Como <em>funciona</em></h2>
       <div class="passos">
-        <div><b>01</b><p>Você responde as 3 perguntas e chama a Kamila no WhatsApp. Ela já recebe a sua renda, o FGTS e a entrada.</p></div>
+        <div><b>01</b><p>Você chama a Kamila no WhatsApp. Se quiser adiantar, marque a sua renda, o FGTS e a entrada, e a mensagem já vai com isso.</p></div>
         <div><b>02</b><p>Ela faz a simulação com o seu caso: quanto o banco libera, quanto o FGTS ajuda e a parcela real. Sem custo e sem compromisso.</p></div>
         <div><b>03</b><p>Se couber, vocês marcam a visita. Ela acompanha a papelada e a aprovação no banco até a entrega das chaves.</p></div>
       </div>
@@ -219,13 +221,13 @@ fbq('track', 'PageView');
 
     <section class="fim">
       <h2>Quer saber se <em>cabe para você?</em></h2>
-      <a href="#filtro" class="sm-btn sm-btn-gold of-ir" data-sem-chame><span class="sm-dot"></span>Responder e chamar a Kamila</a>
+      <a href="https://wa.me/5555991346393?text=Ol%C3%A1%20Kamila!%20Vi%20o%20an%C3%BAncio%20de%20um%20im%C3%B3vel%20pronto%20em%20Santa%20Maria%20e%20quero%20saber%20se%20consigo%20financiar." target="_blank" rel="noopener" class="sm-btn sm-btn-gold of-wa" data-corretor="Kamila" data-sem-chame><span class="sm-dot"></span>Chamar a Kamila no WhatsApp</a>
     </section>
   </div>
 </main>
 
 <div class="lb" id="lb" hidden role="dialog" aria-label="Fotos do imóvel"><div class="lb-h"><span id="lbc"></span><button type="button" class="lb-x" id="lbx" aria-label="Fechar">×</button></div><div class="lb-s" id="lbs"></div><button type="button" class="lb-n p" aria-label="Foto anterior">‹</button><button type="button" class="lb-n n" aria-label="Próxima foto">›</button></div>
-<div class="sticky so-of" id="sticky"><a href="#filtro" class="sm-btn sm-btn-gold of-ir" data-sem-chame data-origem="oferta_sticky"><span class="sm-dot"></span>Ver se cabe e chamar a Kamila</a></div>
+<div class="sticky so-of" id="sticky"><a href="https://wa.me/5555991346393?text=Ol%C3%A1%20Kamila!%20Vi%20o%20an%C3%BAncio%20de%20um%20im%C3%B3vel%20pronto%20em%20Santa%20Maria%20e%20quero%20saber%20se%20consigo%20financiar." target="_blank" rel="noopener" class="sm-btn sm-btn-gold of-wa" data-corretor="Kamila" data-sem-chame data-origem="oferta_sticky"><span class="sm-dot"></span>Chamar a Kamila no WhatsApp</a></div>
 <footer>KR Corretores · Kamila Xavier, CRECI/RS 78710 · parceiros da Santa Imóveis · Santa Maria, RS. Valores e condições sujeitos a alteração e à análise de crédito do banco.</footer>
 <script id="of-js">
 (function(){
@@ -260,7 +262,7 @@ var r=o.renda,e=o.entrada,e1=Math.max(10000,Math.round(e/3/10000)*10000),r1=r-20
 var PR={renda:['Menos de R$ '+mil(r1)+' mil','R$ '+mil(r1)+' a '+mil(r)+' mil','R$ '+mil(r)+' a '+mil(r2)+' mil','Mais de R$ '+mil(r2)+' mil'],fgts:['Sim, 3 anos ou mais de carteira','Tenho, menos de 3 anos','Não tenho'],ent:['Até R$ '+mil(e1)+' mil','R$ '+mil(e1)+' a '+mil(e)+' mil','R$ '+mil(e)+' mil ou mais']};
 var TT={renda:'Renda familiar bruta',fgts:'Tem FGTS?',ent:'Entrada disponível (com FGTS)'};
 Object.keys(PR).forEach(function(k){var q=document.createElement('div');q.className='q';q.dataset.q=k;var s=document.createElement('span');s.textContent=TT[k];q.appendChild(s);var ops=document.createElement('div');ops.className='ops';PR[k].forEach(function(t,i){var b=document.createElement('button');b.type='button';b.dataset.i=i;b.setAttribute('aria-pressed','false');b.textContent=t;ops.appendChild(b)});q.appendChild(ops);$('#qs').appendChild(q);});
-var A={};document.querySelectorAll('.q').forEach(function(q){q.addEventListener('click',function(ev){var b=ev.target.closest('button');if(!b)return;q.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});A[q.dataset.q]=+b.dataset.i;q.classList.remove('falta');le();try{gtag('event','filtro_oferta',{imovel:cod,pergunta:q.dataset.q,resposta:b.textContent})}catch(_){}})});
+var A={};document.querySelectorAll('.q').forEach(function(q){q.addEventListener('click',function(ev){var b=ev.target.closest('button');if(!b)return;var tira=b.getAttribute('aria-pressed')==='true';q.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed',x===b&&!tira?'true':'false')});if(tira)delete A[q.dataset.q];else{A[q.dataset.q]=+b.dataset.i;try{gtag('event','filtro_oferta',{imovel:cod,pergunta:q.dataset.q,resposta:b.textContent})}catch(_){}}le();links();$('#env').hidden=!Object.keys(A).length;})});
 function le(){var t=[];
 if(A.renda===0)t.push('A simulação deste imóvel pede renda a partir de '+Rm(r)+'. A Kamila vê se dá somando a renda de outra pessoa ou mostra um imóvel parecido que caiba.');
 else if(A.renda===1)t.push('A sua renda está perto da simulação ('+Rm(r)+'). Somando a renda de quem compra junto ou com uma entrada maior, costuma fechar. A Kamila confere.');
@@ -268,13 +270,12 @@ else if(A.renda>=2)t.push('A sua renda está dentro da simulação deste imóvel
 if(A.fgts===0)t.push('Com 3 anos ou mais de carteira, o FGTS pode entrar na entrada.');
 if(A.ent===0&&A.fgts!==0)t.push('A entrada deste imóvel é de '+Rm(e)+'. A Kamila mostra como completar.');
 var l=$('#lt');l.textContent=t.join(' ');l.classList.toggle('on',t.length>0);}
-function msg(){return ['Olá Kamila! Vi o anúncio do '+nm+' ('+Rm(o.valor)+', cód. Santa '+cod+').','Renda familiar: '+PR.renda[A.renda]+'.','FGTS: '+PR.fgts[A.fgts]+'.','Entrada: '+PR.ent[A.ent]+'.','Quero saber se consigo financiar e marcar uma visita.'].join('\n');}
-function vai(ev){var f=['renda','fgts','ent'].filter(function(k){return A[k]==null});if(f.length){ev.preventDefault();f.forEach(function(k){document.querySelector('.q[data-q="'+k+'"]').classList.add('falta')});var av=$('#aviso');av.textContent=f.length===1?'Falta só 1 resposta para a Kamila já saber o seu caso.':'Responda as '+f.length+' perguntas acima. São só toques.';av.classList.add('on');document.querySelector('.q[data-q="'+f[0]+'"]').scrollIntoView({behavior:'smooth',block:'center'});try{gtag('event','filtro_incompleto',{imovel:cod,faltam:f.length})}catch(_){}return;}
-this.href='https://wa.me/'+K+'?text='+encodeURIComponent(msg());$('#aviso').classList.remove('on');
-try{gtag('event','whatsapp_click',{corretor:'Kamila',origem:'oferta_'+cod});gtag('event','generate_lead',{origem:'oferta_'+cod});fbq('track','Lead',{content_name:'oferta_'+cod});}catch(_){}}
-document.querySelectorAll('.of-wa').forEach(function(a){a.href='https://wa.me/'+K+'?text='+encodeURIComponent('Olá Kamila! Vi o anúncio do '+nm+' (cód. Santa '+cod+') e quero saber se consigo financiar.');a.addEventListener('click',vai)});
-document.querySelectorAll('.of-ir').forEach(function(a){a.addEventListener('click',function(ev){ev.preventDefault();$('#filtro').scrollIntoView({behavior:'smooth',block:'center'})})});
-var st=$('#sticky'),fl=$('#filtro');addEventListener('scroll',function(){var b=fl.getBoundingClientRect();st.classList.toggle('show',b.bottom<0||(b.top>innerHeight&&scrollY>300))},{passive:true});
+function msg(){var m=['Olá Kamila! Vi o anúncio do '+nm+' ('+Rm(o.valor)+', cód. Santa '+cod+').'];if(A.renda!=null)m.push('Renda familiar: '+PR.renda[A.renda]+'.');if(A.fgts!=null)m.push('FGTS: '+PR.fgts[A.fgts]+'.');if(A.ent!=null)m.push('Entrada: '+PR.ent[A.ent]+'.');m.push('Quero saber mais e ver se consigo financiar.');return m.join('\n');}
+function links(){document.querySelectorAll('a.of-wa').forEach(function(a){a.href='https://wa.me/'+K+'?text='+encodeURIComponent(msg())})}
+function vai(){
+try{gtag('event','whatsapp_click',{corretor:'Kamila',origem:'oferta_'+cod,respostas:Object.keys(A).length});gtag('event','generate_lead',{origem:'oferta_'+cod});fbq('track','Lead',{content_name:'oferta_'+cod});}catch(_){}}
+links();document.querySelectorAll('a.of-wa').forEach(function(a){a.addEventListener('click',vai)});
+var st=$('#sticky'),W1=$('#wa1'),W2=$('#env');function vis(e){var b=e.getBoundingClientRect();return b.height>0&&b.bottom>0&&b.top<innerHeight}function stk(){st.classList.toggle('show',!vis(W1)&&!vis(W2))}addEventListener('scroll',stk,{passive:true});addEventListener('resize',stk);stk();
 })();
 </script>
 <script id="kr-wa">(function(){var N="Você recebe uma seleção de opções e uma simulação de financiamento sem compromisso. Sem ligação, só pelo WhatsApp.";
