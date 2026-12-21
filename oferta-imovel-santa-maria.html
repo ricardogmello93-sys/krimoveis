@@ -14,71 +14,88 @@
 <link rel="apple-touch-icon" href="images/apple-touch-icon.png?v=5">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-:root{--night:#0b091c;--plum:#1b1442;--purple:#9d93ed;--purple2:#c4b8f7;--gold:#c9a84c;--gold2:#e2c77e;--champ:#f3eadb;--white:#f4f2ee;--muted:rgba(244,242,238,.82);--soft:rgba(244,242,238,.62);--line:rgba(196,184,247,.16)}
+:root{--night:#0b091c;--ink:#100c26;--plum:#1b1442;--purple2:#c4b8f7;--gold:#c9a84c;--gold2:#e2c77e;--champ:#f3eadb;--white:#f4f2ee;--muted:rgba(244,242,238,.8);--soft:rgba(244,242,238,.56);--line:rgba(244,242,238,.1);--gline:rgba(226,199,126,.28)}
 html{scroll-behavior:smooth}
-body{background:var(--night);background-image:radial-gradient(ellipse 70% 50% at 10% 0%,rgba(157,147,237,.13),transparent 60%),radial-gradient(ellipse 60% 50% at 95% 60%,rgba(201,168,76,.07),transparent 60%);color:var(--white);font-family:'DM Sans',system-ui,sans-serif;-webkit-font-smoothing:antialiased;font-variant-numeric:lining-nums}
+body{background:var(--night);background-image:radial-gradient(ellipse 80% 40% at 15% 0%,rgba(157,147,237,.1),transparent 65%),radial-gradient(ellipse 50% 40% at 100% 70%,rgba(201,168,76,.05),transparent 60%);color:var(--white);font-family:'DM Sans',system-ui,sans-serif;-webkit-font-smoothing:antialiased;font-variant-numeric:lining-nums}
 img{max-width:100%;display:block}
-.of-top{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:12px 22px;border-bottom:1px solid rgba(201,168,76,.14)}
-.of-top .lg{display:flex;align-items:center;gap:8px}.of-top .lg span{font:500 11px/1.15 'DM Sans',system-ui,sans-serif;color:var(--champ)}
-.of-top .pm{display:flex;align-items:center;gap:10px}.of-top .pm small{font:600 10px/1.25 'DM Sans',system-ui,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--soft);text-align:right}
-.wrap{max-width:1160px;margin:0 auto;padding:0 22px}
-.hero{display:grid;grid-template-columns:1.15fr 1fr;gap:34px;align-items:start;padding:26px 0 46px}
-.gw{position:relative}
-.gal{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;border-radius:20px;border:1px solid var(--line);scrollbar-width:none;background:#151030}.gal::-webkit-scrollbar{display:none}
-.gal figure{flex:0 0 100%;scroll-snap-align:start;aspect-ratio:16/9;position:relative}.gal img{width:100%;height:100%;object-fit:cover}
-.gal figcaption{position:absolute;left:0;right:0;bottom:0;padding:26px 14px 10px;font-size:12.5px;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.6))}
-.gn{position:absolute;top:50%;transform:translateY(-50%);width:42px;height:42px;border-radius:50%;border:0;background:rgba(11,9,28,.72);color:#fff;font-size:20px;cursor:pointer}.gn.p{left:10px}.gn.n{right:10px}
-.gc{position:absolute;top:10px;right:10px;font:600 12px/1 'DM Sans',system-ui,sans-serif;padding:7px 10px;border-radius:999px;background:rgba(11,9,28,.72)}
-.th{display:flex;gap:8px;margin-top:10px;overflow-x:auto;scrollbar-width:none}.th::-webkit-scrollbar{display:none}
-.th button{flex:0 0 84px;height:52px;border-radius:10px;overflow:hidden;border:2px solid transparent;padding:0;cursor:pointer;background:none;opacity:.7}.th button.on{border-color:var(--gold2);opacity:1}.th img{width:100%;height:100%;object-fit:cover}
-.parc{display:flex;align-items:center;gap:12px;margin-top:14px;padding:12px 14px;border-radius:14px;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.03)}
-.parc img{width:70px;flex:0 0 70px}.parc p{font-size:13.5px;line-height:1.45;color:var(--muted)}.parc b{color:var(--white)}
-.k{font:600 11px/1 'DM Sans',system-ui,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--gold2);margin-bottom:10px}
-h1{font:400 clamp(30px,4vw,42px)/1.1 'Cormorant Garamond',Georgia,serif;margin-bottom:8px}
-.sub{font-size:16px;line-height:1.5;color:var(--muted);margin-bottom:16px}
-.nums{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:8px}
-.num{padding:14px 14px 12px;border-radius:16px;border:1px solid rgba(226,199,126,.4);background:linear-gradient(160deg,rgba(226,199,126,.12),rgba(255,255,255,.02))}
-.num.v{border-color:rgba(255,255,255,.16);background:rgba(255,255,255,.03)}
-.num small{display:block;font:600 10.5px/1.2 'DM Sans',system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--gold2);margin-bottom:6px}.num.v small{color:var(--soft)}.num small{white-space:nowrap}
-.num b{font:600 26px/1.05 'DM Sans',system-ui,sans-serif;color:#fff;letter-spacing:-.01em}.num i{font-style:normal;font-size:13px;color:var(--soft);margin-left:3px}
-.obs{font-size:12.5px;line-height:1.5;color:var(--soft);margin-bottom:18px}
-.flt{padding:18px 16px 16px;border-radius:20px;border:1px solid rgba(226,199,126,.35);background:rgba(27,20,66,.6)}
-.flt>p{font:600 16.5px/1.35 'DM Sans',system-ui,sans-serif;margin-bottom:14px}.flt>p small{display:block;font-size:13.5px;font-weight:400;color:var(--soft);margin-top:3px}
-.q{margin-bottom:12px;border-radius:12px;transition:box-shadow .2s}.q.falta{box-shadow:0 0 0 2px #e2c77e;padding:8px;margin-left:-8px;margin-right:-8px}
-.q>span{display:block;font:600 11.5px/1.25 'DM Sans',system-ui,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--purple2);margin-bottom:8px}
-.ops{display:flex;flex-wrap:wrap;gap:8px}
-.ops button{font:500 14.5px/1.2 'DM Sans',system-ui,sans-serif;color:var(--white);background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:11px 14px;cursor:pointer;min-height:44px}
-.ops button:hover{border-color:rgba(226,199,126,.6)}.ops button[aria-pressed="true"]{background:var(--gold2);border-color:var(--gold2);color:#14110a;font-weight:600}
-.lt{display:none;font-size:14px;line-height:1.5;color:var(--champ);padding:11px 13px;border-radius:12px;background:rgba(226,199,126,.09);border:1px solid rgba(226,199,126,.3);margin:4px 0 14px}.lt.on{display:block}
-.sm-btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;text-decoration:none;font:700 13px/1.25 'DM Sans',system-ui,sans-serif;letter-spacing:.1em;text-transform:uppercase;padding:17px 20px;border-radius:999px;cursor:pointer;border:0;text-align:center}
-.sm-btn-gold{background:linear-gradient(135deg,#e2c77e,#c9a84c);color:#14110a;box-shadow:0 10px 30px rgba(201,168,76,.25);width:100%}
-.sm-dot{width:8px;height:8px;flex:0 0 8px;border-radius:50%;background:#1f7a3a;box-shadow:0 0 0 3px rgba(31,122,58,.25)}
-.kr-chm-b{width:100%;margin-top:10px}
-.aviso{display:none;font-size:13.5px;color:var(--gold2);margin-top:10px;text-align:center}.aviso.on{display:block}
-.sec{padding:44px 0;border-top:1px solid var(--line)}
-h2{font:400 clamp(26px,3.3vw,34px)/1.15 'Cormorant Garamond',Georgia,serif;margin-bottom:18px}h2 em{color:var(--gold2)}
-.dest{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:22px}
-.dest div{padding:14px;border-radius:14px;border:1px solid var(--line);background:rgba(255,255,255,.025)}.dest b{display:block;font:600 19px/1.2 'DM Sans',system-ui,sans-serif;margin-bottom:3px}.dest span{font-size:13.5px;color:var(--soft)}
-p.tx{font-size:16px;line-height:1.65;color:var(--muted);max-width:780px;margin-bottom:12px}p.tx b{color:var(--white)}
-.conta{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:14px}
-.conta div{padding:14px;border-radius:14px;border:1px solid var(--line);background:rgba(255,255,255,.025)}.conta small{display:block;font-size:12px;color:var(--soft);margin-bottom:5px}.conta b{font:600 19px/1.2 'DM Sans',system-ui,sans-serif}
-.passos{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
-.passos div{padding:18px;border-radius:16px;border:1px solid var(--line);background:rgba(255,255,255,.025)}.passos b{display:block;font:400 34px/1 'Cormorant Garamond',Georgia,serif;color:var(--gold2);margin-bottom:8px}.passos p{font-size:15px;line-height:1.55;color:var(--muted)}
-.kam{display:grid;grid-template-columns:120px 1fr;gap:20px;align-items:center}
-.kam img{width:120px;height:120px;border-radius:50%;object-fit:cover;object-position:top;border:2px solid rgba(226,199,126,.5);background:#1b1442}
-.kam h3{font:600 20px/1.3 'DM Sans',system-ui,sans-serif;margin-bottom:4px}.kam small{display:block;color:var(--gold2);font-size:13px;margin-bottom:8px}
-.pbox{display:flex;align-items:center;gap:18px;margin-top:22px;padding:18px;border-radius:16px;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.03)}.pbox img{width:96px;flex:0 0 96px}
-.faq details{border-top:1px solid var(--line);padding:14px 0}.faq summary{cursor:pointer;font:500 16px/1.4 'DM Sans',system-ui,sans-serif;list-style:none}.faq summary::-webkit-details-marker{display:none}.faq summary::after{content:'+';float:right;color:var(--gold2)}.faq details[open] summary::after{content:'–'}.faq details p{margin-top:8px;font-size:15px;line-height:1.6;color:var(--muted)}
-.fim{text-align:center;padding:44px 0 120px}.fim .sm-btn-gold{width:auto;max-width:440px}
-.sticky{position:fixed;left:0;right:0;bottom:0;z-index:50;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(11,9,28,.94);backdrop-filter:blur(10px);border-top:1px solid rgba(201,168,76,.25);transform:translateY(110%);transition:transform .3s}.sticky.show{transform:none}.sticky .sm-btn{width:100%;padding:15px}
-footer{padding:22px;text-align:center;font-size:12px;line-height:1.6;color:var(--soft);border-top:1px solid var(--line)}
 [hidden]{display:none!important}
-@media (max-width:900px){.hero{grid-template-columns:1fr;gap:18px;padding:0 0 34px}.gw{margin:0 -22px}.gal{border-radius:0;border-left:0;border-right:0}.th{display:none}.parc{margin:10px 22px 0;padding:9px 12px}.parc img{width:54px;flex-basis:54px}.parc p{font-size:12.5px}.dest,.conta{grid-template-columns:1fr 1fr}.passos{grid-template-columns:1fr}}
-@media (max-width:560px){.of-top{padding:10px 16px}.of-top .lg span{display:none}.wrap{padding:0 16px}.gw{margin:0 -16px}.parc{margin:10px 16px 0}.num b{font-size:23px}.kam{grid-template-columns:84px 1fr}.kam img{width:84px;height:84px}.gn{display:none}}
-@media (min-width:901px){.sticky{display:none}}
+.of-top{display:flex;align-items:center;justify-content:space-between;gap:14px;max-width:1180px;margin:0 auto;padding:18px 28px}
+.of-top .lg{display:flex;align-items:center;gap:9px}.of-top .lg span{font:500 10.5px/1.2 'DM Sans',system-ui,sans-serif;letter-spacing:.06em;color:var(--champ)}
+.of-top .pm{display:flex;align-items:center;gap:10px}.of-top .pm small{font:500 9.5px/1 'DM Sans',system-ui,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:var(--soft)}
+.lay{max-width:1180px;margin:0 auto;padding:8px 28px 40px;display:grid;grid-template-columns:minmax(0,1fr) 390px;grid-template-areas:"hd as" "gl as" "dt as";column-gap:56px;align-items:start}
+.hd{grid-area:hd;padding:14px 0 22px}.gl{grid-area:gl}.dt{grid-area:dt}.as{grid-area:as;position:sticky;top:22px;align-self:start;margin-top:14px}
+.k{display:inline-flex;align-items:center;gap:10px;font:500 11px/1 'DM Sans',system-ui,sans-serif;letter-spacing:.26em;text-transform:uppercase;color:var(--gold2);margin-bottom:16px}.k::before{content:"";width:26px;height:1px;background:var(--gold2)}
+h1{font:400 clamp(32px,3.6vw,46px)/1.08 'Cormorant Garamond',Georgia,serif;letter-spacing:-.005em;margin-bottom:12px}
+.tg{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}.tg li{font:400 13px/1 ;color:var(--champ);padding:9px 13px;border:1px solid var(--gline);border-radius:999px;background:rgba(226,199,126,.05)}
+.ben{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.ben>div{padding:22px 20px;border:1px solid var(--line);border-radius:18px;background:#141030}
+.ben svg{width:28px;height:28px;stroke:var(--gold2);stroke-width:1.3;fill:none;stroke-linecap:round;stroke-linejoin:round;margin-bottom:16px}.ben b{display:block;font:500 16.5px/1.3 'DM Sans',system-ui,sans-serif;margin-bottom:6px}.ben p{font:300 14.5px/1.6 'DM Sans',system-ui,sans-serif;color:var(--muted)}
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:14px}.vs>div{padding:22px 22px 18px;border-radius:18px}.vs-a{border:1px solid var(--line);background:#100d24}.vs-b{border:1px solid var(--gline);background:#1d1830}
+.vs small{display:block;font:500 10.5px/1.3 'DM Sans',system-ui,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--soft);margin-bottom:12px}.vs-b small{color:var(--gold2)}
+.vs ul{list-style:none}.vs li{position:relative;padding:9px 0 9px 24px;font:300 15px/1.5 'DM Sans',system-ui,sans-serif;color:var(--muted)}.vs li b{color:#fff;font-weight:600}
+.vs-a li::before{content:"×";position:absolute;left:2px;top:8px;color:rgba(244,242,238,.4)}.vs-b li::before{content:"";position:absolute;left:3px;top:15px;width:10px;height:6px;border-left:1.5px solid var(--gold2);border-bottom:1.5px solid var(--gold2);transform:rotate(-45deg)}
+.wl{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:0 34px}.wl li{position:relative;padding:15px 0 15px 28px;border-bottom:1px solid var(--line);font:300 15.5px/1.5 ;color:var(--muted)}.wl li b{color:var(--white);font-weight:500}.wl li::before{content:"";position:absolute;left:2px;top:22px;width:12px;height:1px;background:var(--gold2)}
+.sub{font:300 16.5px/1.6 'DM Sans',system-ui,sans-serif;color:var(--muted);max-width:620px}
+.mos{width:100%;display:grid;grid-template-columns:2fr 1fr 1fr;grid-template-rows:190px 190px;gap:8px;border-radius:18px;overflow:hidden;position:relative}
+.mos button{border:0;padding:0;cursor:zoom-in;overflow:hidden;background:#1a1536}
+.mos button:first-child{grid-row:1/3}
+.mos img{width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.2,1),filter .4s}
+.mos button:hover img{transform:scale(1.035)}
+.mos .all{position:absolute;right:14px;bottom:14px;display:inline-flex;align-items:center;gap:8px;font:600 12px/1 'DM Sans',system-ui,sans-serif;letter-spacing:.06em;color:#14110a;background:rgba(243,234,219,.94);border-radius:999px;padding:10px 14px;cursor:pointer;border:0}
+.pc{display:flex;align-items:center;gap:12px;margin-top:14px;font-size:13px;line-height:1.5;color:var(--soft)}.pc img{width:62px;opacity:.9}.pc b{color:var(--champ);font-weight:500}
+.card{border:1px solid var(--gline);border-radius:22px;background:#161135;padding:26px 24px 22px;box-shadow:0 30px 60px -30px rgba(0,0,0,.6)}
+.pv small{display:block;font:500 10.5px/1 'DM Sans',system-ui,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--soft);margin-bottom:8px}
+.pv b{display:block;font:500 44px/1 'Cormorant Garamond',Georgia,serif;color:#fff;letter-spacing:-.01em}
+.tri{display:grid;grid-template-columns:1fr 1fr 1fr;margin:20px 0 12px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.tri div{padding:14px 0 13px 12px;border-left:1px solid var(--line)}.tri div:first-child{padding-left:0;border-left:0}
+.tri small{display:block;font:500 9.5px/1.3 'DM Sans',system-ui,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--soft);margin-bottom:6px}
+.tri b{font:600 17px/1.15 'DM Sans',system-ui,sans-serif;color:var(--gold2)}.tri b i{font-style:normal;font-weight:400;font-size:12px;color:var(--soft)}.tri div:last-child b{color:var(--white)}
+.obs{font-size:11.5px;line-height:1.5;color:var(--soft);margin-bottom:20px}
+.flt>p{font:500 15.5px/1.35 'DM Sans',system-ui,sans-serif;color:var(--white);margin-bottom:4px}.flt>small{display:block;font-size:13px;line-height:1.45;color:var(--soft);margin-bottom:16px}
+.q{margin-bottom:14px;border-radius:12px;transition:box-shadow .2s}.q.falta{box-shadow:0 0 0 1.5px #e2c77e;padding:8px;margin-left:-8px;margin-right:-8px}
+.q>span{display:block;font:500 10.5px/1.3 'DM Sans',system-ui,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--purple2);margin-bottom:8px}
+.ops{display:flex;flex-wrap:wrap;gap:6px}
+.ops button{font:500 13.5px/1.2 'DM Sans',system-ui,sans-serif;color:var(--muted);background:transparent;border:1px solid rgba(244,242,238,.18);border-radius:999px;padding:10px 13px;cursor:pointer;min-height:40px;transition:all .15s}
+.ops button:hover{border-color:rgba(226,199,126,.55);color:#fff}
+.ops button[aria-pressed="true"]{background:rgba(226,199,126,.14);border-color:var(--gold2);color:#fff}
+.lt{display:none;font-size:13.5px;line-height:1.55;color:var(--champ);padding:12px 14px;border-left:2px solid var(--gold2);background:rgba(226,199,126,.07);border-radius:0 10px 10px 0;margin:4px 0 16px}.lt.on{display:block}
+.sm-btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;text-decoration:none;font:600 12.5px/1.25 'DM Sans',system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;padding:17px 20px;border-radius:999px;cursor:pointer;border:0;text-align:center;transition:transform .15s,box-shadow .15s}
+.sm-btn-gold{background:linear-gradient(135deg,#ead293,#c9a84c);color:#14110a;box-shadow:0 12px 30px -10px rgba(201,168,76,.55);width:100%}.sm-btn-gold:hover{transform:translateY(-1px)}
+.sm-dot{width:7px;height:7px;flex:0 0 7px;border-radius:50%;background:#1f7a3a;box-shadow:0 0 0 3px rgba(31,122,58,.22)}
+.flt .kr-chm-b{width:100%;margin-top:10px;background:transparent!important;color:var(--champ)!important;border:1px solid rgba(226,199,126,.45)!important;box-shadow:none!important}
+.aviso{display:none;font-size:13px;color:var(--gold2);margin-top:10px;text-align:center}.aviso.on{display:block}
+.who{display:flex;align-items:center;gap:12px;margin-top:18px;padding-top:16px;border-top:1px solid var(--line)}.who img{width:44px;height:44px;border-radius:50%;object-fit:cover;object-position:top;border:1px solid var(--gline)}.who p{font-size:12.5px;line-height:1.45;color:var(--soft)}.who b{display:block;color:var(--white);font-weight:500;font-size:13.5px}
+.sec{padding:44px 0 6px}
+h2{font:400 clamp(27px,2.8vw,34px)/1.15 'Cormorant Garamond',Georgia,serif;margin-bottom:22px}h2 em{font-style:italic;color:var(--gold2)}
+.feat{display:grid;grid-template-columns:1fr 1fr;gap:0 34px;margin-bottom:26px}
+.feat div{display:flex;gap:14px;align-items:flex-start;padding:15px 0;border-bottom:1px solid var(--line)}
+.feat svg{width:24px;height:24px;flex:0 0 24px;stroke:var(--gold2);stroke-width:1.3;fill:none;stroke-linecap:round;stroke-linejoin:round;margin-top:1px}
+.feat b{display:block;font:500 15.5px/1.3 'DM Sans',system-ui,sans-serif}.feat span{font-size:13px;color:var(--soft)}
+p.tx{font:300 16px/1.75 'DM Sans',system-ui,sans-serif;color:var(--muted);max-width:680px;margin-bottom:14px}p.tx b{color:var(--white);font-weight:500}
+.conta{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-bottom:18px}
+.conta div{padding:16px 0 15px 16px;border-left:1px solid var(--line)}.conta div:first-child{border-left:0;padding-left:0}.conta small{display:block;font-size:11.5px;color:var(--soft);margin-bottom:6px}.conta b{font:500 19px/1.2 'DM Sans',system-ui,sans-serif}
+.passos{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.passos b{display:block;font:400 40px/1 'Cormorant Garamond',Georgia,serif;color:var(--gold2);margin-bottom:10px}.passos p{font:300 15px/1.6 'DM Sans',system-ui,sans-serif;color:var(--muted)}
+.prc{display:flex;align-items:center;gap:22px;padding:22px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.prc img.s{width:92px;flex:0 0 92px}.prc img.kr{width:60px;flex:0 0 60px}.prc i{width:1px;align-self:stretch;background:var(--line)}
+.faq details{border-bottom:1px solid var(--line);padding:16px 0}.faq summary{cursor:pointer;font:500 15.5px/1.4 'DM Sans',system-ui,sans-serif;list-style:none;display:flex;justify-content:space-between;gap:12px}.faq summary::-webkit-details-marker{display:none}.faq summary::after{content:'+';color:var(--gold2);font-weight:300;font-size:20px;line-height:1}.faq details[open] summary::after{content:'–'}.faq details p{margin-top:8px;font:300 15px/1.65 'DM Sans',system-ui,sans-serif;color:var(--muted)}
+.fim{text-align:center;padding:56px 0 30px}.fim .sm-btn-gold{width:auto;padding:17px 30px}
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:50;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:rgba(11,9,28,.94);backdrop-filter:blur(12px);border-top:1px solid var(--gline);transform:translateY(110%);transition:transform .3s}.sticky.show{transform:none}.sticky .sm-btn{width:100%;padding:15px}
+.lb{position:fixed;inset:0;z-index:200;background:rgba(6,5,14,.97);display:flex;flex-direction:column}
+.lb-h{display:flex;justify-content:space-between;align-items:center;padding:14px 18px;font:500 13px/1 'DM Sans',system-ui,sans-serif;color:var(--soft)}
+.lb-x{width:42px;height:42px;border-radius:50%;border:1px solid rgba(255,255,255,.2);background:none;color:#fff;font-size:22px;cursor:pointer}
+.lb-s{flex:1;display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}.lb-s::-webkit-scrollbar{display:none}
+.lb-s figure{flex:0 0 100%;scroll-snap-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:0 12px}
+.lb-s img{max-width:min(1100px,100%);max-height:calc(100vh - 150px);object-fit:contain;border-radius:8px}
+.lb-s figcaption{margin-top:12px;font-size:13px;color:var(--soft);text-align:center}
+.lb-n{position:absolute;top:50%;width:48px;height:48px;border-radius:50%;border:1px solid rgba(255,255,255,.2);background:rgba(11,9,28,.6);color:#fff;font-size:22px;cursor:pointer}.lb-n.p{left:18px}.lb-n.n{right:18px}
+footer{max-width:1180px;margin:0 auto;padding:24px 28px 30px;font-size:11.5px;line-height:1.7;color:var(--soft);border-top:1px solid var(--line)}
+@media (max-width:980px){.lay{grid-template-columns:minmax(0,1fr);grid-template-areas:"hd" "gl" "as" "dt";padding:0 20px 30px}.as{position:static;margin-top:22px}.hd{padding:6px 0 18px}
+.mos{grid-template-columns:2fr 1fr;grid-template-rows:112px 112px;border-radius:14px;gap:6px}.mos button:nth-child(n+4){display:none}
+.feat{grid-template-columns:1fr}.wl{grid-template-columns:1fr}.ben,.vs{grid-template-columns:1fr}.conta{grid-template-columns:1fr 1fr}.conta div:nth-child(3){border-left:0;padding-left:0;border-top:1px solid var(--line)}.conta div:nth-child(4){border-top:1px solid var(--line)}.passos{grid-template-columns:1fr;gap:18px}.lb-n{display:none}}
+@media (max-width:560px){.of-top{padding:14px 20px}.of-top .lg span{display:none}h1{font-size:29px}.tg{gap:6px;margin-top:14px}.tg li{font-size:12px;padding:7px 11px}.sub{font-size:15px}.card{padding:22px 18px 18px;border-radius:18px}.pv b{font-size:40px}.tri b{font-size:15.5px}.prc{gap:14px}.prc img.s{width:72px;flex-basis:72px}.mos .all{right:10px;bottom:10px;padding:8px 12px;font-size:11px}}
+@media (min-width:981px){.sticky{display:none}}
 </style>
 <script>
 (function(){var i=false;try{var q=location.search;if(/[?&]interno=1\b/.test(q))localStorage.setItem('kr_interno','1');if(/[?&]interno=0\b/.test(q))localStorage.removeItem('kr_interno');i=localStorage.getItem('kr_interno')==='1';}catch(e){}
@@ -109,114 +126,139 @@ fbq('track', 'PageView');
 </script>
 </head>
 <body>
-<header class="of-top"><div class="lg"><img src="images/logo-kr.svg" alt="KR Corretores de Imóveis" width="66" height="34"><span>Corretores<br>de Imóveis</span></div><div class="pm"><small>Parceiros da</small><img src="images/logo-santa-branca.webp" alt="Santa Imóveis" width="76" height="32"></div></header>
-<main class="wrap">
-  <section id="vazio" hidden style="padding:60px 0;text-align:center"><h1>Imóveis prontos em Santa Maria</h1><p class="tx" style="margin:10px auto 22px">Este anúncio não está mais disponível. A Kamila mostra os imóveis parecidos que cabem na sua renda.</p><a href="https://wa.me/5555991346393?text=Ol%C3%A1%20Kamila!%20Vi%20o%20an%C3%BAncio%20de%20um%20im%C3%B3vel%20pronto%20em%20Santa%20Maria%20e%20quero%20saber%20se%20consigo%20financiar." target="_blank" rel="noopener" class="sm-btn sm-btn-gold" style="width:auto" data-corretor="Kamila" data-origem="oferta_vazio"><span class="sm-dot"></span>Chamar a Kamila no WhatsApp</a></section>
-  <section class="hero" id="hero">
-    <div>
-      <div class="gw"><div class="gal" id="gal" aria-label="Fotos do imóvel"></div><button type="button" class="gn p" aria-label="Foto anterior">‹</button><button type="button" class="gn n" aria-label="Próxima foto">›</button><span class="gc" id="gc"></span></div>
-      <div class="th" id="th"></div>
-      <div class="parc"><img src="images/logo-santa-branca.webp" alt="Santa Imóveis" width="70" height="30"><p>Imóvel da carteira da <b>Santa Imóveis</b> (cód. <span id="cod"></span>). Atendimento da <b>Kamila Xavier</b>, KR Corretores, parceiros da Santa.</p></div>
-    </div>
-    <div>
-      <p class="k">Pronto para morar · Santa Maria</p>
-      <h1 id="h1"></h1>
-      <p class="sub" id="sub"></p>
-      <div class="nums">
-        <div class="num v"><small>Valor do imóvel</small><b id="n-v"></b></div>
-        <div class="num v"><small>Renda a partir de</small><b id="n-r"></b></div>
-        <div class="num"><small>Entrada</small><b id="n-e"></b></div>
-        <div class="num"><small>Parcela a partir de</small><b id="n-p"></b><i>/mês</i></div>
-      </div>
+<header class="of-top"><div class="lg"><img src="images/logo-kr.svg" alt="KR Corretores de Imóveis" width="62" height="32"><span>Corretores<br>de Imóveis</span></div><div class="pm"><small>Parceiros da</small><img src="images/logo-santa-branca.webp" alt="Santa Imóveis" width="74" height="31"></div></header>
+
+<section id="vazio" hidden style="max-width:640px;margin:0 auto;padding:60px 20px;text-align:center"><h1>Imóveis prontos em Santa Maria</h1><p class="tx" style="margin:10px auto 24px">Este anúncio não está mais disponível. A Kamila mostra os imóveis parecidos que cabem na sua renda.</p><a href="https://wa.me/5555991346393?text=Ol%C3%A1%20Kamila!%20Vi%20o%20an%C3%BAncio%20de%20um%20im%C3%B3vel%20pronto%20em%20Santa%20Maria%20e%20quero%20saber%20se%20consigo%20financiar." target="_blank" rel="noopener" class="sm-btn sm-btn-gold" style="width:auto" data-corretor="Kamila" data-origem="oferta_vazio"><span class="sm-dot"></span>Chamar a Kamila no WhatsApp</a></section>
+
+<main class="lay so-of">
+  <div class="hd">
+    <p class="k" id="k">Santa Maria</p>
+    <h1 id="h1"></h1>
+    <p class="sub" id="sub"></p>
+    <ul class="tg" id="tg"></ul>
+  </div>
+
+  <div class="gl">
+    <div class="mos" id="mos" aria-label="Fotos do imóvel"></div>
+    <p class="pc"><img src="images/logo-santa-branca.webp" alt="Santa Imóveis" width="62" height="26"><span>Imóvel da carteira da <b>Santa Imóveis</b> · cód. <span id="cod"></span> · atendimento da <b>Kamila Xavier</b>, KR Corretores</span></p>
+  </div>
+
+  <aside class="as">
+    <div class="card">
+      <div class="pv"><small>Valor do imóvel</small><b id="pv"></b></div>
+      <div class="tri"><div><small>Entrada</small><b id="t-e"></b></div><div><small>Parcela desde</small><b id="t-p"></b></div><div><small>Renda desde</small><b id="t-r"></b></div></div>
       <p class="obs" id="obs"></p>
       <div class="flt" id="filtro">
-        <p>Veja se este imóvel cabe para você<small>Responda com 3 toques. A Kamila já recebe o seu caso e responde no WhatsApp.</small></p>
+        <p>Veja se este imóvel cabe para você</p><small>Três toques e a Kamila já recebe o seu caso no WhatsApp.</small>
         <div id="qs"></div>
         <div class="lt" id="lt" aria-live="polite"></div>
         <a href="https://wa.me/5555991346393?text=Ol%C3%A1%20Kamila!%20Vi%20o%20an%C3%BAncio%20de%20um%20im%C3%B3vel%20pronto%20em%20Santa%20Maria%20e%20quero%20saber%20se%20consigo%20financiar." target="_blank" rel="noopener" class="sm-btn sm-btn-gold of-wa" data-corretor="Kamila" data-chame data-origem="oferta_topo"><span class="sm-dot"></span>Chamar a Kamila no WhatsApp</a>
         <p class="aviso" id="aviso" aria-live="polite"></p>
       </div>
+      <div class="who"><img src="images/kamila-recorte.webp" alt="Kamila Xavier" width="44" height="44" loading="lazy"><p><b>Kamila Xavier</b>Corretora responsável · CRECI/RS 78710 · especialista em financiamento</p></div>
     </div>
-  </section>
+  </aside>
 
-  <section class="sec so-of">
-    <h2>O <em>apartamento</em></h2>
-    <div class="dest" id="dest"></div>
-    <div id="desc"></div>
-  </section>
+  <div class="dt">
+    <section class="sec">
+      <h2>Por que <em id="ben-h">o bairro</em></h2>
+      <div class="ben" id="ben"></div>
+    </section>
 
-  <section class="sec so-of">
-    <h2>A conta <em>do anúncio</em></h2>
-    <div class="conta"><div><small>Valor do imóvel</small><b id="ct-v"></b></div><div><small>Entrada</small><b id="ct-e"></b></div><div><small>Valor financiado</small><b id="ct-f"></b></div><div><small>Parcela</small><b id="ct-p"></b></div></div>
-    <p class="tx" id="ct-r"></p>
-    <p class="tx"><b>FGTS na entrada:</b> pode usar quem tem 3 anos ou mais de trabalho com FGTS (somando todos os empregos), não tem financiamento ativo no SFH e não tem imóvel residencial na cidade onde mora ou trabalha.</p>
-    <a href="#filtro" class="sm-btn sm-btn-gold of-ir" style="width:auto;margin-top:8px" data-sem-chame><span class="sm-dot"></span>Ver se cabe para mim</a>
-  </section>
+    <section class="sec">
+      <h2>Para <em>quem é</em></h2>
+      <div class="ben quem" id="quem"></div>
+    </section>
 
-  <section class="sec so-of">
-    <h2>Como <em>funciona</em></h2>
-    <div class="passos">
-      <div><b>1</b><p>Você responde as 3 perguntas e chama a Kamila no WhatsApp. Ela já recebe a sua renda, o FGTS e a entrada.</p></div>
-      <div><b>2</b><p>Ela faz a simulação com o seu caso: quanto o banco libera, quanto o FGTS ajuda e a parcela real. Sem custo e sem compromisso.</p></div>
-      <div><b>3</b><p>Se couber, vocês marcam a visita. Ela acompanha a papelada e a aprovação no banco até a entrega das chaves.</p></div>
-    </div>
-  </section>
+    <section class="sec">
+      <h2>Trocar o aluguel <em>por um imóvel seu</em></h2>
+      <div class="vs">
+        <div class="vs-a"><small>Pagando aluguel</small><ul><li>O dinheiro vai embora todo mês</li><li>Reajuste todo ano, no contrato</li><li>A casa nunca é sua</li></ul></div>
+        <div class="vs-b"><small>Financiando pela <span id="fin-b">Caixa</span></small><ul><li>Parcela a partir de <b id="fin-p"></b> por mês</li><li>Entrada de <b id="fin-e"></b>, e o FGTS pode entrar nela</li><li>Cada parcela paga é patrimônio seu</li></ul></div>
+      </div>
+      <p class="tx" style="margin-top:20px">Com renda de até R$ 13 mil, o imóvel pode entrar no <b>Minha Casa Minha Vida</b>, com juros menores que os do financiamento comum e prazo de até 35 anos. E em 17/12/2026 o Conselho Curador do FGTS aprovou <b>juros ainda menores</b> para a renda de R$ 5 mil a R$ 7,6 mil, que passam a valer quando a Caixa aplicar.</p>
+    </section>
 
-  <section class="sec">
-    <div class="kam"><img src="images/kamila-recorte.webp" alt="Kamila Xavier, corretora de imóveis em Santa Maria" width="120" height="120" loading="lazy">
-      <div><h3>Kamila Xavier</h3><small>Corretora de imóveis · CRECI/RS 78710 · engenheira civil</small><p class="tx">Corretora responsável por este imóvel e especialista em financiamento imobiliário. Faz a conta com a sua renda e o seu FGTS antes da visita, para você não perder tempo com imóvel que não cabe.</p></div></div>
-    <div class="pbox"><img src="images/logo-santa-branca.webp" alt="Santa Imóveis" width="96" height="41" loading="lazy"><p class="tx" style="margin:0">A <b>KR Corretores</b> (Kamila Xavier e Ricardo Mello) trabalha em parceria com a <b>Santa Imóveis</b>, de Santa Maria. As fotos e o imóvel deste anúncio são da carteira da Santa, e o atendimento é da Kamila.</p></div>
-  </section>
+    <section class="sec">
+      <h2>No WhatsApp, a Kamila <em>te mostra o resto</em></h2>
+      <ul class="wl">
+        <li><b>Todas as fotos</b> do apartamento e da vista</li>
+        <li><b>O endereço</b> e o que tem por perto</li>
+        <li><b>O condomínio</b> e os detalhes do prédio</li>
+        <li><b>A simulação com a sua renda</b>: quanto o banco libera e a parcela real</li>
+      </ul>
+      <a href="#filtro" class="sm-btn sm-btn-gold of-ir" style="width:auto;margin-top:22px;padding:16px 26px" data-sem-chame><span class="sm-dot"></span>Quero ver o resto</a>
+    </section>
 
-  <section class="sec faq so-of">
-    <h2>Perguntas <em>rápidas</em></h2>
-    <details><summary>A parcela do anúncio é garantida?</summary><p>Não. É uma simulação do banco. A parcela final depende da sua renda, da análise de crédito e da taxa do momento. A Kamila refaz a conta com os seus dados.</p></details>
-    <details><summary>Posso usar o FGTS na entrada?</summary><p>Pode, se tiver pelo menos 3 anos de trabalho com FGTS (somando todos os empregos), não tiver financiamento ativo no SFH e não tiver imóvel residencial na cidade onde mora ou trabalha.</p></details>
-    <details><summary>Dá para somar a renda com outra pessoa?</summary><p>Sim. O banco aceita compor a renda com cônjuge, parente ou outra pessoa que vá comprar junto. Isso ajuda a parcela caber.</p></details>
-    <details><summary>Quem atende? A KR ou a Santa?</summary><p>A Kamila Xavier, da KR Corretores, é a corretora responsável por este imóvel. A KR trabalha em parceria com a Santa Imóveis, dona do anúncio.</p></details>
-    <details><summary>Tem custo para fazer a simulação?</summary><p>Não. A simulação com a Kamila é sem custo e sem compromisso.</p></details>
-  </section>
+    <section class="sec">
+      <h2>Como <em>funciona</em></h2>
+      <div class="passos">
+        <div><b>01</b><p>Você responde as 3 perguntas e chama a Kamila no WhatsApp. Ela já recebe a sua renda, o FGTS e a entrada.</p></div>
+        <div><b>02</b><p>Ela faz a simulação com o seu caso: quanto o banco libera, quanto o FGTS ajuda e a parcela real. Sem custo e sem compromisso.</p></div>
+        <div><b>03</b><p>Se couber, vocês marcam a visita. Ela acompanha a papelada e a aprovação no banco até a entrega das chaves.</p></div>
+      </div>
+    </section>
 
-  <section class="fim so-of">
-    <h2>Quer saber se <em>cabe para você?</em></h2>
-    <a href="#filtro" class="sm-btn sm-btn-gold of-ir" data-sem-chame><span class="sm-dot"></span>Responder e chamar a Kamila</a>
-  </section>
+    <section class="sec">
+      <h2>Uma <em>parceria</em></h2>
+      <div class="prc"><img class="kr" src="images/logo-kr.svg" alt="KR Corretores" width="60" height="31" loading="lazy"><i></i><img class="s" src="images/logo-santa-branca.webp" alt="Santa Imóveis" width="92" height="39" loading="lazy"><p class="tx" style="margin:0;font-size:14.5px">A <b>KR Corretores</b> (Kamila Xavier e Ricardo Mello) trabalha em parceria com a <b>Santa Imóveis</b>, de Santa Maria. O imóvel e as fotos são da carteira da Santa; a Kamila é a corretora responsável pelo atendimento.</p></div>
+    </section>
+
+    <section class="sec faq">
+      <h2>Perguntas <em>rápidas</em></h2>
+      <details><summary>A parcela do anúncio é garantida?</summary><p>Não. É uma simulação do banco. A parcela final depende da sua renda, da análise de crédito e da taxa do momento. A Kamila refaz a conta com os seus dados.</p></details>
+      <details><summary>Posso usar o FGTS na entrada?</summary><p>Pode, se tiver pelo menos 3 anos de trabalho com FGTS (somando todos os empregos), não tiver financiamento ativo no SFH e não tiver imóvel residencial na cidade onde mora ou trabalha.</p></details>
+      <details><summary>Dá para somar a renda com outra pessoa?</summary><p>Sim. O banco aceita compor a renda com cônjuge, parente ou outra pessoa que vá comprar junto. Isso ajuda a parcela caber.</p></details>
+      <details><summary>Quem atende, a KR ou a Santa?</summary><p>A Kamila Xavier, da KR Corretores, é a corretora responsável por este imóvel. A KR trabalha em parceria com a Santa Imóveis, dona do anúncio.</p></details>
+      <details><summary>Tem custo para fazer a simulação?</summary><p>Não. A simulação com a Kamila é sem custo e sem compromisso.</p></details>
+    </section>
+
+    <section class="fim">
+      <h2>Quer saber se <em>cabe para você?</em></h2>
+      <a href="#filtro" class="sm-btn sm-btn-gold of-ir" data-sem-chame><span class="sm-dot"></span>Responder e chamar a Kamila</a>
+    </section>
+  </div>
 </main>
+
+<div class="lb" id="lb" hidden role="dialog" aria-label="Fotos do imóvel"><div class="lb-h"><span id="lbc"></span><button type="button" class="lb-x" id="lbx" aria-label="Fechar">×</button></div><div class="lb-s" id="lbs"></div><button type="button" class="lb-n p" aria-label="Foto anterior">‹</button><button type="button" class="lb-n n" aria-label="Próxima foto">›</button></div>
 <div class="sticky so-of" id="sticky"><a href="#filtro" class="sm-btn sm-btn-gold of-ir" data-sem-chame data-origem="oferta_sticky"><span class="sm-dot"></span>Ver se cabe e chamar a Kamila</a></div>
-<footer>KR Corretores · Kamila Xavier, CRECI/RS 78710 · parceiros da Santa Imóveis · Santa Maria, RS<br>Valores e condições sujeitos a alteração e à análise de crédito do banco.</footer>
+<footer>KR Corretores · Kamila Xavier, CRECI/RS 78710 · parceiros da Santa Imóveis · Santa Maria, RS. Valores e condições sujeitos a alteração e à análise de crédito do banco.</footer>
 <script id="of-js">
 (function(){
-var OF={"85703":{"tipo":"Apartamento","dorm":2,"bairro":"Nonoai","valor":330000,"entrada":66000,"parcela":1900,"renda":7000,"banco":"Caixa","m2":61,"m2t":93,"banh":1,"vaga":1,"santa":"https://www.santaimoveissm.com.br/imovel/85703","sub":"Pronto para morar, de frente, com sol da manhã e sacada com churrasqueira.","fotos":["Sala com cozinha integrada e porta para a sacada","Sacada com churrasqueira e vista da rua","Sala e cozinha vistas da entrada","Cozinha integrada e sacada","Dormitório com porta para o banheiro","Dormitório com janela","Dormitório","Dormitório","Circulação entre a sala e os dormitórios","Corredor dos dormitórios","Banheiro com box de vidro"],"dest":[["61 m²","privativos (93 m² de área total)"],["2","dormitórios"],["1","banheiro"],["1","vaga de garagem"],["Sacada","com churrasqueira"],["Elevador","no prédio"],["Frente","sol da manhã (leste)"],["Salão","de festas"]],"desc":["São 61 m² privativos com 2 dormitórios, banheiro, cozinha integrada à sala e sacada com churrasqueira. Espaço prático para o dia a dia e confortável para receber.","O apartamento é de frente, com sol da manhã (orientação leste): luz natural direto nos ambientes logo cedo, o que dá sensação de amplitude e ajuda na conta de luz.","O prédio tem elevador, portão eletrônico, interfone, salão de festas e hidrômetro individual. A vaga de garagem está incluída."],"local":"No Nonoai, a poucos minutos da Avenida Medianeira, com mercados, farmácias e escolas por perto. Dá para resolver a rotina a pé ou em trajetos curtos."}},K='5555991346393';
+var OF={"85703":{"tipo":"Apartamento","dorm":2,"bairro":"Nonoai","valor":330000,"entrada":66000,"parcela":1900,"renda":7000,"banco":"Caixa","titulo":"Apartamento de 2 dormitórios, pronto para morar","sub":"No Nonoai, a poucos minutos da Avenida Medianeira.","tags":["De frente, com sol da manhã","Sacada com churrasqueira","Vaga de garagem"],"pub":5,"ben":[["pin","Perto da Medianeira","A poucos minutos da Avenida Medianeira, um dos eixos mais movimentados de Santa Maria."],["sacola","Rotina resolvida a pé","Mercados, farmácias e escolas no entorno. O dia a dia sem depender do carro para tudo."],["chave","Pronto para morar","Sem esperar obra: aprovou o financiamento, assinou, mudou."]],"quem":[["casal","Casal ou família pequena","que quer sair do aluguel e ter o próprio apartamento, com 2 dormitórios."],["carteira","Renda familiar a partir de R$ 7 mil","sozinho ou somando a renda de quem vai comprar junto."],["cofre","Quem tem FGTS parado","e pode usar o saldo na entrada, em vez de deixar o dinheiro rendendo pouco."]],"fotos":["Sala com cozinha integrada e porta para a sacada","Sacada com churrasqueira e vista da rua","Sala e cozinha vistas da entrada","Cozinha integrada e sacada","Dormitório com porta para o banheiro","Dormitório com janela","Dormitório","Dormitório","Circulação entre a sala e os dormitórios","Corredor dos dormitórios","Banheiro com box de vidro"],"dest":[["area","61 m² privativos","93 m² de área total"],["cama","2 dormitórios",""],["banho","1 banheiro","com box de vidro"],["carro","1 vaga de garagem","incluída"],["grill","Sacada","com churrasqueira"],["sol","De frente","sol da manhã (leste)"],["elev","Elevador","portão eletrônico e interfone"],["festa","Salão de festas","e hidrômetro individual"]],"desc":["São 61 m² privativos com 2 dormitórios, banheiro, cozinha integrada à sala e sacada com churrasqueira. Espaço prático para o dia a dia e confortável para receber.","O apartamento é de frente, com sol da manhã (orientação leste): luz natural nos ambientes logo cedo, o que dá sensação de amplitude e ajuda na conta de luz."],"local":"No Nonoai, a poucos minutos da Avenida Medianeira, com mercados, farmácias e escolas por perto. Dá para resolver a rotina a pé ou em trajetos curtos."}},K='5555991346393';
 var P=new URLSearchParams(location.search),cod=(P.get('imovel')||P.get('ref')||'').replace(/[^0-9A-Za-z]/g,''),o=OF[cod];
 var $=function(s){return document.querySelector(s)},R=function(v){return 'R$ '+v.toLocaleString('pt-BR')},Rm=function(v){return v%1000===0?'R$ '+(v/1000).toLocaleString('pt-BR')+' mil':R(v)};
 var mil=function(v){return v%1000===0?(v/1000).toLocaleString('pt-BR'):(v/1000).toLocaleString('pt-BR',{maximumFractionDigits:1})};
-if(!o){$('#vazio').hidden=false;$('#hero').hidden=true;document.querySelectorAll('.so-of').forEach(function(e){e.hidden=true});return;}
-var nome=o.tipo+' de '+o.dorm+' dormitórios no '+o.bairro;var nm=nome.charAt(0).toLowerCase()+nome.slice(1);document.title=nome+' | KR Corretores e Santa Imóveis';
-$('#h1').textContent=nome;$('#sub').textContent=o.sub;
-$('#n-v').textContent=Rm(o.valor);$('#n-e').textContent=Rm(o.entrada);$('#n-p').textContent=R(o.parcela);$('#n-r').textContent=Rm(o.renda);
-$('#obs').textContent='Financiamento '+o.banco+', sujeito a simulação e análise de crédito. A parcela muda conforme a renda, o prazo e a taxa do momento.';
-// galeria
-var G=$('#gal'),TH=$('#th');o.fotos.forEach(function(a,i){var n=('0'+(i+1)).slice(-2),b='images/ofertas/'+cod+'-'+n;
-var f=document.createElement('figure');var im=document.createElement('img');im.src=b+'-md.webp';im.srcset=b+'-md.webp 720w, '+b+'.webp 1244w';im.sizes='(max-width: 900px) 100vw, 620px';im.alt=a;im.width=1244;im.height=700;if(i>0)im.loading='lazy';else im.fetchPriority='high';
-var c=document.createElement('figcaption');c.textContent=a;f.appendChild(im);f.appendChild(c);G.appendChild(f);
-var t=document.createElement('button');t.type='button';t.setAttribute('aria-label','Foto '+(i+1)+': '+a);var ti=document.createElement('img');ti.src=b+'-md.webp';ti.alt='';ti.loading='lazy';t.appendChild(ti);t.onclick=function(){G.scrollTo({left:i*G.clientWidth,behavior:'smooth'})};TH.appendChild(t);});
-var N=o.fotos.length,cur=0;function at(){cur=Math.round(G.scrollLeft/G.clientWidth);$('#gc').textContent=(cur+1)+' / '+N;[].forEach.call(TH.children,function(b,i){b.classList.toggle('on',i===cur)});}
-G.addEventListener('scroll',function(){clearTimeout(G._t);G._t=setTimeout(at,60)},{passive:true});at();
-var vai2=function(d){var i=(cur+d+N)%N;G.scrollTo({left:i*G.clientWidth,behavior:'smooth'});try{gtag('event','galeria_oferta',{imovel:cod})}catch(_){}};$('.gn.p').onclick=function(){vai2(-1)};$('.gn.n').onclick=function(){vai2(1)};
-// o imóvel
-$('#dest').innerHTML='';o.dest.forEach(function(d){var e=document.createElement('div'),b=document.createElement('b'),s=document.createElement('span');b.textContent=d[0];s.textContent=d[1];e.appendChild(b);e.appendChild(s);$('#dest').appendChild(e)});
-$('#desc').innerHTML='';o.desc.concat([o.local]).forEach(function(t){var p=document.createElement('p');p.className='tx';p.textContent=t;$('#desc').appendChild(p)});
-$('#ct-v').textContent=Rm(o.valor);$('#ct-e').textContent=Rm(o.entrada);$('#ct-f').textContent=Rm(o.valor-o.entrada);$('#ct-p').textContent='a partir de '+R(o.parcela);
-$('#ct-r').textContent='Simulação '+o.banco+' com renda familiar a partir de '+R(o.renda)+' por mês. Dá para somar a renda de quem vai comprar junto, e o FGTS pode entrar na entrada. A Kamila refaz a conta com os seus dados antes da visita.';
+if(!o){$('#vazio').hidden=false;document.querySelectorAll('.so-of').forEach(function(e){e.hidden=true});return;}
+var nome=o.tipo+' de '+o.dorm+' dormitórios no '+o.bairro,nm=nome.charAt(0).toLowerCase()+nome.slice(1);document.title=nome+' | KR Corretores e Santa Imóveis';
+$('#k').textContent=o.bairro+' · Santa Maria';$('#h1').textContent=o.titulo||nome;$('#sub').textContent=o.sub;(o.tags||[]).forEach(function(t){var li=document.createElement('li');li.textContent=t;$('#tg').appendChild(li)});
+$('#pv').textContent=R(o.valor);$('#t-e').textContent=Rm(o.entrada);$('#t-p').innerHTML='';$('#t-p').appendChild(document.createTextNode(R(o.parcela)));var ii=document.createElement('i');ii.textContent='/mês';$('#t-p').appendChild(ii);$('#t-r').textContent=Rm(o.renda);
+$('#obs').textContent='Financiamento '+o.banco+', sujeito a simulação e análise de crédito. Parcela a partir do valor indicado; muda conforme renda, prazo e taxa.';
 $('#cod').textContent=cod;
+// mosaico + galeria em tela cheia
+var N=Math.min(o.pub||5,o.fotos.length),src=function(i,md){return 'images/ofertas/'+cod+'-'+('0'+(i+1)).slice(-2)+(md?'-md':'')+'.webp'};
+var M=$('#mos');[0,1,2,3,4].slice(0,Math.min(5,N)).forEach(function(i){var b=document.createElement('button');b.type='button';b.setAttribute('aria-label','Abrir foto: '+o.fotos[i]);var im=document.createElement('img');im.src=src(i,1);if(i===0){im.srcset=src(0,1)+' 720w, '+src(0)+' 1244w';im.sizes='(max-width: 980px) 66vw, 480px';im.fetchPriority='high';}else im.loading=i<3?'eager':'lazy';im.alt=o.fotos[i];b.appendChild(im);b.onclick=function(){abreLb(i)};M.appendChild(b)});
+var al=document.createElement('button');al.type='button';al.className='all';al.innerHTML='<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg>';al.appendChild(document.createTextNode('Ver fotos'));al.onclick=function(){abreLb(0)};M.appendChild(al);
+var LB=$('#lb'),LS=$('#lbs');o.fotos.slice(0,N).forEach(function(a,i){var f=document.createElement('figure'),im=document.createElement('img');im.alt=a;im.loading='lazy';im.dataset.src=src(i);var c=document.createElement('figcaption');c.textContent=a;f.appendChild(im);f.appendChild(c);LS.appendChild(f)});
+function cont(){var i=Math.round(LS.scrollLeft/LS.clientWidth);$('#lbc').textContent=(i+1)+' / '+N;return i}
+LS.addEventListener('scroll',function(){clearTimeout(LS._t);LS._t=setTimeout(cont,50)},{passive:true});
+function abreLb(i){LS.querySelectorAll('img').forEach(function(im){if(!im.src)im.src=im.dataset.src});LB.hidden=false;document.documentElement.style.overflow='hidden';requestAnimationFrame(function(){LS.scrollLeft=i*LS.clientWidth;cont()});try{gtag('event','galeria_oferta',{imovel:cod})}catch(_){}}
+function fechaLb(){LB.hidden=true;document.documentElement.style.overflow=''}
+$('#lbx').onclick=fechaLb;addEventListener('keydown',function(e){if(LB.hidden)return;if(e.key==='Escape')fechaLb();if(e.key==='ArrowRight')mv(1);if(e.key==='ArrowLeft')mv(-1)});
+function mv(d){var i=(cont()+d+N)%N;LS.scrollTo({left:i*LS.clientWidth,behavior:'smooth'})}$('.lb-n.p').onclick=function(){mv(-1)};$('.lb-n.n').onclick=function(){mv(1)};
+// benefícios, para quem é, vantagem do financiamento
+var IC={"area":"<path d=\"M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5\"/>","cama":"<path d=\"M3 18v-7a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v7M3 15h18M6 9V6h5v3M13 9V6h5v3\"/>","banho":"<path d=\"M4 12h16v2a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5v-2zM6 12V5a2 2 0 0 1 3.5-1.3M7 19l-1 2M17 19l1 2\"/>","carro":"<path d=\"M5 16V11l2-5h10l2 5v5M5 16h14M5 16v2M19 16v2M8 13h.01M16 13h.01\"/>","grill":"<path d=\"M5 10h14a7 7 0 0 1-14 0zM9 17l-2 4M15 17l2 4M9 3c1 1 1 2 0 3M12 3c1 1 1 2 0 3M15 3c1 1 1 2 0 3\"/>","sol":"<circle cx=\"12\" cy=\"12\" r=\"4\"/><path d=\"M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4\"/>","elev":"<rect x=\"5\" y=\"3\" width=\"14\" height=\"18\" rx=\"2\"/><path d=\"M9 9l3-3 3 3M9 15l3 3 3-3\"/>","festa":"<path d=\"M4 20l5-14 9 9-14 5zM14 4l1 2M19 9l-2 1M17 3l-1 3M21 7l-3 1\"/>","pin":"<path d=\"M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z\"/><circle cx=\"12\" cy=\"9.5\" r=\"2.5\"/>","sacola":"<path d=\"M5 8h14l-1 12H6L5 8zM9 8V6a3 3 0 0 1 6 0v2\"/>","chave":"<circle cx=\"8\" cy=\"15\" r=\"4\"/><path d=\"M11 12l9-9M16 7l2 2M14 9l2 2\"/>","casal":"<circle cx=\"8\" cy=\"7\" r=\"3\"/><circle cx=\"16.5\" cy=\"8.5\" r=\"2.5\"/><path d=\"M3 20c0-3.3 2.2-6 5-6s5 2.7 5 6M13.5 20c.2-2.8 1.5-5 3-5s3 2.2 3.5 5\"/>","carteira":"<path d=\"M4 7h14a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V7zM4 7l11-3v3M16 13h2\"/>","cofre":"<rect x=\"4\" y=\"5\" width=\"16\" height=\"14\" rx=\"2\"/><circle cx=\"12\" cy=\"12\" r=\"3\"/><path d=\"M12 9v1M15 12h-1M7 19v2M17 19v2\"/>"};
+function cards(lst,alvo){lst.forEach(function(d){var e=document.createElement('div');e.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true">'+(IC[d[0]]||'')+'</svg>';var b=document.createElement('b');b.textContent=d[1];var p=document.createElement('p');p.textContent=d[2];e.appendChild(b);e.appendChild(p);$(alvo).appendChild(e)})}
+cards(o.ben||[],'#ben');cards(o.quem||[],'#quem');$('#ben-h').textContent=o.bairro;
+$('#fin-p').textContent=R(o.parcela);$('#fin-e').textContent=Rm(o.entrada);$('#fin-b').textContent=o.banco;
 // filtro (faixas montadas em volta da renda e da entrada do anúncio)
 var r=o.renda,e=o.entrada,e1=Math.max(10000,Math.round(e/3/10000)*10000),r1=r-2000,r2=r+3000;
 var PR={renda:['Menos de R$ '+mil(r1)+' mil','R$ '+mil(r1)+' a '+mil(r)+' mil','R$ '+mil(r)+' a '+mil(r2)+' mil','Mais de R$ '+mil(r2)+' mil'],fgts:['Sim, 3 anos ou mais de carteira','Tenho, menos de 3 anos','Não tenho'],ent:['Até R$ '+mil(e1)+' mil','R$ '+mil(e1)+' a '+mil(e)+' mil','R$ '+mil(e)+' mil ou mais']};
-var TT={renda:'Renda familiar bruta (somando quem compra junto)',fgts:'Tem FGTS?',ent:'Quanto tem para a entrada (com FGTS)?'};
-var FL=$('#qs');Object.keys(PR).forEach(function(k){var q=document.createElement('div');q.className='q';q.dataset.q=k;var s=document.createElement('span');s.textContent=TT[k];q.appendChild(s);var ops=document.createElement('div');ops.className='ops';PR[k].forEach(function(t,i){var b=document.createElement('button');b.type='button';b.dataset.i=i;b.setAttribute('aria-pressed','false');b.textContent=t;ops.appendChild(b)});q.appendChild(ops);FL.appendChild(q);});
+var TT={renda:'Renda familiar bruta',fgts:'Tem FGTS?',ent:'Entrada disponível (com FGTS)'};
+Object.keys(PR).forEach(function(k){var q=document.createElement('div');q.className='q';q.dataset.q=k;var s=document.createElement('span');s.textContent=TT[k];q.appendChild(s);var ops=document.createElement('div');ops.className='ops';PR[k].forEach(function(t,i){var b=document.createElement('button');b.type='button';b.dataset.i=i;b.setAttribute('aria-pressed','false');b.textContent=t;ops.appendChild(b)});q.appendChild(ops);$('#qs').appendChild(q);});
 var A={};document.querySelectorAll('.q').forEach(function(q){q.addEventListener('click',function(ev){var b=ev.target.closest('button');if(!b)return;q.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});A[q.dataset.q]=+b.dataset.i;q.classList.remove('falta');le();try{gtag('event','filtro_oferta',{imovel:cod,pergunta:q.dataset.q,resposta:b.textContent})}catch(_){}})});
 function le(){var t=[];
-if(A.renda===0)t.push('Para este imóvel, a simulação pede renda a partir de '+Rm(r)+'. A Kamila vê se dá somando a renda de outra pessoa ou mostra um imóvel parecido que caiba.');
+if(A.renda===0)t.push('A simulação deste imóvel pede renda a partir de '+Rm(r)+'. A Kamila vê se dá somando a renda de outra pessoa ou mostra um imóvel parecido que caiba.');
 else if(A.renda===1)t.push('A sua renda está perto da simulação ('+Rm(r)+'). Somando a renda de quem compra junto ou com uma entrada maior, costuma fechar. A Kamila confere.');
 else if(A.renda>=2)t.push('A sua renda está dentro da simulação deste imóvel.');
 if(A.fgts===0)t.push('Com 3 anos ou mais de carteira, o FGTS pode entrar na entrada.');
@@ -228,7 +270,7 @@ this.href='https://wa.me/'+K+'?text='+encodeURIComponent(msg());$('#aviso').clas
 try{gtag('event','whatsapp_click',{corretor:'Kamila',origem:'oferta_'+cod});gtag('event','generate_lead',{origem:'oferta_'+cod});fbq('track','Lead',{content_name:'oferta_'+cod});}catch(_){}}
 document.querySelectorAll('.of-wa').forEach(function(a){a.href='https://wa.me/'+K+'?text='+encodeURIComponent('Olá Kamila! Vi o anúncio do '+nm+' (cód. Santa '+cod+') e quero saber se consigo financiar.');a.addEventListener('click',vai)});
 document.querySelectorAll('.of-ir').forEach(function(a){a.addEventListener('click',function(ev){ev.preventDefault();$('#filtro').scrollIntoView({behavior:'smooth',block:'center'})})});
-var st=$('#sticky'),fl=$('#filtro');addEventListener('scroll',function(){var b=fl.getBoundingClientRect();st.classList.toggle('show',b.bottom<0||b.top>innerHeight*1.2&&scrollY>200)},{passive:true});
+var st=$('#sticky'),fl=$('#filtro');addEventListener('scroll',function(){var b=fl.getBoundingClientRect();st.classList.toggle('show',b.bottom<0||(b.top>innerHeight&&scrollY>300))},{passive:true});
 })();
 </script>
 <script id="kr-wa">(function(){var N="Você recebe uma seleção de opções e uma simulação de financiamento sem compromisso. Sem ligação, só pelo WhatsApp.";
