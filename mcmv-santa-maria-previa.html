@@ -705,6 +705,14 @@ body.cl-light .g-cta .kr-chm-b{color:#fbfaf7!important;border-color:rgba(251,250
 body.cl-light .nv-q .nv-q-h p,body.cl-light .nv-q .nv-q-h p *{color:#1a1640!important}
 body.cl-light .nv-q .nv-q-h p em{color:#a3843c!important}
 body.cl-light .g-cta .sm-btn-gold.kr-chm-b,body.cl-light .g-cta .kr-chm-b{background:transparent!important;color:#fbfaf7!important;border:1px solid rgba(251,250,247,.4)!important}
+/* foto da Kamila sem caixa: recorte em pé sobre um arco suave, nome embaixo (24/12) */
+.cl-ph{background:none!important;overflow:visible!important;aspect-ratio:auto!important;border-radius:0!important;max-width:300px}
+.cl-pi{position:relative;display:block}
+.cl-pi::before{content:'';position:absolute;left:6%;right:6%;top:14%;bottom:0;border-radius:999px 999px 0 0;background:linear-gradient(180deg,#f1e9da,#e8dcc6)}
+.cl-ph img{position:relative!important;inset:auto!important;z-index:1;display:block;width:100%!important;height:auto!important;object-fit:contain!important}
+.cl-ph figcaption{position:relative!important;left:auto;right:auto;bottom:auto;z-index:1;margin-top:0;padding:14px 0 0!important;background:none!important;border-top:1px solid rgba(26,22,64,.14);color:#7d7a93!important;font-size:12px;line-height:1.45;text-align:center}
+.cl-ph figcaption b{color:#1a1640;font-size:20px!important}
+@media(max-width:760px){.cl-ph{max-width:230px;justify-self:center}}
 </style>
 </head>
 <body class="cl-light">
@@ -721,7 +729,7 @@ body.cl-light .g-cta .sm-btn-gold.kr-chm-b,body.cl-light .g-cta .kr-chm-b{backgr
 <p class="cl-sub">Quanto o banco financia, quanto fica a parcela e quanto de subsídio você pode ter. <b>A Kamila faz essa conta com você.</b></p>
 <div class="cl-hc"><a class="sm-btn sm-btn-gold" href="https://wa.me/5555991346393?text=Ol%C3%A1%20Kamila!%20Quero%20saber%20em%20qual%20faixa%20do%20MCMV%20me%20encaixo%20e%20ver%20im%C3%B3veis%20em%20Santa%20Maria." target="_blank" rel="noopener" data-corretor="Kamila" data-chame data-origem="abertura_mcmv-santa-maria"><span class="sm-dot"></span>Fazer a conta com a Kamila</a></div>
 </div>
-<figure class="cl-ph"><img src="images/kamila-recorte.webp" alt="Kamila Xavier, corretora de imóveis e engenheira civil em Santa Maria" width="900" height="1200" fetchpriority="high"><figcaption><b>Kamila Xavier</b>Engenheira civil · CRECI/RS 78710 · 5,0 no Google</figcaption></figure>
+<figure class="cl-ph"><span class="cl-pi"><img src="images/kamila-recorte.webp" alt="Kamila Xavier, corretora de imóveis e engenheira civil em Santa Maria" width="900" height="1200" fetchpriority="high"></span><figcaption><b>Kamila Xavier</b>Engenheira civil · CRECI/RS 78710 · 5,0 no Google</figcaption></figure>
 </div></header>
 
 <main class="g-wrap cl">
