@@ -422,7 +422,32 @@ fbq('track', 'PageView');
 .g-pm{margin-left:0;gap:3px;padding-left:11px}.g-pm small{font-size:8px;letter-spacing:1.8px}.g-pm img{height:22px}}
 </style>
 <script id="krsanta-js">addEventListener('DOMContentLoaded',function(){var p=document.querySelector('.kr-pm');if(!p)return;var n=p.parentNode;function f(){p.classList.add('ok');p.classList.remove('off');if(n.scrollWidth>n.clientWidth+1){p.classList.remove('ok');p.classList.add('off');}}f();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(f);addEventListener('load',f);setTimeout(f,1500);addEventListener('resize',f);});</script>
-<style id="kr-runa-css">.kr-runa-top,.kr-runa-mob{display:flex;align-items:center;color:#c9a84c;opacity:.5;line-height:0;pointer-events:none;flex:none}.kr-runa-top svg,.kr-runa-mob svg{width:17px;height:27px}.kr-runa-top{margin-right:18px}@media(max-width:899px){.kr-runa-top{display:none}}@media(min-width:900px){.kr-runas{display:none!important}}</style></head>
+<style id="kr-runa-css">.kr-runa-top,.kr-runa-mob{display:flex;align-items:center;color:#c9a84c;opacity:.5;line-height:0;pointer-events:none;flex:none}.kr-runa-top svg,.kr-runa-mob svg{width:17px;height:27px}.kr-runa-top{margin-right:18px}@media(max-width:899px){.kr-runa-top{display:none}}@media(min-width:900px){.kr-runas{display:none!important}}</style><style id="kh-css">
+.g-trust{display:none!important}
+.g-bg img{display:none!important}
+.g-sc .g-bg{background:radial-gradient(120% 90% at 30% 70%,#123f4a 0%,#0a2730 45%,#061820 100%)}
+.g-sm .g-bg{background:radial-gradient(120% 90% at 70% 70%,#2a2160 0%,#17123d 45%,#0b091c 100%)}
+.g-sc .g-bg::after,.g-sm .g-bg::after{opacity:.35}
+.g-story{left:auto;right:28px;bottom:24px;transform:none;width:104px;height:104px}
+.g-story:hover{transform:scale(1.05)}
+.g-story b{font-size:16px}
+@media (max-width:760px){
+  .g-info{width:calc(50% - 22px)}
+  .g-info-sm .g-mini,.g-info-sc .g-mini{overflow-wrap:break-word;hyphens:auto}
+  .g-story{display:none}
+  .kh-quem{display:inline-flex}
+}
+.kh-quem{display:none;align-items:center;gap:8px;margin:12px auto 0;padding:10px 18px;border:1px solid rgba(226,199,126,.4);border-radius:999px;color:#f3eadb;font:italic 300 17px/1 'Cormorant Garamond',serif;text-decoration:none;width:max-content}
+.kh-lead{font-size:clamp(18px,2vw,21px);line-height:1.55;color:var(--white,#f3eadb);margin:6px 0 4px;max-width:46ch}
+.kh-lead b{display:block;font-weight:500}
+.kh-vm{margin:14px 0 6px;border-top:1px solid rgba(226,199,126,.22)}
+.kh-vm>summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:10px;padding:15px 0 4px;font:600 12.5px/1 'DM Sans',system-ui,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--gold2,#e2c77e)}
+.kh-vm>summary::-webkit-details-marker{display:none}
+.kh-vm>summary::before{content:'+';font:300 20px/1 'DM Sans',sans-serif;width:14px}
+.kh-vm[open]>summary::before{content:'–'}
+.kh-vm[open]>summary{margin-bottom:10px}
+</style><!--kh:on-->
+</head>
 <body>
 <div class="g">
   <header class="g-top">
@@ -489,20 +514,20 @@ fbq('track', 'PageView');
     <div class="g-wa"><em>Prefere falar agora?</em>
       <a href="https://wa.me/5555999147822?text=Ol%C3%A1%20Ricardo!%20Vim%20pelo%20site%20de%20voc%C3%AAs%20e%20quero%20falar%20sobre%20im%C3%B3veis." target="_blank" rel="noopener" data-corretor="Ricardo" data-origem="inicio_rodape"><i></i>Ricardo · litoral</a>
       <a href="https://wa.me/5555991346393?text=Ol%C3%A1%20Kamila!%20Vim%20pelo%20site%20de%20voc%C3%AAs%20e%20quero%20falar%20sobre%20im%C3%B3veis." target="_blank" rel="noopener" data-corretor="Kamila" data-origem="inicio_rodape"><i></i>Kamila · Santa Maria</a>
-    </div><span class="kr-runas" aria-hidden="true" style="display:block;width:24px;margin:14px auto 0;color:#c9a84c;opacity:.4;line-height:0"><svg viewBox="100 70 400 640" width="24" height="38" fill="none" stroke="currentColor" stroke-width="20" stroke-linecap="square" aria-hidden="true" focusable="false"><path d="M130 265 302 93 475 265M210 186 352 328M394 186 210 370M302 290V690M302 412 422 288M302 474 426 346M210 432 398 610M398 432 210 610"/></svg></span>
+    </div><!--kh:q--><a class="kh-quem" href="sobre.html">Quem somos</a><!--/kh:q--><span class="kr-runas" aria-hidden="true" style="display:block;width:24px;margin:14px auto 0;color:#c9a84c;opacity:.4;line-height:0"><svg viewBox="100 70 400 640" width="24" height="38" fill="none" stroke="currentColor" stroke-width="20" stroke-linecap="square" aria-hidden="true" focusable="false"><path d="M130 265 302 93 475 265M210 186 352 328M394 186 210 370M302 290V690M302 412 422 288M302 474 426 346M210 432 398 610M398 432 210 610"/></svg></span>
   </footer>
 </div>
 
 <section class="g-mais" aria-label="Sobre a KR Corretores">
   <div class="g-mais-in">
     <span class="g-tag">KR Corretores</span>
-    <h2>Kamila e Ricardo, <em>corretores de imóveis</em></h2>
+    <h2>Kamila e Ricardo, <em>corretores de imóveis</em></h2><!--kh:l--><p class="kh-lead">Kamila em Santa Maria, Ricardo no litoral de SC. <b>Atendimento pelo WhatsApp, de onde você estiver.</b></p><!--/kh:l--><!--kh:a--><details class="kh-vm"><summary>Ver mais</summary><div class="kh-vm-b">
     <p>Atendemos duas regiões. Em <a href="santa-maria/">Santa Maria (RS)</a>, a Kamila Xavier, engenheira civil e corretora (CRECI/RS 78710), cuida de lançamentos, imóveis prontos, terrenos, financiamento pela Caixa, Minha Casa Minha Vida e FGTS, com o olhar técnico de quem avalia cada imóvel antes da compra. No <a href="litoral-sc/">litoral de Santa Catarina</a>, o Ricardo Mello, administrador e corretor (CRECI/RS 082996), acompanha os lançamentos de Itapema e Porto Belo, com pagamento direto com a construtora.</p>
     <p>O atendimento é pelo WhatsApp, inclusive para quem mora em outra cidade, estado ou país. Somos parceiros da Santa Imóveis e temos nota 5,0 no Google.</p>
     <!--kp2:oque--><h3 style="margin:26px 0 8px;font-family:'Cormorant Garamond',serif;font-weight:400;font-size:24px">O que fazemos em <em>Santa Maria</em></h3>
     <p>Ajudamos você a sair do aluguel pelo <a href="mcmv-santa-maria.html">Minha Casa Minha Vida</a> e com o FGTS, a escolher entre os <a href="imoveis-na-planta-santa-maria.html">lançamentos na planta</a> com pagamento direto com a construtora, a encontrar <a href="apartamento-2-dormitorios-santa-maria.html">apartamentos</a> prontos, <a href="casas-santa-maria.html">casas</a> e <a href="casa-condominio-fechado-santa-maria.html">casas em condomínio fechado</a>, <a href="terreno-lote-santa-maria.html">terrenos para construir</a> e imóveis para <a href="investir-em-imoveis-santa-maria.html">investir em aluguel</a> perto da UFSM e da UFN. Também <a href="vender-imovel-santa-maria.html">vendemos o seu imóvel</a>, com avaliação gratuita.</p>
     <h3 style="margin:22px 0 8px;font-family:'Cormorant Garamond',serif;font-weight:400;font-size:24px">O que fazemos no <em>litoral de SC</em></h3>
-    <p>Em <a href="litoral-sc/imoveis-itapema.html">Itapema</a> e <a href="litoral-sc/imoveis-porto-belo.html">Porto Belo</a>, acompanhamos os <a href="litoral-sc/lancamentos-itapema-porto-belo.html">lançamentos</a> frente mar e quadra mar, com pagamento direto com a construtora, para morar, ter um imóvel de veraneio ou <a href="litoral-sc/investir-em-itapema-porto-belo.html">investir</a>. Atendemos quem mora em <a href="litoral-sc/comprar-imovel-litoral-sc-outro-estado.html">outro estado</a> do começo ao fim, a distância.</p><!--/kp2:oque--><nav class="g-mais-l" aria-label="Páginas principais">
+    <p>Em <a href="litoral-sc/imoveis-itapema.html">Itapema</a> e <a href="litoral-sc/imoveis-porto-belo.html">Porto Belo</a>, acompanhamos os <a href="litoral-sc/lancamentos-itapema-porto-belo.html">lançamentos</a> frente mar e quadra mar, com pagamento direto com a construtora, para morar, ter um imóvel de veraneio ou <a href="litoral-sc/investir-em-itapema-porto-belo.html">investir</a>. Atendemos quem mora em <a href="litoral-sc/comprar-imovel-litoral-sc-outro-estado.html">outro estado</a> do começo ao fim, a distância.</p><!--/kp2:oque--></div></details><!--/kh:a--><nav class="g-mais-l" aria-label="Páginas principais">
       <a href="santa-maria/">Imóveis em Santa Maria</a><a href="levve-garden-living-camobi.html">Levve Garden Living</a><a href="apartamento-1-dormitorio-camobi-santa-maria.html">1 dormitório em Camobi</a><a href="simulador-financiamento-santa-maria.html">Simulador de Santa Maria</a>
       <a href="litoral-sc/">Imóveis em Itapema e Porto Belo</a><a href="litoral-sc/zah-empreendimentos.html">ZAH Empreendimentos</a><a href="litoral-sc/vivapark-porto-belo.html">Vivapark e Vision</a><a href="litoral-sc/simulador-imovel-na-planta.html">Simulador do litoral</a><a href="sobre.html">Quem somos</a>
     </nav>
