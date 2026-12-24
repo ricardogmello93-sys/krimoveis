@@ -424,18 +424,17 @@ fbq('track', 'PageView');
 <script id="krsanta-js">addEventListener('DOMContentLoaded',function(){var p=document.querySelector('.kr-pm');if(!p)return;var n=p.parentNode;function f(){p.classList.add('ok');p.classList.remove('off');if(n.scrollWidth>n.clientWidth+1){p.classList.remove('ok');p.classList.add('off');}}f();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(f);addEventListener('load',f);setTimeout(f,1500);addEventListener('resize',f);});</script>
 <style id="kr-runa-css">.kr-runa-top,.kr-runa-mob{display:flex;align-items:center;color:#c9a84c;opacity:.5;line-height:0;pointer-events:none;flex:none}.kr-runa-top svg,.kr-runa-mob svg{width:17px;height:27px}.kr-runa-top{margin-right:18px}@media(max-width:899px){.kr-runa-top{display:none}}@media(min-width:900px){.kr-runas{display:none!important}}</style><style id="kh-css">
 .g-trust{display:none!important}
-.g-bg img{display:none!important}
-.g-sc .g-bg{background:radial-gradient(120% 90% at 30% 70%,#123f4a 0%,#0a2730 45%,#061820 100%)}
-.g-sm .g-bg{background:radial-gradient(120% 90% at 70% 70%,#2a2160 0%,#17123d 45%,#0b091c 100%)}
-.g-sc .g-bg::after,.g-sm .g-bg::after{opacity:.35}
-.g-story{left:auto;right:28px;bottom:24px;transform:none;width:104px;height:104px}
-.g-story:hover{transform:scale(1.05)}
-.g-story b{font-size:16px}
+/* 24/12 noite: fundo das cidades esmaecido voltou ("dava um toque legal"); selo sai de cima da foto e vira link abaixo do título */
+.g-story{display:none!important}
+.kh-qt{display:inline-flex;align-items:center;margin-left:18px;padding-left:18px;border-left:1px solid rgba(226,199,126,.35);font:italic 400 17px/1 'Cormorant Garamond',serif;color:#f3eadb;text-decoration:none;letter-spacing:.01em}
+.kh-qt span{border-bottom:1px solid rgba(226,199,126,.55);padding-bottom:2px;transition:border-color .3s}
+.kh-qt:hover span{border-color:#e2c77e}
 @media (max-width:760px){
   .g-info{width:calc(50% - 22px)}
   .g-info-sm .g-mini,.g-info-sc .g-mini{overflow-wrap:break-word;hyphens:auto}
   .g-story{display:none}
   .g-foot .kh-quem{display:inline-flex;white-space:nowrap}
+  .kh-qt{display:none}
 }
 /* cabeçalho do celular cabia só em 404px: a página ficava mais larga que a tela e a direita saía cortada */
 @media (max-width:420px){.g-top{padding:12px 12px;gap:8px}.g-pm img{height:18px}.g-mono{width:54px;height:auto}.kr-sub{font-size:8.5px}
@@ -468,7 +467,7 @@ fbq('track', 'PageView');
     <span class="g-tag">Corretores de imóveis</span>
     <h1>Seu imóvel em <em class="e-sm">Santa Maria</em> ou em <em class="e-sc">Itapema e Porto Belo</em></h1>
     <p class="g-trust"><span>A gente cuida de tudo até a chave na mão</span><i>·</i><span>Avaliação gratuita</span><i>·</i><span>Atendimento pelo WhatsApp, de onde você estiver</span></p>
-    <p class="g-hint"><i></i><span>Escolha onde você quer seu imóvel</span></p>
+    <p class="g-hint"><i></i><span>Escolha onde você quer seu imóvel</span><!--kh:t--><a class="kh-qt" href="sobre.html"><span>Quem somos</span></a><!--/kh:t--></p>
   </div>
 
   <main class="g-stage" id="stage">
