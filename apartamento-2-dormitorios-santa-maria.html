@@ -362,6 +362,13 @@ summary.faq-q::-webkit-details-marker{display:none}
 summary.faq-q::after{content:'+';color:var(--gold2);font-weight:300;font-size:22px;line-height:1;flex:none}
 details[open]>summary.faq-q::after{content:'–'}
 details.faq-item .faq-a{padding:0 0 20px}
+.art>h2:not(:first-of-type){margin-top:clamp(72px,9vw,112px)}
+.vm.vm-c{border-top:0;margin:20px 0 8px}
+.vm.vm-c>summary{border:1px solid var(--gold2);border-radius:999px;padding:15px 24px;letter-spacing:.12em}
+.vm.vm-c>summary::before{content:'→';font-size:16px}
+.vm.vm-c[open]>summary::before{content:'–'}
+.vm.vm-c[open]>summary{margin-bottom:18px}
+.vm-c .vm-b>*>h3:first-child{display:none}
 </style><!--kt:on-->
 </head>
 <body>
@@ -465,8 +472,9 @@ details.faq-item .faq-a{padding:0 0 20px}
   </div>
   <h2 id="s0">Com suíte, sacada e churrasqueira</h2>
   <p>Muitos dos apartamentos de 2 dormitórios desta lista têm suíte, e vários têm sacada com churrasqueira ou churrasqueira no condomínio. Em cada empreendimento indicamos o que está confirmado.</p>
-  <h2 id="s1">Minha Casa Minha Vida e FGTS</h2>
-  <p>Em Santa Maria, o MCMV atende imóveis de até R$ 600 mil na Faixa 4, conforme a renda. Vários apartamentos de 2 dormitórios se enquadram, e o FGTS pode ajudar na entrada. A simulação gratuita mostra a faixa, a parcela e o prazo.</p>
+  <h2 id="s1">Minha Casa Minha Vida e FGTS</h2><p class="cl-lead" data-kt="27">Em Santa Maria, o MCMV atende imóveis de até R$ 600 mil na Faixa 4, conforme a renda.</p>
+  <!--kt:o:28--><!--kt:vm--><details class="vm"><summary>Ver mais</summary><div class="vm-b"><!--kt:m:28--><p data-kt-r="27">Vários apartamentos de 2 dormitórios se enquadram, e o FGTS pode ajudar na entrada. A simulação gratuita mostra a faixa, a parcela e o prazo.</p><!--/kt:m--></div></details><!--/kt:vm-->
+
   <h2 id="s2">Na planta ou pronto</h2>
   <p>Na planta, o pagamento pode ser direto com a construtora ou financiado pela Caixa desde o início. Pronto, o financiamento bancário vai até 35 anos.</p>
   </article>

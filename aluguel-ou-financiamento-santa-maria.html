@@ -488,6 +488,13 @@ summary.faq-q::-webkit-details-marker{display:none}
 summary.faq-q::after{content:'+';color:var(--gold2);font-weight:300;font-size:22px;line-height:1;flex:none}
 details[open]>summary.faq-q::after{content:'–'}
 details.faq-item .faq-a{padding:0 0 20px}
+.art>h2:not(:first-of-type){margin-top:clamp(72px,9vw,112px)}
+.vm.vm-c{border-top:0;margin:20px 0 8px}
+.vm.vm-c>summary{border:1px solid var(--gold2);border-radius:999px;padding:15px 24px;letter-spacing:.12em}
+.vm.vm-c>summary::before{content:'→';font-size:16px}
+.vm.vm-c[open]>summary::before{content:'–'}
+.vm.vm-c[open]>summary{margin-bottom:18px}
+.vm-c .vm-b>*>h3:first-child{display:none}
 </style><!--kt:on-->
 </head>
 <body>
@@ -594,25 +601,30 @@ details.faq-item .faq-a{padding:0 0 20px}
 <!--kt:m:2--><p>Dependendo do valor do imóvel, da entrada e do programa, a parcela pode ficar próxima do aluguel que você paga hoje. Só a simulação mostra o seu caso.</p><!--/kt:m--></div></details><!--/kt:vm-->
 
 
-  <h2 id="custos">O que cada opção <em>custa de verdade</em></h2>
-  <h3>No aluguel você paga</h3>
-  <ul class="bullets">
+  <h2 id="custos">O que cada opção <em>custa de verdade</em></h2><!--kt:l--><p class="cl-lead">No aluguel, o dinheiro não volta. <b>No financiamento, parte de cada parcela vira patrimônio.</b></p><!--/kt:l-->
+  <!--kt:o:3-->
+  <!--kt:o:4-->
+  <!--kt:o:5-->
+  <!--kt:o:6--><!--kt:vm--><details class="vm"><summary>Ver mais</summary><div class="vm-b"><!--kt:m:3--><h3>No aluguel você paga</h3><!--/kt:m-->
+<!--kt:m:4--><ul class="bullets">
     <li>O aluguel, reajustado todo ano conforme o contrato.</li>
     <li>Condomínio e, em alguns casos, IPTU.</li>
     <li>Não constrói patrimônio.</li>
-  </ul>
-  <h3>No financiamento você paga</h3>
-  <ul class="bullets">
+  </ul><!--/kt:m-->
+<!--kt:m:5--><h3>No financiamento você paga</h3><!--/kt:m-->
+<!--kt:m:6--><ul class="bullets">
     <li>A entrada (que pode ser parcialmente o seu FGTS).</li>
     <li>A parcela: amortização, juros e seguros.</li>
     <li>Condomínio, IPTU e manutenção do imóvel.</li>
     <li>Custos de entrada: ITBI, escritura, registro e avaliação do imóvel (veja os <a class="inline" href="documentos-financiar-imovel-santa-maria.html">documentos e custos do processo</a>).</li>
-  </ul>
+  </ul><!--/kt:m--></div></details><!--/kt:vm-->
+
 
   <h2 id="regra-30">A regra dos <em>30%</em></h2><!--kt:l--><p class="cl-lead">Os bancos limitam a parcela a cerca de 30% da renda. <b>O seu orçamento diz o que você deve financiar.</b></p><!--/kt:l-->
-  <!--kt:o:3--><!--kt:vm--><details class="vm"><summary>Ver mais</summary><div class="vm-b"><!--kt:m:3--><p>Em geral, os bancos limitam a parcela a cerca de 30% da renda bruta familiar. Se a parcela simulada cabe nesse limite e você ainda mantém uma reserva de emergência, o financiamento tende a ser viável. Se ela só fecha no limite máximo, vale cautela: qualquer imprevisto pesa.</p><!--/kt:m--></div></details><!--/kt:vm-->
+  <!--kt:o:7-->
+  <!--kt:o:8--><!--kt:vm--><details class="vm"><summary>Ver mais</summary><div class="vm-b"><!--kt:m:7--><p>Em geral, os bancos limitam a parcela a cerca de 30% da renda bruta familiar. Se a parcela simulada cabe nesse limite e você ainda mantém uma reserva de emergência, o financiamento tende a ser viável. Se ela só fecha no limite máximo, vale cautela: qualquer imprevisto pesa.</p><!--/kt:m-->
+<!--kt:m:8--><div class="note"><p>O limite do banco diz o que você pode financiar. O seu orçamento diz o que você deve financiar.</p></div><!--/kt:m--></div></details><!--/kt:vm-->
 
-  <div class="note"><p>O limite do banco diz o que você pode financiar. O seu orçamento diz o que você deve financiar.</p></div>
   <div class="cta-inline">
     <p><strong>Quer ver isso aplicado ao seu caso?</strong> Fale com a gente. É gratuito e sem compromisso.</p>
     <div class="btn-group">
@@ -630,20 +642,24 @@ details.faq-item .faq-a{padding:0 0 20px}
 
   
 <!--kcam--><h2 id="tres-caminhos">Aluguel × parcela: os <em>3 caminhos</em></h2><!--kt:l--><p class="cl-lead">Entrada, análise de crédito e data da mudança. <b>É isso que decide o caminho de quem paga aluguel.</b></p><!--/kt:l-->
-<!--kt:o:4-->
-<div class="kcam-g"><div class="kcam-c alt"><h3>Continuar no aluguel</h3><dl><dt>Por mês</dt><dd>O aluguel, reajustado todo ano.</dd><dt>Para começar</dt><dd>Fiador, seguro-fiança ou caução.</dd><dt>Quando muda</dt><dd>Já.</dd><dt>O cuidado</dt><dd>O aluguel sobe e o dinheiro não volta.</dd><dt>No fim</dt><dd>O imóvel continua sendo do dono.</dd></dl></div><div class="kcam-c"><h3>Financiar pelo banco</h3><dl><dt>Por mês</dt><dd>A parcela do banco. No Minha Casa Minha Vida, juros menores, subsídio e FGTS na entrada muitas vezes deixam a parcela perto do aluguel, ou abaixo.</dd><dt>Para começar</dt><dd>Entrada (o FGTS pode ajudar) e análise de crédito do banco.</dd><dt>Quando muda</dt><dd>Já, no imóvel pronto. Na planta, conforme a obra.</dd><dt>O cuidado</dt><dd>A parcela pode comprometer até 30% da renda, e o prazo é longo.</dd><dt>No fim</dt><dd>O imóvel é seu.</dd></dl></div><div class="kcam-c"><h3>Comprar na planta, direto com a construtora</h3><dl><dt>Por mês</dt><dd>Parcela mensal mais baixa, com reforços ao longo da obra e uma parte nas chaves.</dd><dt>Para começar</dt><dd>Entrada direto com a construtora, sem análise de crédito do banco.</dd><dt>Quando muda</dt><dd>Na entrega das chaves.</dd><dt>O cuidado</dt><dd>Enquanto a obra não termina, quem mora de aluguel paga aluguel e parcela juntos, e as parcelas são corrigidas.</dd><dt>No fim</dt><dd>O imóvel é seu.</dd></dl></div></div>
-<!--kt:o:5--><!--kt:vm--><details class="vm"><summary>Ver mais</summary><div class="vm-b"><!--kt:m:4--><p>Quem paga aluguel tem três caminhos, e cada um pesa diferente no mês e no futuro. O que decide não é só o valor da parcela: é quanto entra de entrada, se precisa de análise de crédito e quando você pode se mudar.</p><!--/kt:m-->
-<!--kt:m:5--><p>Não existe um caminho melhor para todo mundo. Para quem precisa se mudar já, o financiamento costuma fazer mais sentido; para quem consegue esperar a obra e quer pagar aos poucos, sem banco, a planta pode caber melhor no bolso. A Kamila compara os três com os seus números, sem compromisso.</p><!--/kt:m--></div></details><!--/kt:vm-->
-
-<p class="kcam-l"><a href="simulador-financiamento-santa-maria.html?modo=fin#financiamento">Ver quanto o banco financia e a parcela →</a><a href="simulador-financiamento-santa-maria.html?modo=direto#direto">Ver a parcela na planta →</a></p><!--/kcam-->
-<h2 id="esperar">Quando <em>esperar</em> ou continuar alugando</h2>
-  <ul class="bullets">
+<!--kt:o:9-->
+<!--kt:o:10-->
+<!--kt:o:11-->
+<!--kt:o:12--><!--kt:vm--><details class="vm"><summary>Ver mais</summary><div class="vm-b"><!--kt:m:9--><p>Quem paga aluguel tem três caminhos, e cada um pesa diferente no mês e no futuro. O que decide não é só o valor da parcela: é quanto entra de entrada, se precisa de análise de crédito e quando você pode se mudar.</p><!--/kt:m-->
+<!--kt:m:10--><div class="kcam-g"><div class="kcam-c alt"><h3>Continuar no aluguel</h3><dl><dt>Por mês</dt><dd>O aluguel, reajustado todo ano.</dd><dt>Para começar</dt><dd>Fiador, seguro-fiança ou caução.</dd><dt>Quando muda</dt><dd>Já.</dd><dt>O cuidado</dt><dd>O aluguel sobe e o dinheiro não volta.</dd><dt>No fim</dt><dd>O imóvel continua sendo do dono.</dd></dl></div><div class="kcam-c"><h3>Financiar pelo banco</h3><dl><dt>Por mês</dt><dd>A parcela do banco. No Minha Casa Minha Vida, juros menores, subsídio e FGTS na entrada muitas vezes deixam a parcela perto do aluguel, ou abaixo.</dd><dt>Para começar</dt><dd>Entrada (o FGTS pode ajudar) e análise de crédito do banco.</dd><dt>Quando muda</dt><dd>Já, no imóvel pronto. Na planta, conforme a obra.</dd><dt>O cuidado</dt><dd>A parcela pode comprometer até 30% da renda, e o prazo é longo.</dd><dt>No fim</dt><dd>O imóvel é seu.</dd></dl></div><div class="kcam-c"><h3>Comprar na planta, direto com a construtora</h3><dl><dt>Por mês</dt><dd>Parcela mensal mais baixa, com reforços ao longo da obra e uma parte nas chaves.</dd><dt>Para começar</dt><dd>Entrada direto com a construtora, sem análise de crédito do banco.</dd><dt>Quando muda</dt><dd>Na entrega das chaves.</dd><dt>O cuidado</dt><dd>Enquanto a obra não termina, quem mora de aluguel paga aluguel e parcela juntos, e as parcelas são corrigidas.</dd><dt>No fim</dt><dd>O imóvel é seu.</dd></dl></div></div><!--/kt:m-->
+<!--kt:m:11--><p>Não existe um caminho melhor para todo mundo. Para quem precisa se mudar já, o financiamento costuma fazer mais sentido; para quem consegue esperar a obra e quer pagar aos poucos, sem banco, a planta pode caber melhor no bolso. A Kamila compara os três com os seus números, sem compromisso.</p><!--/kt:m-->
+<!--kt:m:12--><p class="kcam-l"><a href="simulador-financiamento-santa-maria.html?modo=fin#financiamento">Ver quanto o banco financia e a parcela →</a><a href="simulador-financiamento-santa-maria.html?modo=direto#direto">Ver a parcela na planta →</a></p><!--/kt:m--></div></details><!--/kt:vm-->
+<!--/kcam-->
+<h2 id="esperar">Quando <em>esperar</em> ou continuar alugando</h2><!--kt:l--><p class="cl-lead">Mudança de cidade à vista, renda instável ou dívida cara. <b>Nesses casos, esperar pode ser o melhor.</b></p><!--/kt:l-->
+  <!--kt:o:13-->
+  <!--kt:o:14--><!--kt:vm--><details class="vm"><summary>Ver mais</summary><div class="vm-b"><!--kt:m:13--><ul class="bullets">
     <li>Você deve mudar de cidade em poucos anos.</li>
     <li>Sua renda é muito instável no momento.</li>
     <li>Você tem dívidas caras, como cartão e cheque especial. Quite essas primeiro.</li>
     <li>Não há reserva de emergência além da entrada.</li>
-  </ul>
-  <p>Esperar também tem custo: cada ano pagando aluguel é um ano sem construir patrimônio. A simulação ajuda a comparar os dois caminhos com número na mão.</p>
+  </ul><!--/kt:m-->
+<!--kt:m:14--><p>Esperar também tem custo: cada ano pagando aluguel é um ano sem construir patrimônio. A simulação ajuda a comparar os dois caminhos com número na mão.</p><!--/kt:m--></div></details><!--/kt:vm-->
+
 
   <h2 id="simular">Como <em>simular</em> o seu caso</h2>
   <div class="steps">

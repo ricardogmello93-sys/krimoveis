@@ -493,6 +493,13 @@ summary.faq-q::-webkit-details-marker{display:none}
 summary.faq-q::after{content:'+';color:var(--gold2);font-weight:300;font-size:22px;line-height:1;flex:none}
 details[open]>summary.faq-q::after{content:'–'}
 details.faq-item .faq-a{padding:0 0 20px}
+.art>h2:not(:first-of-type){margin-top:clamp(72px,9vw,112px)}
+.vm.vm-c{border-top:0;margin:20px 0 8px}
+.vm.vm-c>summary{border:1px solid var(--gold2);border-radius:999px;padding:15px 24px;letter-spacing:.12em}
+.vm.vm-c>summary::before{content:'→';font-size:16px}
+.vm.vm-c[open]>summary::before{content:'–'}
+.vm.vm-c[open]>summary{margin-bottom:18px}
+.vm-c .vm-b>*>h3:first-child{display:none}
 </style><!--kt:on-->
 </head>
 <body>
@@ -539,9 +546,12 @@ details.faq-item .faq-a{padding:0 0 20px}
   <article class="art">
   <div class="nv-ans"><span>Resposta rápida</span><p>Em 17 de dezembro de 2026, o Conselho Curador do FGTS aprovou <strong>tetos maiores nas Faixas 1 e 2</strong> (em Santa Maria, de R$&nbsp;235 mil para <strong>R$&nbsp;250 mil</strong>) e <strong>juros menores</strong> em parte das Faixas 3 e 4. As faixas de renda seguem as da Portaria MCID nº 333, em vigor desde 22 de abril de 2026: renda familiar de até <strong>R$&nbsp;13 mil por mês</strong> e imóvel de até <strong>R$&nbsp;600 mil</strong> em Santa Maria. <a class="inline" href="novos-tetos-juros-mcmv-santa-maria.html">Veja o que mudou</a>.</p></div>
 
-  <h2 id="vale-hoje">O que vale <em>hoje</em></h2>
-  <p>Quem compra agora em Santa Maria entra nestas faixas. A renda é a bruta, somando todos que vão comprar juntos:</p>
-  <div class="nv-tab" role="table" aria-label="Faixas do Minha Casa Minha Vida em Santa Maria">
+  <h2 id="vale-hoje">O que vale <em>hoje</em></h2><p class="cl-lead" data-kt="330">Quem compra agora em Santa Maria entra nestas faixas.</p>
+  <!--kt:o:331-->
+  <!--kt:o:332-->
+<!--kt:o:333-->
+  <!--kt:o:334--><!--kt:vm--><details class="vm"><summary>Ver mais</summary><div class="vm-b"><!--kt:m:331--><p data-kt-r="330">A renda é a bruta, somando todos que vão comprar juntos:</p><!--/kt:m-->
+<!--kt:m:332--><div class="nv-tab" role="table" aria-label="Faixas do Minha Casa Minha Vida em Santa Maria">
   <div class="nv-tr nv-th" role="row"><span role="columnheader">Faixa</span><span role="columnheader">Renda familiar bruta</span><span role="columnheader">Imóvel em Santa Maria</span></div>
   <div class="nv-tr" role="row"><span role="cell"><b>1</b></span><span role="cell">até R$&nbsp;3.200</span><span role="cell">até R$&nbsp;235 mil hoje<small style="display:block;margin-top:3px;font-size:12.5px;color:#e2c77e">R$&nbsp;250 mil quando a Caixa aplicar · com subsídio</small></span></div>
   <div class="nv-tr" role="row"><span role="cell"><b>2</b></span><span role="cell">R$&nbsp;3.200,01 a R$&nbsp;5.000</span><span role="cell">até R$&nbsp;235 mil hoje<small style="display:block;margin-top:3px;font-size:12.5px;color:#e2c77e">R$&nbsp;250 mil quando a Caixa aplicar · com subsídio</small></span></div>
@@ -549,33 +559,38 @@ details.faq-item .faq-a{padding:0 0 20px}
   <div class="nv-tr" role="row"><span role="cell"><b>3</b></span><span role="cell">R$&nbsp;7.600,01 a R$&nbsp;9.600</span><span role="cell">até R$&nbsp;400 mil<small style="display:block;margin-top:3px;font-size:12.5px;color:#e2c77e">juros sem mudança</small></span></div>
   <div class="nv-tr" role="row"><span role="cell"><b>4</b></span><span role="cell">R$&nbsp;9.600,01 a R$&nbsp;11.600</span><span role="cell">até R$&nbsp;600 mil<small style="display:block;margin-top:3px;font-size:12.5px;color:#e2c77e">juros de 9% ao ano (eram 10%)</small></span></div>
   <div class="nv-tr" role="row"><span role="cell"><b>4</b></span><span role="cell">R$&nbsp;11.600,01 a R$&nbsp;13.000</span><span role="cell">até R$&nbsp;600 mil<small style="display:block;margin-top:3px;font-size:12.5px;color:#e2c77e">juros de 10% ao ano</small></span></div>
-</div>
-<p style="margin:-14px 0 26px;font-size:13.5px;line-height:1.55;color:rgba(244,242,238,.62)">Tetos das Faixas 1 e 2 e juros novos aprovados pelo Conselho Curador do FGTS em 17/12/2026. Passam a valer quando a Caixa aplicar nas contratações; até lá, a simulação pode sair pelas regras anteriores.</p>
-  <ul class="bullets">
+</div><!--/kt:m-->
+<!--kt:m:333--><p style="margin:-14px 0 26px;font-size:13.5px;line-height:1.55;color:rgba(244,242,238,.62)">Tetos das Faixas 1 e 2 e juros novos aprovados pelo Conselho Curador do FGTS em 17/12/2026. Passam a valer quando a Caixa aplicar nas contratações; até lá, a simulação pode sair pelas regras anteriores.</p><!--/kt:m-->
+<!--kt:m:334--><ul class="bullets">
     <li><strong>Subsídio:</strong> só nas Faixas 1 e 2, conforme a renda. Nas Faixas 3 e 4 não há subsídio, mas os juros são menores que os do financiamento comum.</li>
     <li><strong>FGTS:</strong> pode entrar na entrada e diminuir a parcela, para quem cumpre as regras. <a class="inline" href="fgts-entrada-imovel-santa-maria.html">Veja quem pode usar</a>.</li>
     <li><strong>Sem sorteio:</strong> para comprar com financiamento não há inscrição nem fila. Sorteio é só das moradias subsidiadas da Faixa 1, feitas com a prefeitura. <a class="inline" href="sorteio-ou-compra-mcmv-santa-maria.html">Entenda a diferença</a>.</li>
-  </ul>
+  </ul><!--/kt:m--></div></details><!--/kt:vm-->
 
-  <h2 id="em-discussao">O que está em discussão <em>para 2027</em></h2>
-  <ul class="bullets">
+
+  <h2 id="em-discussao">O que está em discussão <em>para 2027</em></h2><!--kt:l--><p class="cl-lead">Tetos maiores nas Faixas 1 e 2 e juros menores já foram aprovados. <b>Falta a data para valer.</b></p><!--/kt:l-->
+  <!--kt:o:335-->
+  <!--kt:o:336--><!--kt:vm--><details class="vm"><summary>Ver mais</summary><div class="vm-b"><!--kt:m:335--><ul class="bullets">
     <li><strong>Já aprovado em 17/12/2026:</strong> tetos maiores nas Faixas 1 e 2 e juros menores para renda de R$&nbsp;5 mil a R$&nbsp;7,6 mil (Faixa 3) e de até R$&nbsp;11,6 mil (Faixa 4). Falta o governo informar quando chega aos bancos. <a class="inline" href="novos-tetos-juros-mcmv-santa-maria.html">Veja os detalhes</a>.</li>
     <li><strong>Orçamento:</strong> o ministro das Cidades estimou que o programa deve ter entre R$&nbsp;194 bilhões e R$&nbsp;195 bilhões em 2027, somando FGTS, Fundo Social e orçamento da União. O valor depende da aprovação do Orçamento no Congresso.</li>
     <li><strong>Faixa 4:</strong> o governo fala em ampliar a faixa voltada à classe média. Em 17/12/2026 os juros caíram para renda de até R$&nbsp;11,6 mil; os limites de renda e de valor do imóvel não mudaram. <a class="inline" href="faixa-4-mcmv-santa-maria.html">Veja como a Faixa 4 funciona hoje</a>.</li>
     <li><strong>O programa segue grande:</strong> segundo a Agência Brasil, o Minha Casa Minha Vida soma 2,9 milhões de moradias contratadas.</li>
-  </ul>
-  <div class="note"><p>Quando o Ministério das Cidades publicar a portaria com as regras de 2027, esta página muda no mesmo dia, com a fonte.</p></div>
+  </ul><!--/kt:m-->
+<!--kt:m:336--><div class="note"><p>Quando o Ministério das Cidades publicar a portaria com as regras de 2027, esta página muda no mesmo dia, com a fonte.</p></div><!--/kt:m--></div></details><!--/kt:vm-->
+
 
   <h2 id="esperar">Vale esperar 2027 <em>para comprar?</em></h2><!--kt:l--><p class="cl-lead">Ninguém sabe ainda o que muda em 2027. <b>A regra de hoje já mostra a sua faixa e a parcela.</b></p><!--/kt:l-->
-  <!--kt:o:109-->
-  <!--kt:o:110--><!--kt:vm--><details class="vm"><summary>Ver mais</summary><div class="vm-b"><!--kt:m:109--><p>Ninguém sabe ainda o que vai mudar. O que se sabe é a regra de hoje. Quem se encaixa agora consegue saber exatamente a faixa, o valor que o banco libera e a parcela. Esperar uma regra que ainda não existe costuma significar mais meses de aluguel, sem garantia de que a mudança vai favorecer o seu caso.</p><!--/kt:m-->
-<!--kt:m:110--><p>O caminho mais seguro é simular agora. Se sair regra nova antes de você fechar, a Kamila refaz a conta e mostra o que mudou.</p><!--/kt:m--></div></details><!--/kt:vm-->
+  <!--kt:o:337-->
+  <!--kt:o:338--><!--kt:vm--><details class="vm"><summary>Ver mais</summary><div class="vm-b"><!--kt:m:337--><p>Ninguém sabe ainda o que vai mudar. O que se sabe é a regra de hoje. Quem se encaixa agora consegue saber exatamente a faixa, o valor que o banco libera e a parcela. Esperar uma regra que ainda não existe costuma significar mais meses de aluguel, sem garantia de que a mudança vai favorecer o seu caso.</p><!--/kt:m-->
+<!--kt:m:338--><p>O caminho mais seguro é simular agora. Se sair regra nova antes de você fechar, a Kamila refaz a conta e mostra o que mudou.</p><!--/kt:m--></div></details><!--/kt:vm-->
 
   <div class="cta-inline"><p><strong>Quer a conta feita para o seu caso?</strong> A Kamila simula com a sua renda e o seu FGTS, sem custo e sem compromisso.</p><div class="btn-group"><a href="https://wa.me/5555991346393?text=Ol%C3%A1%20Kamila!%20Vi%20a%20p%C3%A1gina%20do%20MCMV%202027%20e%20quero%20simular%20a%20minha%20faixa%20e%20a%20parcela." target="_blank" rel="noopener" class="sm-btn sm-btn-gold" data-corretor="Kamila" data-chame data-origem="novidade_mcmv2027_meio"><span class="sm-dot"></span>Quero simular com a Kamila</a></div></div>
 
-  <h2 id="acompanhar">Como acompanhar <em>as mudanças</em></h2>
-  <p>Reunimos tudo o que muda no programa e no financiamento em <a class="inline" href="novidades-mcmv-financiamento-santa-maria.html">Novidades do MCMV e do financiamento</a>. Para entender o programa do começo, veja o <a class="inline" href="mcmv-santa-maria.html">guia do Minha Casa Minha Vida em Santa Maria</a>.</p>
-  <div class="nv-fontes"><p>Fontes</p><ul><li><a href="https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/dezembro/conselho-curador-do-fgts-aprova-reducao-de-juros-e-ampliacao-dos-limites-de-financiamento-do-minha-casa-minha-vida" target="_blank" rel="noopener">Ministério do Trabalho e Emprego: Conselho Curador do FGTS aprova redução de juros e ampliação dos limites do MCMV (17/12/2026)</a></li><li><a href="https://portas.com.br/noticias/minha-casa-minha-vida-deve-ter-ate-r-195-bilhoes-em-2027-diz-ministro/" target="_blank" rel="noopener">Portas: MCMV deve ter até R$&nbsp;195 bilhões em 2027, diz ministro</a></li><li><a href="https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/minha-casa-minha-vida-soma-29-milhoes-de-moradias-contratadas" target="_blank" rel="noopener">Agência Brasil: MCMV soma 2,9 milhões de moradias contratadas (dez/2026)</a></li><li><a href="https://agenciagbc.com/2026/10/26/vai-ficar-mais-dificil-conseguir-a-casa-propria-veja-as-regras-do-minha-casa-minha-vida-para-2027/" target="_blank" rel="noopener">Agência GBC: as regras do Minha Casa Minha Vida para 2027</a></li><li><a href="https://www.caixa.gov.br/voce/habitacao/minha-casa-minha-vida/Paginas/default.aspx" target="_blank" rel="noopener">Caixa: Minha Casa, Minha Vida</a></li></ul></div>
+  <h2 id="acompanhar">Como acompanhar <em>as mudanças</em></h2><p class="cl-lead" data-kt="339">Reunimos tudo o que muda no programa e no financiamento em <a class="inline" href="novidades-mcmv-financiamento-santa-maria.html">Novidades do MCMV e do financiamento</a>.</p>
+  <!--kt:o:340-->
+  <!--kt:o:341--><!--kt:vm--><details class="vm"><summary>Ver mais</summary><div class="vm-b"><!--kt:m:340--><p data-kt-r="339">Para entender o programa do começo, veja o <a class="inline" href="mcmv-santa-maria.html">guia do Minha Casa Minha Vida em Santa Maria</a>.</p><!--/kt:m-->
+<!--kt:m:341--><div class="nv-fontes"><p>Fontes</p><ul><li><a href="https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/dezembro/conselho-curador-do-fgts-aprova-reducao-de-juros-e-ampliacao-dos-limites-de-financiamento-do-minha-casa-minha-vida" target="_blank" rel="noopener">Ministério do Trabalho e Emprego: Conselho Curador do FGTS aprova redução de juros e ampliação dos limites do MCMV (17/12/2026)</a></li><li><a href="https://portas.com.br/noticias/minha-casa-minha-vida-deve-ter-ate-r-195-bilhoes-em-2027-diz-ministro/" target="_blank" rel="noopener">Portas: MCMV deve ter até R$&nbsp;195 bilhões em 2027, diz ministro</a></li><li><a href="https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/minha-casa-minha-vida-soma-29-milhoes-de-moradias-contratadas" target="_blank" rel="noopener">Agência Brasil: MCMV soma 2,9 milhões de moradias contratadas (dez/2026)</a></li><li><a href="https://agenciagbc.com/2026/10/26/vai-ficar-mais-dificil-conseguir-a-casa-propria-veja-as-regras-do-minha-casa-minha-vida-para-2027/" target="_blank" rel="noopener">Agência GBC: as regras do Minha Casa Minha Vida para 2027</a></li><li><a href="https://www.caixa.gov.br/voce/habitacao/minha-casa-minha-vida/Paginas/default.aspx" target="_blank" rel="noopener">Caixa: Minha Casa, Minha Vida</a></li></ul></div><!--/kt:m--></div></details><!--/kt:vm-->
+
   </article>
 
   <!--nv:q--><div class="nv-q rv"><div class="nv-q-h"><p>Novidades do MCMV <em>e do financiamento</em></p><a href="novidades-mcmv-financiamento-santa-maria.html">Ver todas</a></div><ul class="nv-l"><li><a href="novos-tetos-juros-mcmv-santa-maria.html"><time datetime="2026-12-17">17/12/2026</time><b>Novos tetos e juros do MCMV</b><small>Teto de R$ 250 mil nas Faixas 1 e 2 em Santa Maria e juros menores em parte das Faixas 3 e 4. Aprovado em 17/12/2026.</small><i>→</i></a></li><li><a href="faixa-4-mcmv-santa-maria.html"><time datetime="2026-12-16">16/12/2026</time><b>Faixa 4 do MCMV</b><small>Renda de R$ 9.600 a R$ 13 mil, imóvel até R$ 600 mil, juros de 9% ao ano para renda de até R$ 11,6 mil.</small><i>→</i></a></li><li><a href="fgts-entrada-imovel-santa-maria.html"><time datetime="2026-12-16">16/12/2026</time><b>FGTS na entrada</b><small>Quem pode usar, em que imóvel e de quais jeitos: entrada, parte das parcelas ou para abater a dívida. As regras da Caixa.</small><i>→</i></a></li></ul></div><!--/nv:q-->

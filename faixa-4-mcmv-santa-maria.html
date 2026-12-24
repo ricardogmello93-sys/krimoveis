@@ -501,6 +501,13 @@ summary.faq-q::-webkit-details-marker{display:none}
 summary.faq-q::after{content:'+';color:var(--gold2);font-weight:300;font-size:22px;line-height:1;flex:none}
 details[open]>summary.faq-q::after{content:'–'}
 details.faq-item .faq-a{padding:0 0 20px}
+.art>h2:not(:first-of-type){margin-top:clamp(72px,9vw,112px)}
+.vm.vm-c{border-top:0;margin:20px 0 8px}
+.vm.vm-c>summary{border:1px solid var(--gold2);border-radius:999px;padding:15px 24px;letter-spacing:.12em}
+.vm.vm-c>summary::before{content:'→';font-size:16px}
+.vm.vm-c[open]>summary::before{content:'–'}
+.vm.vm-c[open]>summary{margin-bottom:18px}
+.vm-c .vm-b>*>h3:first-child{display:none}
 </style><!--kt:on-->
 </head>
 <body>
@@ -549,9 +556,10 @@ details.faq-item .faq-a{padding:0 0 20px}
   <div class="nv-ans"><span>Resposta rápida</span><p>Entra na Faixa 4 a família com renda bruta entre <strong>R$&nbsp;9.600,01 e R$&nbsp;13.000 por mês</strong>. Dá para financiar imóvel novo, usado ou na planta de até <strong>R$&nbsp;600 mil</strong>, com <strong>juros de 9% ao ano</strong> para renda de até R$&nbsp;11.600 (aprovado em 17/12/2026) e <strong>10% ao ano</strong> acima disso, prazo de até <strong>35 anos</strong> e entrada mínima de 20%, que pode usar o FGTS.</p></div>
 
   <h2 id="quem-entra">Quem entra <em>na Faixa 4</em></h2><!--kt:l--><p class="cl-lead">Renda da família entre R$ 9.600,01 e R$ 13.000 por mês. <b>Essa é a Faixa 4.</b></p><!--/kt:l-->
-  <!--kt:o:53--><!--kt:vm--><details class="vm"><summary>Ver mais</summary><div class="vm-b"><!--kt:m:53--><p>Conta a renda bruta de todos que vão comprar juntos: o casal, ou quem vai compor a renda. Se a soma fica entre R$&nbsp;9.600,01 e R$&nbsp;13.000 por mês, a família está na Faixa 4. Abaixo disso, vale olhar as Faixas 1 a 3, que têm tetos menores e, nas Faixas 1 e 2, subsídio.</p><!--/kt:m--></div></details><!--/kt:vm-->
-
-  <div class="nv-tab" role="table" aria-label="Faixas do Minha Casa Minha Vida em Santa Maria">
+  <!--kt:o:191-->
+  <!--kt:o:192-->
+<!--kt:o:193--><!--kt:vm--><details class="vm"><summary>Ver mais</summary><div class="vm-b"><!--kt:m:191--><p>Conta a renda bruta de todos que vão comprar juntos: o casal, ou quem vai compor a renda. Se a soma fica entre R$&nbsp;9.600,01 e R$&nbsp;13.000 por mês, a família está na Faixa 4. Abaixo disso, vale olhar as Faixas 1 a 3, que têm tetos menores e, nas Faixas 1 e 2, subsídio.</p><!--/kt:m-->
+<!--kt:m:192--><div class="nv-tab" role="table" aria-label="Faixas do Minha Casa Minha Vida em Santa Maria">
   <div class="nv-tr nv-th" role="row"><span role="columnheader">Faixa</span><span role="columnheader">Renda familiar bruta</span><span role="columnheader">Imóvel em Santa Maria</span></div>
   <div class="nv-tr" role="row"><span role="cell"><b>1</b></span><span role="cell">até R$&nbsp;3.200</span><span role="cell">até R$&nbsp;235 mil hoje<small style="display:block;margin-top:3px;font-size:12.5px;color:#e2c77e">R$&nbsp;250 mil quando a Caixa aplicar · com subsídio</small></span></div>
   <div class="nv-tr" role="row"><span role="cell"><b>2</b></span><span role="cell">R$&nbsp;3.200,01 a R$&nbsp;5.000</span><span role="cell">até R$&nbsp;235 mil hoje<small style="display:block;margin-top:3px;font-size:12.5px;color:#e2c77e">R$&nbsp;250 mil quando a Caixa aplicar · com subsídio</small></span></div>
@@ -559,36 +567,39 @@ details.faq-item .faq-a{padding:0 0 20px}
   <div class="nv-tr" role="row"><span role="cell"><b>3</b></span><span role="cell">R$&nbsp;7.600,01 a R$&nbsp;9.600</span><span role="cell">até R$&nbsp;400 mil<small style="display:block;margin-top:3px;font-size:12.5px;color:#e2c77e">juros sem mudança</small></span></div>
   <div class="nv-tr" role="row"><span role="cell"><b>4</b></span><span role="cell">R$&nbsp;9.600,01 a R$&nbsp;11.600</span><span role="cell">até R$&nbsp;600 mil<small style="display:block;margin-top:3px;font-size:12.5px;color:#e2c77e">juros de 9% ao ano (eram 10%)</small></span></div>
   <div class="nv-tr" role="row"><span role="cell"><b>4</b></span><span role="cell">R$&nbsp;11.600,01 a R$&nbsp;13.000</span><span role="cell">até R$&nbsp;600 mil<small style="display:block;margin-top:3px;font-size:12.5px;color:#e2c77e">juros de 10% ao ano</small></span></div>
-</div>
-<p style="margin:-14px 0 26px;font-size:13.5px;line-height:1.55;color:rgba(244,242,238,.62)">Tetos das Faixas 1 e 2 e juros novos aprovados pelo Conselho Curador do FGTS em 17/12/2026. Passam a valer quando a Caixa aplicar nas contratações; até lá, a simulação pode sair pelas regras anteriores.</p>
+</div><!--/kt:m-->
+<!--kt:m:193--><p style="margin:-14px 0 26px;font-size:13.5px;line-height:1.55;color:rgba(244,242,238,.62)">Tetos das Faixas 1 e 2 e juros novos aprovados pelo Conselho Curador do FGTS em 17/12/2026. Passam a valer quando a Caixa aplicar nas contratações; até lá, a simulação pode sair pelas regras anteriores.</p><!--/kt:m--></div></details><!--/kt:vm-->
 
-  <h2 id="condicoes">As <em>condições</em></h2>
-  <ul class="bullets">
+
+  <h2 id="condicoes">As <em>condições</em></h2><!--kt:l--><p class="cl-lead">Imóvel novo, usado ou na planta, de até R$ 600 mil. <b>Na planta, a obra precisa ser financiada pela Caixa.</b></p><!--/kt:l-->
+  <!--kt:o:194--><!--kt:vm--><details class="vm"><summary>Ver mais</summary><div class="vm-b"><!--kt:m:194--><ul class="bullets">
     <li><strong>Imóvel:</strong> casa ou apartamento novo, usado ou na planta, de até R$&nbsp;600 mil. Na planta, a obra do empreendimento precisa ser financiada pela Caixa.</li>
     <li><strong>Juros:</strong> 9% ao ano para renda de R$&nbsp;9.600,01 a R$&nbsp;11.600 (eram 10%, mudança aprovada em 17/12/2026) e 10% ao ano de R$&nbsp;11.600,01 a R$&nbsp;13.000. As duas abaixo do financiamento comum.</li>
     <li><strong>Prazo:</strong> até 35 anos.</li>
     <li><strong>Entrada:</strong> mínimo de 20% do valor do imóvel.</li>
     <li><strong>FGTS:</strong> pode entrar na entrada ou pagar parte das parcelas.</li>
     <li><strong>Subsídio:</strong> a Faixa 4 não tem. O ganho está nos juros e no prazo.</li>
-  </ul>
+  </ul><!--/kt:m--></div></details><!--/kt:vm-->
+
 
   <h2 id="santa-maria">O que dá para comprar <em>em Santa Maria</em></h2><!--kt:l--><p class="cl-lead">Com teto de R$ 600 mil, a Faixa 4 alcança boa parte dos apartamentos de 2 e 3 dormitórios. <b>Prontos ou na planta.</b></p><!--/kt:l-->
-  <!--kt:o:54-->
-  <!--kt:o:55--><!--kt:vm--><details class="vm"><summary>Ver mais</summary><div class="vm-b"><!--kt:m:54--><p>Com teto de R$&nbsp;600 mil, a Faixa 4 alcança boa parte dos apartamentos de 2 e 3 dormitórios de Santa Maria, prontos ou na planta. Pelo preço médio do metro quadrado na cidade (R$&nbsp;5.413 em novembro de 2026, segundo o Índice FipeZAP), R$&nbsp;600 mil compram em média cerca de 110 m².</p><!--/kt:m-->
-<!--kt:m:55--><p>Na planta, o detalhe que mais pesa é a obra ser financiada pela Caixa. A Kamila confere isso empreendimento por empreendimento antes de você se apaixonar por um. Veja os <a class="inline" href="imoveis-na-planta-santa-maria.html">lançamentos em Santa Maria</a> e os <a class="inline" href="apartamento-3-dormitorios-santa-maria.html">apartamentos de 3 dormitórios</a>.</p><!--/kt:m--></div></details><!--/kt:vm-->
+  <!--kt:o:195-->
+  <!--kt:o:196--><!--kt:vm--><details class="vm"><summary>Ver mais</summary><div class="vm-b"><!--kt:m:195--><p>Com teto de R$&nbsp;600 mil, a Faixa 4 alcança boa parte dos apartamentos de 2 e 3 dormitórios de Santa Maria, prontos ou na planta. Pelo preço médio do metro quadrado na cidade (R$&nbsp;5.413 em novembro de 2026, segundo o Índice FipeZAP), R$&nbsp;600 mil compram em média cerca de 110 m².</p><!--/kt:m-->
+<!--kt:m:196--><p>Na planta, o detalhe que mais pesa é a obra ser financiada pela Caixa. A Kamila confere isso empreendimento por empreendimento antes de você se apaixonar por um. Veja os <a class="inline" href="imoveis-na-planta-santa-maria.html">lançamentos em Santa Maria</a> e os <a class="inline" href="apartamento-3-dormitorios-santa-maria.html">apartamentos de 3 dormitórios</a>.</p><!--/kt:m--></div></details><!--/kt:vm-->
 
   <div class="cta-inline"><p><strong>Quer a conta feita para o seu caso?</strong> A Kamila simula com a sua renda e o seu FGTS, sem custo e sem compromisso.</p><div class="btn-group"><a href="https://wa.me/5555991346393?text=Ol%C3%A1%20Kamila!%20Vi%20a%20p%C3%A1gina%20da%20Faixa%204%20e%20quero%20ver%20quais%20im%C3%B3veis%20de%20Santa%20Maria%20cabem%20para%20mim." target="_blank" rel="noopener" class="sm-btn sm-btn-gold" data-corretor="Kamila" data-chame data-origem="novidade_faixa4_meio"><span class="sm-dot"></span>Quero ver o que cabe para mim</a></div></div>
 
   <h2 id="entrada">A entrada de 20% <em>e o FGTS</em></h2><!--kt:l--><p class="cl-lead">A entrada é de 20% do valor do imóvel. <b>O FGTS pode cobrir parte ou toda ela.</b></p><!--/kt:l-->
-  <!--kt:o:56-->
-  <!--kt:o:57--><!--kt:vm--><details class="vm"><summary>Ver mais</summary><div class="vm-b"><!--kt:m:56--><p>Num imóvel de R$&nbsp;400 mil, a entrada mínima é de R$&nbsp;80 mil. O FGTS de quem compra pode cobrir parte ou toda essa entrada, se a pessoa cumprir as regras de uso: pelo menos 3 anos de trabalho com FGTS, nenhum financiamento ativo no SFH e nenhum imóvel residencial na cidade onde mora ou trabalha. <a class="inline" href="fgts-entrada-imovel-santa-maria.html">Veja as regras do FGTS</a>.</p><!--/kt:m-->
-<!--kt:m:57--><p>Na compra na planta, parte da entrada costuma ser parcelada com a construtora durante a obra. A Kamila monta a conta completa: entrada, parcelas da obra e a parcela do banco depois das chaves.</p><!--/kt:m--></div></details><!--/kt:vm-->
+  <!--kt:o:197-->
+  <!--kt:o:198--><!--kt:vm--><details class="vm"><summary>Ver mais</summary><div class="vm-b"><!--kt:m:197--><p>Num imóvel de R$&nbsp;400 mil, a entrada mínima é de R$&nbsp;80 mil. O FGTS de quem compra pode cobrir parte ou toda essa entrada, se a pessoa cumprir as regras de uso: pelo menos 3 anos de trabalho com FGTS, nenhum financiamento ativo no SFH e nenhum imóvel residencial na cidade onde mora ou trabalha. <a class="inline" href="fgts-entrada-imovel-santa-maria.html">Veja as regras do FGTS</a>.</p><!--/kt:m-->
+<!--kt:m:198--><p>Na compra na planta, parte da entrada costuma ser parcelada com a construtora durante a obra. A Kamila monta a conta completa: entrada, parcelas da obra e a parcela do banco depois das chaves.</p><!--/kt:m--></div></details><!--/kt:vm-->
 
 
   <h2 id="2027">E <em>em 2027?</em></h2><!--kt:l--><p class="cl-lead">Os juros da Faixa 4 baixaram para renda de até R$ 11.600. <b>Ainda sem data para chegar aos bancos.</b></p><!--/kt:l-->
-  <!--kt:o:58--><!--kt:vm--><details class="vm"><summary>Ver mais</summary><div class="vm-b"><!--kt:m:58--><p>Em 17 de dezembro de 2026, o Conselho Curador do FGTS baixou os juros da Faixa 4 para quem tem renda de até R$&nbsp;11.600. Os limites de renda e de valor do imóvel não mudaram, e o governo ainda não informou quando a taxa nova chega aos bancos. <a class="inline" href="novos-tetos-juros-mcmv-santa-maria.html">Veja o que mudou</a> e <a class="inline" href="mcmv-2027-santa-maria.html">o que já se sabe sobre o MCMV 2027</a>.</p><!--/kt:m--></div></details><!--/kt:vm-->
+  <!--kt:o:199-->
+  <!--kt:o:200--><!--kt:vm--><details class="vm"><summary>Ver mais</summary><div class="vm-b"><!--kt:m:199--><p>Em 17 de dezembro de 2026, o Conselho Curador do FGTS baixou os juros da Faixa 4 para quem tem renda de até R$&nbsp;11.600. Os limites de renda e de valor do imóvel não mudaram, e o governo ainda não informou quando a taxa nova chega aos bancos. <a class="inline" href="novos-tetos-juros-mcmv-santa-maria.html">Veja o que mudou</a> e <a class="inline" href="mcmv-2027-santa-maria.html">o que já se sabe sobre o MCMV 2027</a>.</p><!--/kt:m-->
+<!--kt:m:200--><div class="nv-fontes"><p>Fontes</p><ul><li><a href="https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/dezembro/conselho-curador-do-fgts-aprova-reducao-de-juros-e-ampliacao-dos-limites-de-financiamento-do-minha-casa-minha-vida" target="_blank" rel="noopener">Ministério do Trabalho e Emprego: Conselho Curador do FGTS aprova redução de juros e ampliação dos limites do MCMV (17/12/2026)</a></li><li><a href="https://www.caixa.gov.br/voce/habitacao/minha-casa-minha-vida/classe-media/Paginas/default.aspx" target="_blank" rel="noopener">Caixa: Minha Casa, Minha Vida Classe Média (Faixa 4)</a></li><li><a href="https://www.caixa.gov.br/voce/habitacao/minha-casa-minha-vida/Paginas/default.aspx" target="_blank" rel="noopener">Caixa: Minha Casa, Minha Vida</a></li><li><a href="https://www.fipe.org.br/pt-br/indices/fipezap/" target="_blank" rel="noopener">Índice FipeZAP de Venda Residencial, novembro de 2026 (Fipe e Grupo OLX)</a></li><li><a href="https://portas.com.br/noticias/minha-casa-minha-vida-deve-ter-ate-r-195-bilhoes-em-2027-diz-ministro/" target="_blank" rel="noopener">Portas: MCMV deve ter até R$&nbsp;195 bilhões em 2027, diz ministro</a></li></ul></div><!--/kt:m--></div></details><!--/kt:vm-->
 
-  <div class="nv-fontes"><p>Fontes</p><ul><li><a href="https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/dezembro/conselho-curador-do-fgts-aprova-reducao-de-juros-e-ampliacao-dos-limites-de-financiamento-do-minha-casa-minha-vida" target="_blank" rel="noopener">Ministério do Trabalho e Emprego: Conselho Curador do FGTS aprova redução de juros e ampliação dos limites do MCMV (17/12/2026)</a></li><li><a href="https://www.caixa.gov.br/voce/habitacao/minha-casa-minha-vida/classe-media/Paginas/default.aspx" target="_blank" rel="noopener">Caixa: Minha Casa, Minha Vida Classe Média (Faixa 4)</a></li><li><a href="https://www.caixa.gov.br/voce/habitacao/minha-casa-minha-vida/Paginas/default.aspx" target="_blank" rel="noopener">Caixa: Minha Casa, Minha Vida</a></li><li><a href="https://www.fipe.org.br/pt-br/indices/fipezap/" target="_blank" rel="noopener">Índice FipeZAP de Venda Residencial, novembro de 2026 (Fipe e Grupo OLX)</a></li><li><a href="https://portas.com.br/noticias/minha-casa-minha-vida-deve-ter-ate-r-195-bilhoes-em-2027-diz-ministro/" target="_blank" rel="noopener">Portas: MCMV deve ter até R$&nbsp;195 bilhões em 2027, diz ministro</a></li></ul></div>
   </article>
 
   <!--nv:q--><div class="nv-q rv"><div class="nv-q-h"><p>Novidades do MCMV <em>e do financiamento</em></p><a href="novidades-mcmv-financiamento-santa-maria.html">Ver todas</a></div><ul class="nv-l"><li><a href="novos-tetos-juros-mcmv-santa-maria.html"><time datetime="2026-12-17">17/12/2026</time><b>Novos tetos e juros do MCMV</b><small>Teto de R$ 250 mil nas Faixas 1 e 2 em Santa Maria e juros menores em parte das Faixas 3 e 4. Aprovado em 17/12/2026.</small><i>→</i></a></li><li><a href="mcmv-2027-santa-maria.html"><time datetime="2026-12-16">16/12/2026</time><b>MCMV 2027</b><small>Novos tetos e juros aprovados em 17/12/2026, as faixas de renda e se vale esperar para comprar.</small><i>→</i></a></li><li><a href="fgts-entrada-imovel-santa-maria.html"><time datetime="2026-12-16">16/12/2026</time><b>FGTS na entrada</b><small>Quem pode usar, em que imóvel e de quais jeitos: entrada, parte das parcelas ou para abater a dívida. As regras da Caixa.</small><i>→</i></a></li></ul></div><!--/nv:q-->

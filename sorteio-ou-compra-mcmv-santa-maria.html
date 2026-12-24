@@ -490,6 +490,13 @@ summary.faq-q::-webkit-details-marker{display:none}
 summary.faq-q::after{content:'+';color:var(--gold2);font-weight:300;font-size:22px;line-height:1;flex:none}
 details[open]>summary.faq-q::after{content:'–'}
 details.faq-item .faq-a{padding:0 0 20px}
+.art>h2:not(:first-of-type){margin-top:clamp(72px,9vw,112px)}
+.vm.vm-c{border-top:0;margin:20px 0 8px}
+.vm.vm-c>summary{border:1px solid var(--gold2);border-radius:999px;padding:15px 24px;letter-spacing:.12em}
+.vm.vm-c>summary::before{content:'→';font-size:16px}
+.vm.vm-c[open]>summary::before{content:'–'}
+.vm.vm-c[open]>summary{margin-bottom:18px}
+.vm-c .vm-b>*>h3:first-child{display:none}
 </style><!--kt:on-->
 </head>
 <body>
@@ -536,30 +543,34 @@ details.faq-item .faq-a{padding:0 0 20px}
   <article class="art">
   <div class="nv-ans"><span>Resposta rápida</span><p><strong>Inscrição, sorteio e lista de contemplados</strong> são só das moradias subsidiadas da Faixa 1, para famílias com renda de até R$&nbsp;3.200, feitas com a prefeitura. Para <strong>comprar pelo Minha Casa Minha Vida com financiamento</strong>, nas Faixas 1 a 4, não há inscrição nem fila: você escolhe o imóvel e a Caixa analisa o crédito.</p></div>
 
-  <h2 id="dois-caminhos">Os dois <em>caminhos</em></h2>
-  <div class="nv-tab nv-tab2" role="table" aria-label="Sorteio ou compra direta">
+  <h2 id="dois-caminhos">Os dois <em>caminhos</em></h2><!--kt:l--><p class="cl-lead">Sorteio é da moradia subsidiada, para renda de até R$ 3.200. <b>A compra financiada vai até R$ 13 mil de renda.</b></p><!--/kt:l-->
+  <!--kt:o:395--><!--kt:vm--><details class="vm"><summary>Ver mais</summary><div class="vm-b"><!--kt:m:395--><div class="nv-tab nv-tab2" role="table" aria-label="Sorteio ou compra direta">
     <div class="nv-tr nv-th" role="row"><span role="columnheader"></span><span role="columnheader">Moradia subsidiada (Faixa 1)</span><span role="columnheader">Compra com financiamento</span></div>
     <div class="nv-tr" role="row"><span role="cell"><b>Renda</b></span><span role="cell">até R$&nbsp;3.200</span><span role="cell">até R$&nbsp;13 mil (Faixas 1 a 4)</span></div>
     <div class="nv-tr" role="row"><span role="cell"><b>Como entra</b></span><span role="cell">cadastro na prefeitura e Cadastro Único</span><span role="cell">simulação e análise de crédito</span></div>
     <div class="nv-tr" role="row"><span role="cell"><b>Escolhe o imóvel?</b></span><span role="cell">não, depende de empreendimento disponível</span><span role="cell">sim, novo ou usado conforme a faixa</span></div>
     <div class="nv-tr" role="row"><span role="cell"><b>Espera</b></span><span role="cell">sem data: depende de haver imóveis na cidade</span><span role="cell">o tempo da análise e do contrato</span></div>
-  </div>
+  </div><!--/kt:m--></div></details><!--/kt:vm-->
+
 
   <h2 id="sorteio">Moradia subsidiada da Faixa 1 <em>(com sorteio)</em></h2>
   <p>São imóveis produzidos com recursos do governo federal para famílias com renda de até R$&nbsp;3.200 por mês. Pela página da Caixa, funciona assim:</p>
-  <ul class="bullets">
+  <!--kt:o:396-->
+  <!--kt:o:397--><!--kt:vm--><details class="vm"><summary>Ver mais</summary><div class="vm-b"><!--kt:m:396--><ul class="bullets">
     <li><strong>Inscrição:</strong> no Cadastro Habitacional da prefeitura (ou de entidade organizadora habilitada) e com o Cadastro Único atualizado, que é obrigatório.</li>
     <li><strong>Seleção:</strong> quando há imóveis disponíveis na cidade, a prefeitura envia a lista de candidatos à Caixa, que confere as regras. A prefeitura divulga a lista dos selecionados.</li>
     <li><strong>Pagamento:</strong> 60 parcelas sem juros, de no mínimo R$&nbsp;80. Quem recebe Bolsa Família ou BPC recebe o imóvel quitado.</li>
     <li><strong>Quem não pode:</strong> quem tem imóvel residencial em qualquer lugar do país, quem tem financiamento habitacional ativo ou quem já recebeu benefício parecido nos últimos 10 anos.</li>
     <li><strong>Regra do imóvel:</strong> é para morar. Vender, alugar ou ceder durante o contrato não é permitido.</li>
-  </ul>
-  <p>Em Santa Maria, a inscrição e a lista de contemplados são com a prefeitura. Não há data fixa: depende de haver empreendimentos dessa modalidade na cidade.</p>
+  </ul><!--/kt:m-->
+<!--kt:m:397--><p>Em Santa Maria, a inscrição e a lista de contemplados são com a prefeitura. Não há data fixa: depende de haver empreendimentos dessa modalidade na cidade.</p><!--/kt:m--></div></details><!--/kt:vm-->
+
 
   <h2 id="compra">Compra com financiamento <em>(sem fila)</em></h2><!--kt:l--><p class="cl-lead">É o caminho da maioria. <b>Você escolhe o imóvel e a Caixa analisa o crédito.</b></p><!--/kt:l-->
-  <!--kt:o:136--><!--kt:vm--><details class="vm"><summary>Ver mais</summary><div class="vm-b"><!--kt:m:136--><p>É o caminho da maioria. A família escolhe o imóvel dentro do teto da sua faixa, a Caixa analisa o crédito e enquadra pela renda. Nas Faixas 1 e 2 pode haver subsídio, e o FGTS pode entrar na entrada.</p><!--/kt:m--></div></details><!--/kt:vm-->
-
-  <div class="nv-tab" role="table" aria-label="Faixas do Minha Casa Minha Vida em Santa Maria">
+  <!--kt:o:398-->
+  <!--kt:o:399-->
+<!--kt:o:400--><!--kt:vm--><details class="vm"><summary>Ver mais</summary><div class="vm-b"><!--kt:m:398--><p>É o caminho da maioria. A família escolhe o imóvel dentro do teto da sua faixa, a Caixa analisa o crédito e enquadra pela renda. Nas Faixas 1 e 2 pode haver subsídio, e o FGTS pode entrar na entrada.</p><!--/kt:m-->
+<!--kt:m:399--><div class="nv-tab" role="table" aria-label="Faixas do Minha Casa Minha Vida em Santa Maria">
   <div class="nv-tr nv-th" role="row"><span role="columnheader">Faixa</span><span role="columnheader">Renda familiar bruta</span><span role="columnheader">Imóvel em Santa Maria</span></div>
   <div class="nv-tr" role="row"><span role="cell"><b>1</b></span><span role="cell">até R$&nbsp;3.200</span><span role="cell">até R$&nbsp;235 mil hoje<small style="display:block;margin-top:3px;font-size:12.5px;color:#e2c77e">R$&nbsp;250 mil quando a Caixa aplicar · com subsídio</small></span></div>
   <div class="nv-tr" role="row"><span role="cell"><b>2</b></span><span role="cell">R$&nbsp;3.200,01 a R$&nbsp;5.000</span><span role="cell">até R$&nbsp;235 mil hoje<small style="display:block;margin-top:3px;font-size:12.5px;color:#e2c77e">R$&nbsp;250 mil quando a Caixa aplicar · com subsídio</small></span></div>
@@ -567,16 +578,18 @@ details.faq-item .faq-a{padding:0 0 20px}
   <div class="nv-tr" role="row"><span role="cell"><b>3</b></span><span role="cell">R$&nbsp;7.600,01 a R$&nbsp;9.600</span><span role="cell">até R$&nbsp;400 mil<small style="display:block;margin-top:3px;font-size:12.5px;color:#e2c77e">juros sem mudança</small></span></div>
   <div class="nv-tr" role="row"><span role="cell"><b>4</b></span><span role="cell">R$&nbsp;9.600,01 a R$&nbsp;11.600</span><span role="cell">até R$&nbsp;600 mil<small style="display:block;margin-top:3px;font-size:12.5px;color:#e2c77e">juros de 9% ao ano (eram 10%)</small></span></div>
   <div class="nv-tr" role="row"><span role="cell"><b>4</b></span><span role="cell">R$&nbsp;11.600,01 a R$&nbsp;13.000</span><span role="cell">até R$&nbsp;600 mil<small style="display:block;margin-top:3px;font-size:12.5px;color:#e2c77e">juros de 10% ao ano</small></span></div>
-</div>
-<p style="margin:-14px 0 26px;font-size:13.5px;line-height:1.55;color:rgba(244,242,238,.62)">Tetos das Faixas 1 e 2 e juros novos aprovados pelo Conselho Curador do FGTS em 17/12/2026. Passam a valer quando a Caixa aplicar nas contratações; até lá, a simulação pode sair pelas regras anteriores.</p>
+</div><!--/kt:m-->
+<!--kt:m:400--><p style="margin:-14px 0 26px;font-size:13.5px;line-height:1.55;color:rgba(244,242,238,.62)">Tetos das Faixas 1 e 2 e juros novos aprovados pelo Conselho Curador do FGTS em 17/12/2026. Passam a valer quando a Caixa aplicar nas contratações; até lá, a simulação pode sair pelas regras anteriores.</p><!--/kt:m--></div></details><!--/kt:vm-->
+
   <div class="cta-inline"><p><strong>Quer a conta feita para o seu caso?</strong> A Kamila simula com a sua renda e o seu FGTS, sem custo e sem compromisso.</p><div class="btn-group"><a href="https://wa.me/5555991346393?text=Ol%C3%A1%20Kamila!%20Vi%20a%20p%C3%A1gina%20sobre%20sorteio%20e%20quero%20simular%20a%20compra%20direta%20pelo%20Minha%20Casa%20Minha%20Vida." target="_blank" rel="noopener" class="sm-btn sm-btn-gold" data-corretor="Kamila" data-chame data-origem="novidade_sorteio_meio"><span class="sm-dot"></span>Quero simular a compra direta</a></div></div>
 
   <h2 id="qual">Qual caminho <em>é o seu</em></h2><!--kt:l--><p class="cl-lead">Renda da família acima de R$ 3.200? <b>O caminho é a compra com financiamento.</b></p><!--/kt:l-->
-  <!--kt:o:137-->
-  <!--kt:o:138--><!--kt:vm--><details class="vm"><summary>Ver mais</summary><div class="vm-b"><!--kt:m:137--><p>Se a renda da família passa de R$&nbsp;3.200, o caminho é a compra com financiamento. Se fica até R$&nbsp;3.200, os dois podem servir: dá para se inscrever na prefeitura e, ao mesmo tempo, simular a compra direta. Só que quem compra pelo financiamento passa a ter imóvel e deixa de poder participar do sorteio. Por isso vale fazer a conta antes.</p><!--/kt:m-->
-<!--kt:m:138--><p>A Kamila simula a compra direta e mostra a parcela. Para entender o programa todo, veja o <a class="inline" href="mcmv-santa-maria.html">guia do Minha Casa Minha Vida em Santa Maria</a>.</p><!--/kt:m--></div></details><!--/kt:vm-->
+  <!--kt:o:401-->
+  <!--kt:o:402-->
+  <!--kt:o:403--><!--kt:vm--><details class="vm"><summary>Ver mais</summary><div class="vm-b"><!--kt:m:401--><p>Se a renda da família passa de R$&nbsp;3.200, o caminho é a compra com financiamento. Se fica até R$&nbsp;3.200, os dois podem servir: dá para se inscrever na prefeitura e, ao mesmo tempo, simular a compra direta. Só que quem compra pelo financiamento passa a ter imóvel e deixa de poder participar do sorteio. Por isso vale fazer a conta antes.</p><!--/kt:m-->
+<!--kt:m:402--><p>A Kamila simula a compra direta e mostra a parcela. Para entender o programa todo, veja o <a class="inline" href="mcmv-santa-maria.html">guia do Minha Casa Minha Vida em Santa Maria</a>.</p><!--/kt:m-->
+<!--kt:m:403--><div class="nv-fontes"><p>Fontes</p><ul><li><a href="https://www.caixa.gov.br/voce/habitacao/minha-casa-minha-vida/faixa-i/Paginas/default.aspx" target="_blank" rel="noopener">Caixa: Minha Casa, Minha Vida Faixa I (moradias subsidiadas)</a></li><li><a href="https://www.caixa.gov.br/voce/habitacao/minha-casa-minha-vida/Paginas/default.aspx" target="_blank" rel="noopener">Caixa: Minha Casa, Minha Vida</a></li></ul></div><!--/kt:m--></div></details><!--/kt:vm-->
 
-  <div class="nv-fontes"><p>Fontes</p><ul><li><a href="https://www.caixa.gov.br/voce/habitacao/minha-casa-minha-vida/faixa-i/Paginas/default.aspx" target="_blank" rel="noopener">Caixa: Minha Casa, Minha Vida Faixa I (moradias subsidiadas)</a></li><li><a href="https://www.caixa.gov.br/voce/habitacao/minha-casa-minha-vida/Paginas/default.aspx" target="_blank" rel="noopener">Caixa: Minha Casa, Minha Vida</a></li></ul></div>
   </article>
 
   <!--nv:q--><div class="nv-q rv"><div class="nv-q-h"><p>Novidades do MCMV <em>e do financiamento</em></p><a href="novidades-mcmv-financiamento-santa-maria.html">Ver todas</a></div><ul class="nv-l"><li><a href="novos-tetos-juros-mcmv-santa-maria.html"><time datetime="2026-12-17">17/12/2026</time><b>Novos tetos e juros do MCMV</b><small>Teto de R$ 250 mil nas Faixas 1 e 2 em Santa Maria e juros menores em parte das Faixas 3 e 4. Aprovado em 17/12/2026.</small><i>→</i></a></li><li><a href="mcmv-2027-santa-maria.html"><time datetime="2026-12-16">16/12/2026</time><b>MCMV 2027</b><small>Novos tetos e juros aprovados em 17/12/2026, as faixas de renda e se vale esperar para comprar.</small><i>→</i></a></li><li><a href="faixa-4-mcmv-santa-maria.html"><time datetime="2026-12-16">16/12/2026</time><b>Faixa 4 do MCMV</b><small>Renda de R$ 9.600 a R$ 13 mil, imóvel até R$ 600 mil, juros de 9% ao ano para renda de até R$ 11,6 mil.</small><i>→</i></a></li></ul></div><!--/nv:q-->

@@ -515,6 +515,13 @@ summary.faq-q::-webkit-details-marker{display:none}
 summary.faq-q::after{content:'+';color:var(--gold2);font-weight:300;font-size:22px;line-height:1;flex:none}
 details[open]>summary.faq-q::after{content:'–'}
 details.faq-item .faq-a{padding:0 0 20px}
+.art>h2:not(:first-of-type){margin-top:clamp(72px,9vw,112px)}
+.vm.vm-c{border-top:0;margin:20px 0 8px}
+.vm.vm-c>summary{border:1px solid var(--gold2);border-radius:999px;padding:15px 24px;letter-spacing:.12em}
+.vm.vm-c>summary::before{content:'→';font-size:16px}
+.vm.vm-c[open]>summary::before{content:'–'}
+.vm.vm-c[open]>summary{margin-bottom:18px}
+.vm-c .vm-b>*>h3:first-child{display:none}
 </style><!--kt:on-->
 </head>
 <body>
@@ -662,8 +669,8 @@ setVb(fullVb());requestAnimationFrame(function(){setVb(fullVb());});if(window.Re
   <article class="art">
   <div class="nv-ans"><span>Resposta rápida</span><p>Para quem estuda ou trabalha na <strong>UFSM</strong> ou no <strong>HUSM</strong>, o bairro é Camobi. Para quem quer fazer tudo a pé, perto da UFN e do Hospital de Caridade, o <strong>Centro</strong> e os vizinhos Fátima, Bonfim e Nossa Senhora das Dores. Para quem serve nos <strong>quartéis do Boi Morto</strong>, a região oeste, com Pinheiro Machado e Patronato. Para família que quer espaço, Medianeira e os condomínios de casas.</p></div>
 
-  <h2 id="perfil">O bairro <em>pelo seu perfil</em></h2>
-  <div class="nv-tab nv-tab2" role="table" aria-label="Bairros de Santa Maria por perfil">
+  <h2 id="perfil">O bairro <em>pelo seu perfil</em></h2><!--kt:l--><p class="cl-lead">Estuda na UFSM, trabalha na saúde ou é militar? <b>Cada perfil tem os seus bairros.</b></p><!--/kt:l-->
+  <!--kt:o:46--><!--kt:vm--><details class="vm"><summary>Ver mais</summary><div class="vm-b"><!--kt:m:46--><div class="nv-tab nv-tab2" role="table" aria-label="Bairros de Santa Maria por perfil">
     <div class="nv-tr nv-th" role="row"><span role="columnheader">Perfil</span><span role="columnheader">Bairros</span><span role="columnheader">Guia</span></div>
     <div class="nv-tr" role="row"><span role="cell"><b>Estuda na UFSM</b></span><span role="cell">Camobi</span><span role="cell"><a class="inline" href="imoveis-camobi-santa-maria.html">Imóveis em Camobi</a></span></div>
     <div class="nv-tr" role="row"><span role="cell"><b>Trabalha na saúde</b></span><span role="cell">Centro, Fátima, Camobi, Pinheiro Machado</span><span role="cell"><a class="inline" href="imoveis-perto-hospital-santa-maria.html">Perto dos hospitais</a></span></div>
@@ -671,64 +678,78 @@ setVb(fullVb());requestAnimationFrame(function(){setVb(fullVb());});if(window.Re
     <div class="nv-tr" role="row"><span role="cell"><b>Quer tudo a pé</b></span><span role="cell">Centro, Nossa Senhora das Dores, Bonfim</span><span role="cell"><a class="inline" href="imoveis-centro-santa-maria.html">Imóveis no Centro</a></span></div>
     <div class="nv-tr" role="row"><span role="cell"><b>Família e casa</b></span><span role="cell">Medianeira, condomínios fechados</span><span role="cell"><a class="inline" href="casa-condominio-fechado-santa-maria.html">Casa em condomínio</a></span></div>
     <div class="nv-tr" role="row"><span role="cell"><b>Investir para alugar</b></span><span role="cell">Camobi, Centro</span><span role="cell"><a class="inline" href="investir-em-imoveis-santa-maria.html">Investir em Santa Maria</a></span></div>
-  </div>
+  </div><!--/kt:m--></div></details><!--/kt:vm-->
+
 
   <h2 id="bairros">Os bairros, <em>um por um</em></h2>
   <h3>Centro</h3>
-  <p>O coração da cidade. Studios e apartamentos para quem quer fazer tudo a pé, perto da UFN e do Hospital de Caridade, com alta procura por locação. <strong>Perto:</strong> Universidade Franciscana (UFN), Hospital de Caridade, comércio e serviços. 3 empreendimentos no nosso cadastro, <a class="inline" href="imoveis-centro-santa-maria.html">veja o guia do bairro</a>.</p>
-  <div class="pf-emps"><a href="santa-maria/axis.html"><img src="images/santa-maria/emp/axis-c.webp" alt="Axis, Centro" loading="lazy" decoding="async"><div><small>Lançamento · Centro</small><b>Axis</b><span>2 e 3 dormitórios, até 3 suítes · 60,70 a 204,00 m²</span></div></a><a href="santa-maria/next-323.html"><img src="images/santa-maria/emp/next-323-c.webp" alt="NEXT 323, Centro" loading="lazy" decoding="async"><div><small>Lançamento · Centro</small><b>NEXT 323</b><span>Studios</span></div></a><a href="santa-maria/residencial-singular.html"><img src="images/santa-maria/emp/singular-c.webp" alt="Residencial Singular, Centro" loading="lazy" decoding="async"><div><small>Em obras · 2029 · Centro</small><b>Residencial Singular</b><span>1 e 2 dormitórios · 26 a 62 m²</span></div></a></div>
-  <!--kt:o:17-->
-  <!--kt:o:18-->
-  <div class="pf-emps"><a href="santa-maria/mont-blanc.html"><img src="images/santa-maria/emp/mont-blanc-c.webp" alt="Mont Blanc, Nossa Senhora das Dores" loading="lazy" decoding="async"><div><small>Pronto · Nossa Senhora das Dores</small><b>Mont Blanc</b><span>3 dormitórios, 1 suíte · 103,06 a 159,51 m²</span></div></a><a href="santa-maria/verso.html"><img src="images/santa-maria/emp/verso-c.webp" alt="Verso, Nossa Senhora das Dores" loading="lazy" decoding="async"><div><small>Lançamento · Nossa Senhora das Dores</small><b>Verso</b><span>1 a 2 dormitórios, até 2 suítes · 26,86 a 60,53 m²</span></div></a><a href="santa-maria/zion-living-generations.html"><img src="images/santa-maria/emp/zion-c.webp" alt="Zion Living Generations, Nossa Senhora das Dores" loading="lazy" decoding="async"><div><small>Em obras · 2029 · Nossa Senhora das Dores</small><b>Zion Living Generations</b><span>1 a 2 dormitórios, 1 suíte · 29,80 a 116,04 m²</span></div></a></div>
-  <!--kt:o:19-->
-  <!--kt:o:20-->
-  <div class="pf-emps"><a href="santa-maria/livty.html"><img src="images/santa-maria/emp/livty-c.webp" alt="Livty, Nossa Senhora de Fátima" loading="lazy" decoding="async"><div><small>Pronto · Nossa Senhora de Fátima</small><b>Livty</b><span>2 a 3 dormitórios, 1 suíte · 67,71 a 97,17 m²</span></div></a></div>
+  <!--kt:o:47-->
+  <!--kt:o:48-->
+  <!--kt:o:49-->
+  <!--kt:o:50-->
+  <!--kt:o:51-->
+  <!--kt:o:52-->
+  <!--kt:o:53-->
+  <!--kt:o:54-->
   <h3>Bonfim</h3>
-  <!--kt:o:21-->
-  <div class="pf-emps"><a href="santa-maria/residencial-eclipse.html"><img src="images/santa-maria/emp/eclipse-c.webp" alt="Residencial Eclipse, Bonfim" loading="lazy" decoding="async"><div><small>Lançamento · Bonfim</small><b>Residencial Eclipse</b><span>1 a 3 dormitórios, até 3 suítes · 31,22 a 115,38 m²</span></div></a></div>
+  <!--kt:o:55-->
+  <!--kt:o:56-->
   <h3>Nossa Senhora Medianeira</h3>
-  <!--kt:o:22-->
-  <div class="pf-emps"><a href="santa-maria/residencial-macerata-modulo-3.html"><img src="images/santa-maria/emp/macerata-c.webp" alt="Residencial Macerata Módulo 3, Nossa Senhora Medianeira" loading="lazy" decoding="async"><div><small>Em obras · Nossa Senhora Medianeira</small><b>Residencial Macerata Módulo 3</b><span>2 dormitórios · 49,72 a 51,07 m²</span></div></a><a href="santa-maria/residencial-montsanto.html"><img src="images/santa-maria/emp/mont-santo-c.webp" alt="Residencial Mont'Santo, Nossa Senhora Medianeira" loading="lazy" decoding="async"><div><small>Em obras · Nossa Senhora Medianeira</small><b>Residencial Mont'Santo</b><span>3 dormitórios, 1 suíte · 146,00 a 245,00 m²</span></div></a></div>
-  <!--kt:o:23-->
-  <!--kt:o:24-->
-  <div class="pf-emps"><a href="santa-maria/residencial-solar-do-morro.html"><img src="images/santa-maria/emp/solar-do-morro-c.webp" alt="Residencial Solar do Morro, Nossa Senhora do Rosário" loading="lazy" decoding="async"><div><small>Pronto · Nossa Senhora do Rosário</small><b>Residencial Solar do Morro</b><span>2 dormitórios, 1 suíte · 76,15 m²</span></div></a></div>
+  <!--kt:o:57-->
+  <!--kt:o:58-->
+  <!--kt:o:59-->
+  <!--kt:o:60-->
+  <!--kt:o:61-->
   <h3>Noal</h3>
-  <!--kt:o:25-->
-  <div class="pf-emps"><a href="santa-maria/orvieto-residence.html"><img src="images/santa-maria/emp/orvieto-c.webp" alt="Orvieto Residence, Noal" loading="lazy" decoding="async"><div><small>Pronto · Noal</small><b>Orvieto Residence</b><span>2 dormitórios · 57,10 m²</span></div></a></div>
+  <!--kt:o:62-->
+  <!--kt:o:63-->
   <h3>Patronato</h3>
-  <!--kt:o:26-->
-  <div class="pf-emps"><a href="santa-maria/residencial-la-spezia.html"><img src="images/santa-maria/emp/la-spezia-c.webp" alt="Residencial La Spezia, Patronato" loading="lazy" decoding="async"><div><small>Pronto · Patronato</small><b>Residencial La Spezia</b><span>2 dormitórios · 47,45 a 49,84 m²</span></div></a></div>
+  <!--kt:o:64-->
+  <!--kt:o:65-->
   <h3>Pinheiro Machado</h3>
-  <!--kt:o:27-->
-  <div class="pf-emps"><a href="santa-maria/residencial-alberto-schons.html"><img src="images/santa-maria/emp/alberto-schons-c.webp" alt="Residencial Alberto Schons, Pinheiro Machado" loading="lazy" decoding="async"><div><small>Pronto · Pinheiro Machado</small><b>Residencial Alberto Schons</b><span>Lotes · 315 a 1.264 m²</span></div></a></div>
+  <!--kt:o:66-->
+  <!--kt:o:67-->
   <h3>Boi Morto</h3>
-  <!--kt:o:28-->
-  <div class="pf-emps"><a href="santa-maria/terras-de-humaita.html"><img src="images/santa-maria/emp/humaita-c.webp" alt="Terras de Humaitá, Boi Morto" loading="lazy" decoding="async"><div><small>Em obras · Boi Morto</small><b>Terras de Humaitá</b><span>Lotes · 202 a 390 m²</span></div></a></div>
+  <!--kt:o:68-->
+  <!--kt:o:69-->
   <h3>Camobi</h3>
-  <!--kt:o:29-->
-  <div class="pf-emps"><a href="santa-maria/art-studios-powered-by-housi.html"><img src="images/santa-maria/emp/art-studios-c.webp" alt="Art Studios powered by HOUSI, Camobi" loading="lazy" decoding="async"><div><small>Pronto · Camobi</small><b>Art Studios powered by HOUSI</b><span>1 dormitório · 25,00 a 36,00 m²</span></div></a><a href="santa-maria/atrium-225-residence.html"><img src="images/santa-maria/emp/atrium-c.webp" alt="Atrium 225 Residence, Camobi" loading="lazy" decoding="async"><div><small>Lançamento · Camobi</small><b>Atrium 225 Residence</b><span>1 dormitório · 29,94 a 36,68 m²</span></div></a><a href="santa-maria/cidade-universitaria-eco-village.html"><img src="images/santa-maria/emp/cond-cidade-univ-c.webp" alt="Cidade Universitária Eco Village, Camobi" loading="lazy" decoding="async"><div><small>Pronto · Camobi</small><b>Cidade Universitária Eco Village</b><span>Lotes · a partir de 350 m²</span></div></a></div>
-  <!--kt:o:30-->
-  <!--kt:o:31--><!--kt:vm--><details class="vm"><summary>Ver mais</summary><div class="vm-b"><!--kt:m:17--><h3>Nossa Senhora das Dores</h3><!--/kt:m-->
-<!--kt:m:18--><p>Colado no Centro, com prédios novos na Rua Bento Gonçalves e arredores. Bom para quem quer o Centro por perto, com mais calma. <strong>Perto:</strong> Centro, Rua Bento Gonçalves. 4 empreendimentos no nosso cadastro.</p><!--/kt:m-->
-<!--kt:m:19--><h3>Nossa Senhora de Fátima</h3><!--/kt:m-->
-<!--kt:m:20--><p>Ao lado do Centro, onde fica a Vila Militar. Perto do Hospital de Caridade. <strong>Perto:</strong> Vila Militar, Hospital de Caridade. Um empreendimento no nosso cadastro.</p><!--/kt:m-->
-<!--kt:m:21--><p>Vizinho do Centro, na região da Rua Doutor Bozano. <strong>Perto:</strong> Centro, Rua Doutor Bozano. Um empreendimento no nosso cadastro.</p><!--/kt:m-->
-<!--kt:m:22--><p>O bairro da Basílica da Medianeira, com apartamentos maiores para família ao longo da avenida. <strong>Perto:</strong> Basílica da Medianeira, Avenida Medianeira. 2 empreendimentos no nosso cadastro.</p><!--/kt:m-->
-<!--kt:m:23--><h3>Nossa Senhora do Rosário</h3><!--/kt:m-->
-<!--kt:m:24--><p>Bairro residencial perto do Centro. <strong>Perto:</strong> Centro. Um empreendimento no nosso cadastro.</p><!--/kt:m-->
-<!--kt:m:25--><p>Bairro residencial entre o Centro e a região oeste, perto da Vila Militar. <strong>Perto:</strong> Vila Militar, Centro. Um empreendimento no nosso cadastro.</p><!--/kt:m-->
-<!--kt:m:26--><p>Na Avenida Walter Jobim, caminho da região oeste e dos quartéis do Boi Morto. <strong>Perto:</strong> Avenida Walter Jobim, região oeste. Um empreendimento no nosso cadastro.</p><!--/kt:m-->
-<!--kt:m:27--><p>Região oeste, do Hospital Regional. Lotes em bairro planejado, perto dos quartéis. <strong>Perto:</strong> Hospital Regional, quartéis do Boi Morto. Um empreendimento no nosso cadastro, <a class="inline" href="arco-verde-boi-morto-santa-maria.html">veja o guia do bairro</a>.</p><!--/kt:m-->
-<!--kt:m:28--><p>A região dos quartéis do Exército e do Residencial Arco Verde, na BR-158. <strong>Perto:</strong> quartéis do Exército, Campo de Instrução, BR-158. Um empreendimento no nosso cadastro, <a class="inline" href="arco-verde-boi-morto-santa-maria.html">veja o guia do bairro</a>.</p><!--/kt:m-->
-<!--kt:m:29--><p>O bairro da UFSM e do HUSM, perto da Base Aérea. A maior oferta de lançamentos da cidade, de studios a apartamentos de 3 dormitórios. <strong>Perto:</strong> UFSM, HUSM, Base Aérea. 17 empreendimentos no nosso cadastro, <a class="inline" href="imoveis-camobi-santa-maria.html">veja o guia do bairro</a>.</p><!--/kt:m-->
-<!--kt:m:30--><h3>Diácono João Luiz Pozzobon</h3><!--/kt:m-->
-<!--kt:m:31--><p>Região leste, com condomínios de apartamentos na Estrada Eduardo Duarte. <strong>Perto:</strong> região leste, Estrada Eduardo Duarte. Um empreendimento no nosso cadastro.</p><!--/kt:m--></div></details><!--/kt:vm-->
+  <!--kt:o:70-->
+  <!--kt:o:71-->
+  <!--kt:o:72-->
+  <!--kt:o:73-->
+  <!--kt:o:74--><!--kt:vm--><details class="vm"><summary>Ver mais</summary><div class="vm-b"><!--kt:m:47--><p>O coração da cidade. Studios e apartamentos para quem quer fazer tudo a pé, perto da UFN e do Hospital de Caridade, com alta procura por locação. <strong>Perto:</strong> Universidade Franciscana (UFN), Hospital de Caridade, comércio e serviços. 3 empreendimentos no nosso cadastro, <a class="inline" href="imoveis-centro-santa-maria.html">veja o guia do bairro</a>.</p><!--/kt:m-->
+<!--kt:m:48--><div class="pf-emps"><a href="santa-maria/axis.html"><img src="images/santa-maria/emp/axis-c.webp" alt="Axis, Centro" loading="lazy" decoding="async"><div><small>Lançamento · Centro</small><b>Axis</b><span>2 e 3 dormitórios, até 3 suítes · 60,70 a 204,00 m²</span></div></a><a href="santa-maria/next-323.html"><img src="images/santa-maria/emp/next-323-c.webp" alt="NEXT 323, Centro" loading="lazy" decoding="async"><div><small>Lançamento · Centro</small><b>NEXT 323</b><span>Studios</span></div></a><a href="santa-maria/residencial-singular.html"><img src="images/santa-maria/emp/singular-c.webp" alt="Residencial Singular, Centro" loading="lazy" decoding="async"><div><small>Em obras · 2029 · Centro</small><b>Residencial Singular</b><span>1 e 2 dormitórios · 26 a 62 m²</span></div></a></div><!--/kt:m-->
+<!--kt:m:49--><h3>Nossa Senhora das Dores</h3><!--/kt:m-->
+<!--kt:m:50--><p>Colado no Centro, com prédios novos na Rua Bento Gonçalves e arredores. Bom para quem quer o Centro por perto, com mais calma. <strong>Perto:</strong> Centro, Rua Bento Gonçalves. 4 empreendimentos no nosso cadastro.</p><!--/kt:m-->
+<!--kt:m:51--><div class="pf-emps"><a href="santa-maria/mont-blanc.html"><img src="images/santa-maria/emp/mont-blanc-c.webp" alt="Mont Blanc, Nossa Senhora das Dores" loading="lazy" decoding="async"><div><small>Pronto · Nossa Senhora das Dores</small><b>Mont Blanc</b><span>3 dormitórios, 1 suíte · 103,06 a 159,51 m²</span></div></a><a href="santa-maria/verso.html"><img src="images/santa-maria/emp/verso-c.webp" alt="Verso, Nossa Senhora das Dores" loading="lazy" decoding="async"><div><small>Lançamento · Nossa Senhora das Dores</small><b>Verso</b><span>1 a 2 dormitórios, até 2 suítes · 26,86 a 60,53 m²</span></div></a><a href="santa-maria/zion-living-generations.html"><img src="images/santa-maria/emp/zion-c.webp" alt="Zion Living Generations, Nossa Senhora das Dores" loading="lazy" decoding="async"><div><small>Em obras · 2029 · Nossa Senhora das Dores</small><b>Zion Living Generations</b><span>1 a 2 dormitórios, 1 suíte · 29,80 a 116,04 m²</span></div></a></div><!--/kt:m-->
+<!--kt:m:52--><h3>Nossa Senhora de Fátima</h3><!--/kt:m-->
+<!--kt:m:53--><p>Ao lado do Centro, onde fica a Vila Militar. Perto do Hospital de Caridade. <strong>Perto:</strong> Vila Militar, Hospital de Caridade. Um empreendimento no nosso cadastro.</p><!--/kt:m-->
+<!--kt:m:54--><div class="pf-emps"><a href="santa-maria/livty.html"><img src="images/santa-maria/emp/livty-c.webp" alt="Livty, Nossa Senhora de Fátima" loading="lazy" decoding="async"><div><small>Pronto · Nossa Senhora de Fátima</small><b>Livty</b><span>2 a 3 dormitórios, 1 suíte · 67,71 a 97,17 m²</span></div></a></div><!--/kt:m-->
+<!--kt:m:55--><p>Vizinho do Centro, na região da Rua Doutor Bozano. <strong>Perto:</strong> Centro, Rua Doutor Bozano. Um empreendimento no nosso cadastro.</p><!--/kt:m-->
+<!--kt:m:56--><div class="pf-emps"><a href="santa-maria/residencial-eclipse.html"><img src="images/santa-maria/emp/eclipse-c.webp" alt="Residencial Eclipse, Bonfim" loading="lazy" decoding="async"><div><small>Lançamento · Bonfim</small><b>Residencial Eclipse</b><span>1 a 3 dormitórios, até 3 suítes · 31,22 a 115,38 m²</span></div></a></div><!--/kt:m-->
+<!--kt:m:57--><p>O bairro da Basílica da Medianeira, com apartamentos maiores para família ao longo da avenida. <strong>Perto:</strong> Basílica da Medianeira, Avenida Medianeira. 2 empreendimentos no nosso cadastro.</p><!--/kt:m-->
+<!--kt:m:58--><div class="pf-emps"><a href="santa-maria/residencial-macerata-modulo-3.html"><img src="images/santa-maria/emp/macerata-c.webp" alt="Residencial Macerata Módulo 3, Nossa Senhora Medianeira" loading="lazy" decoding="async"><div><small>Em obras · Nossa Senhora Medianeira</small><b>Residencial Macerata Módulo 3</b><span>2 dormitórios · 49,72 a 51,07 m²</span></div></a><a href="santa-maria/residencial-montsanto.html"><img src="images/santa-maria/emp/mont-santo-c.webp" alt="Residencial Mont'Santo, Nossa Senhora Medianeira" loading="lazy" decoding="async"><div><small>Em obras · Nossa Senhora Medianeira</small><b>Residencial Mont'Santo</b><span>3 dormitórios, 1 suíte · 146,00 a 245,00 m²</span></div></a></div><!--/kt:m-->
+<!--kt:m:59--><h3>Nossa Senhora do Rosário</h3><!--/kt:m-->
+<!--kt:m:60--><p>Bairro residencial perto do Centro. <strong>Perto:</strong> Centro. Um empreendimento no nosso cadastro.</p><!--/kt:m-->
+<!--kt:m:61--><div class="pf-emps"><a href="santa-maria/residencial-solar-do-morro.html"><img src="images/santa-maria/emp/solar-do-morro-c.webp" alt="Residencial Solar do Morro, Nossa Senhora do Rosário" loading="lazy" decoding="async"><div><small>Pronto · Nossa Senhora do Rosário</small><b>Residencial Solar do Morro</b><span>2 dormitórios, 1 suíte · 76,15 m²</span></div></a></div><!--/kt:m-->
+<!--kt:m:62--><p>Bairro residencial entre o Centro e a região oeste, perto da Vila Militar. <strong>Perto:</strong> Vila Militar, Centro. Um empreendimento no nosso cadastro.</p><!--/kt:m-->
+<!--kt:m:63--><div class="pf-emps"><a href="santa-maria/orvieto-residence.html"><img src="images/santa-maria/emp/orvieto-c.webp" alt="Orvieto Residence, Noal" loading="lazy" decoding="async"><div><small>Pronto · Noal</small><b>Orvieto Residence</b><span>2 dormitórios · 57,10 m²</span></div></a></div><!--/kt:m-->
+<!--kt:m:64--><p>Na Avenida Walter Jobim, caminho da região oeste e dos quartéis do Boi Morto. <strong>Perto:</strong> Avenida Walter Jobim, região oeste. Um empreendimento no nosso cadastro.</p><!--/kt:m-->
+<!--kt:m:65--><div class="pf-emps"><a href="santa-maria/residencial-la-spezia.html"><img src="images/santa-maria/emp/la-spezia-c.webp" alt="Residencial La Spezia, Patronato" loading="lazy" decoding="async"><div><small>Pronto · Patronato</small><b>Residencial La Spezia</b><span>2 dormitórios · 47,45 a 49,84 m²</span></div></a></div><!--/kt:m-->
+<!--kt:m:66--><p>Região oeste, do Hospital Regional. Lotes em bairro planejado, perto dos quartéis. <strong>Perto:</strong> Hospital Regional, quartéis do Boi Morto. Um empreendimento no nosso cadastro, <a class="inline" href="arco-verde-boi-morto-santa-maria.html">veja o guia do bairro</a>.</p><!--/kt:m-->
+<!--kt:m:67--><div class="pf-emps"><a href="santa-maria/residencial-alberto-schons.html"><img src="images/santa-maria/emp/alberto-schons-c.webp" alt="Residencial Alberto Schons, Pinheiro Machado" loading="lazy" decoding="async"><div><small>Pronto · Pinheiro Machado</small><b>Residencial Alberto Schons</b><span>Lotes · 315 a 1.264 m²</span></div></a></div><!--/kt:m-->
+<!--kt:m:68--><p>A região dos quartéis do Exército e do Residencial Arco Verde, na BR-158. <strong>Perto:</strong> quartéis do Exército, Campo de Instrução, BR-158. Um empreendimento no nosso cadastro, <a class="inline" href="arco-verde-boi-morto-santa-maria.html">veja o guia do bairro</a>.</p><!--/kt:m-->
+<!--kt:m:69--><div class="pf-emps"><a href="santa-maria/terras-de-humaita.html"><img src="images/santa-maria/emp/humaita-c.webp" alt="Terras de Humaitá, Boi Morto" loading="lazy" decoding="async"><div><small>Em obras · Boi Morto</small><b>Terras de Humaitá</b><span>Lotes · 202 a 390 m²</span></div></a></div><!--/kt:m-->
+<!--kt:m:70--><p>O bairro da UFSM e do HUSM, perto da Base Aérea. A maior oferta de lançamentos da cidade, de studios a apartamentos de 3 dormitórios. <strong>Perto:</strong> UFSM, HUSM, Base Aérea. 17 empreendimentos no nosso cadastro, <a class="inline" href="imoveis-camobi-santa-maria.html">veja o guia do bairro</a>.</p><!--/kt:m-->
+<!--kt:m:71--><div class="pf-emps"><a href="santa-maria/art-studios-powered-by-housi.html"><img src="images/santa-maria/emp/art-studios-c.webp" alt="Art Studios powered by HOUSI, Camobi" loading="lazy" decoding="async"><div><small>Pronto · Camobi</small><b>Art Studios powered by HOUSI</b><span>1 dormitório · 25,00 a 36,00 m²</span></div></a><a href="santa-maria/atrium-225-residence.html"><img src="images/santa-maria/emp/atrium-c.webp" alt="Atrium 225 Residence, Camobi" loading="lazy" decoding="async"><div><small>Lançamento · Camobi</small><b>Atrium 225 Residence</b><span>1 dormitório · 29,94 a 36,68 m²</span></div></a><a href="santa-maria/cidade-universitaria-eco-village.html"><img src="images/santa-maria/emp/cond-cidade-univ-c.webp" alt="Cidade Universitária Eco Village, Camobi" loading="lazy" decoding="async"><div><small>Pronto · Camobi</small><b>Cidade Universitária Eco Village</b><span>Lotes · a partir de 350 m²</span></div></a></div><!--/kt:m-->
+<!--kt:m:72--><h3>Diácono João Luiz Pozzobon</h3><!--/kt:m-->
+<!--kt:m:73--><p>Região leste, com condomínios de apartamentos na Estrada Eduardo Duarte. <strong>Perto:</strong> região leste, Estrada Eduardo Duarte. Um empreendimento no nosso cadastro.</p><!--/kt:m-->
+<!--kt:m:74--><div class="pf-emps"><a href="santa-maria/montebello-v-modulo-3a.html"><img src="images/santa-maria/emp/montebello-5-c.webp" alt="Montebello V Módulo 3A, Diácono João Luiz Pozzobon" loading="lazy" decoding="async"><div><small>Em obras · 2028 · Diácono João Luiz Pozzobon</small><b>Montebello V Módulo 3A</b><span>Casas de 2 dormitórios · 47,27 m²</span></div></a></div><!--/kt:m--></div></details><!--/kt:vm-->
 
-  <div class="pf-emps"><a href="santa-maria/montebello-v-modulo-3a.html"><img src="images/santa-maria/emp/montebello-5-c.webp" alt="Montebello V Módulo 3A, Diácono João Luiz Pozzobon" loading="lazy" decoding="async"><div><small>Em obras · 2028 · Diácono João Luiz Pozzobon</small><b>Montebello V Módulo 3A</b><span>Casas de 2 dormitórios · 47,27 m²</span></div></a></div>
   <div class="cta-inline"><p><strong>Quer ver o que cabe para você?</strong> A Kamila mostra os imóveis da região e faz a conta com a sua renda e o seu FGTS, sem custo e sem compromisso.</p><div class="btn-group"><a href="https://wa.me/5555991346393?text=Ol%C3%A1%20Kamila!%20Vi%20o%20guia%20dos%20bairros%20e%20quero%20ajuda%20para%20escolher%20o%20bairro%20certo%20para%20mim." target="_blank" rel="noopener" class="sm-btn sm-btn-gold" data-corretor="Kamila" data-chame data-origem="perfil_bairros_meio"><span class="sm-dot"></span>Quero ajuda para escolher o bairro</a></div></div>
 
   <h2 id="seguranca">E a <em>segurança?</em></h2><!--kt:l--><p class="cl-lead">Não existe ranking oficial de segurança por bairro em Santa Maria. <b>O que funciona é olhar a rua, e a Kamila mostra antes de você decidir.</b></p><!--/kt:l-->
-  <!--kt:o:32--><!--kt:vm--><details class="vm"><summary>Ver mais</summary><div class="vm-b"><!--kt:m:32--><p>Não existe um ranking oficial de segurança por bairro publicado para Santa Maria, e listas que circulam na internet não dizem de onde vêm os números. O que funciona é olhar a rua: movimento, iluminação, portaria e quem mora no prédio. A Kamila mostra a rua e o entorno de cada imóvel, por vídeo ou na visita, antes de você decidir.</p><!--/kt:m--></div></details><!--/kt:vm-->
+  <!--kt:o:75--><!--kt:vm--><details class="vm"><summary>Ver mais</summary><div class="vm-b"><!--kt:m:75--><p>Não existe um ranking oficial de segurança por bairro publicado para Santa Maria, e listas que circulam na internet não dizem de onde vêm os números. O que funciona é olhar a rua: movimento, iluminação, portaria e quem mora no prédio. A Kamila mostra a rua e o entorno de cada imóvel, por vídeo ou na visita, antes de você decidir.</p><!--/kt:m--></div></details><!--/kt:vm-->
 
 
   <h2 id="aluguel">Ia alugar? <em>Compare antes</em></h2>

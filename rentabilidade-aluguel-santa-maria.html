@@ -493,6 +493,13 @@ summary.faq-q::-webkit-details-marker{display:none}
 summary.faq-q::after{content:'+';color:var(--gold2);font-weight:300;font-size:22px;line-height:1;flex:none}
 details[open]>summary.faq-q::after{content:'–'}
 details.faq-item .faq-a{padding:0 0 20px}
+.art>h2:not(:first-of-type){margin-top:clamp(72px,9vw,112px)}
+.vm.vm-c{border-top:0;margin:20px 0 8px}
+.vm.vm-c>summary{border:1px solid var(--gold2);border-radius:999px;padding:15px 24px;letter-spacing:.12em}
+.vm.vm-c>summary::before{content:'→';font-size:16px}
+.vm.vm-c[open]>summary::before{content:'–'}
+.vm.vm-c[open]>summary{margin-bottom:18px}
+.vm-c .vm-b>*>h3:first-child{display:none}
 </style><!--kt:on-->
 </head>
 <body>
@@ -605,20 +612,25 @@ details.faq-item .faq-a{padding:0 0 20px}
         <li><a href="#renda-fixa">Aluguel ou renda fixa?</a></li>
   </ol></nav>
 <article class="art">
-  <h2 id="quanto-rende">Quanto rende <em>um aluguel</em></h2>
-  <p class="kv-ans">Em Santa Maria, um bom aluguel rende <strong>acima de 0,5% do valor do imóvel por mês</strong>. Em Camobi, perto da UFSM, os aluguéis ficam <strong>em torno de 0,5% ao mês em unidades pequenas</strong>, podendo chegar perto de 1% nos melhores casos, conforme o preço pago, se o imóvel foi comprado na planta e o estado dele. Isso equivale a cerca de 6% ao ano, bruto (perto de 12% nos melhores casos), acima da média nacional do Índice FipeZAP, de 6,13% ao ano.</p>
-  <div class="kv"><div class="kv-st"><div><b>0,5% a ~1%</b><span>ao mês sobre o valor do imóvel, em Camobi</span></div><div><b>6,13%</b><span>ao ano é a média nacional de rentabilidade do aluguel</span><small>Índice FipeZAP Locação, out/2026</small></div><div><b>+9%</b><span>foi quanto o aluguel subiu no país em 12 meses, quase o dobro da inflação</span><small>Índice FipeZAP Locação, out/2026</small></div><div><b>6,71%</b><span>ao ano rende, em média, o 1 dormitório: o tipo mais rentável do país</span><small>Índice FipeZAP Locação, out/2026</small></div></div></div>
-  <p>Para comparar com outras cidades do Sul, a rentabilidade média do aluguel medida pelo Índice FipeZAP em outubro de 2026:</p>
-  <div class="kv"><div class="kv-tw"><table class="kv-tb"><thead><tr><th>Cidade</th><th class="n">Rentabilidade bruta ao ano</th></tr></thead><tbody><tr class="hl"><td>Santa Maria, Camobi (nossa experiência)</td><td class="n">cerca de 6% (perto de 12% nos melhores casos)</td></tr><tr><td>Porto Alegre</td><td class="n">7,39%</td></tr><tr><td>Média do Brasil</td><td class="n">6,13%</td></tr><tr><td>Florianópolis</td><td class="n">5,41%</td></tr><tr><td>Pelotas</td><td class="n">5,33%</td></tr></tbody></table></div>
-  <p class="kv-src">O Índice FipeZAP de Locação não mede Santa Maria. A faixa de Camobi vem dos aluguéis que acompanhamos no bairro; as demais, do índice (aluguel médio ÷ preço médio de venda × 12).</p></div>
-  <h2 id="procura">Por que a procura <em>é constante</em></h2>
-  <ul class="bullets">
+  <h2 id="quanto-rende">Quanto rende <em>um aluguel</em></h2><!--kt:l--><p class="cl-lead">Em Santa Maria, um bom aluguel rende acima de 0,5% ao mês. <b>Em Camobi, pode chegar perto de 1% nos melhores casos.</b></p><!--/kt:l-->
+  <!--kt:o:379-->
+  <!--kt:o:380-->
+  <!--kt:o:381-->
+  <!--kt:o:382--><!--kt:vm--><details class="vm"><summary>Ver mais</summary><div class="vm-b"><!--kt:m:379--><p class="kv-ans">Em Santa Maria, um bom aluguel rende <strong>acima de 0,5% do valor do imóvel por mês</strong>. Em Camobi, perto da UFSM, os aluguéis ficam <strong>em torno de 0,5% ao mês em unidades pequenas</strong>, podendo chegar perto de 1% nos melhores casos, conforme o preço pago, se o imóvel foi comprado na planta e o estado dele. Isso equivale a cerca de 6% ao ano, bruto (perto de 12% nos melhores casos), acima da média nacional do Índice FipeZAP, de 6,13% ao ano.</p><!--/kt:m-->
+<!--kt:m:380--><div class="kv"><div class="kv-st"><div><b>0,5% a ~1%</b><span>ao mês sobre o valor do imóvel, em Camobi</span></div><div><b>6,13%</b><span>ao ano é a média nacional de rentabilidade do aluguel</span><small>Índice FipeZAP Locação, out/2026</small></div><div><b>+9%</b><span>foi quanto o aluguel subiu no país em 12 meses, quase o dobro da inflação</span><small>Índice FipeZAP Locação, out/2026</small></div><div><b>6,71%</b><span>ao ano rende, em média, o 1 dormitório: o tipo mais rentável do país</span><small>Índice FipeZAP Locação, out/2026</small></div></div></div><!--/kt:m-->
+<!--kt:m:381--><p>Para comparar com outras cidades do Sul, a rentabilidade média do aluguel medida pelo Índice FipeZAP em outubro de 2026:</p><!--/kt:m-->
+<!--kt:m:382--><div class="kv"><div class="kv-tw"><table class="kv-tb"><thead><tr><th>Cidade</th><th class="n">Rentabilidade bruta ao ano</th></tr></thead><tbody><tr class="hl"><td>Santa Maria, Camobi (nossa experiência)</td><td class="n">cerca de 6% (perto de 12% nos melhores casos)</td></tr><tr><td>Porto Alegre</td><td class="n">7,39%</td></tr><tr><td>Média do Brasil</td><td class="n">6,13%</td></tr><tr><td>Florianópolis</td><td class="n">5,41%</td></tr><tr><td>Pelotas</td><td class="n">5,33%</td></tr></tbody></table></div>
+  <p class="kv-src">O Índice FipeZAP de Locação não mede Santa Maria. A faixa de Camobi vem dos aluguéis que acompanhamos no bairro; as demais, do índice (aluguel médio ÷ preço médio de venda × 12).</p></div><!--/kt:m--></div></details><!--/kt:vm-->
+
+  <h2 id="procura">Por que a procura <em>é constante</em></h2><!--kt:l--><p class="cl-lead">Universidades, quartéis e hospitais. <b>Gente nova chega todo semestre e precisa morar.</b></p><!--/kt:l-->
+  <!--kt:o:383--><!--kt:vm--><details class="vm"><summary>Ver mais</summary><div class="vm-b"><!--kt:m:383--><ul class="bullets">
     <li><strong>Cidade universitária:</strong> a UFSM, em Camobi, e a UFN e outras instituições no Centro recebem estudantes de fora todo semestre, que precisam de moradia perto da aula.</li>
     <li><strong>Presença militar:</strong> a Base Aérea, em Camobi, e as unidades do Exército trazem servidores transferidos que alugam por anos.</li>
     <li><strong>Saúde e serviço público:</strong> hospitais, como o HUSM, e órgãos públicos atraem profissionais de toda a região central do estado.</li>
     <li><strong>Imóveis compactos:</strong> studios e apartamentos de 1 dormitório bem localizados são os mais procurados, e são também os que mais rendem.</li>
-  </ul>
-  <div id="calcule" style="scroll-margin-top:90px"><div class="kv kv-box" id="kvA"><h3>Calcule o <em>seu aluguel</em></h3>
+  </ul><!--/kt:m--></div></details><!--/kt:vm-->
+
+  <!--kt:o:384--><!--kt:vm--><details class="vm vm-c"><summary>Calcule o seu aluguel</summary><div class="vm-b"><!--kt:m:384--><div id="calcule" style="scroll-margin-top:90px"><div class="kv kv-box" id="kvA"><h3>Calcule o <em>seu aluguel</em></h3>
   <p>Em Santa Maria, um bom aluguel rende <strong>acima de 0,5% do valor do imóvel por mês</strong>. Em Camobi, perto da UFSM, vemos em torno de 0,5% ao mês em unidades pequenas, podendo chegar perto de 1% nos melhores casos, conforme o preço pago, a planta e o estado do imóvel. Coloque os números e veja onde o seu fica:</p>
   <div class="kv-f">
     <label>Valor pago no imóvel (R$)<input inputmode="numeric" data-k="v" value="300.000"></label>
@@ -642,34 +654,37 @@ details.faq-item .faq-a{padding:0 0 20px}
     o('pm').textContent=pc(pm,2);o('pb').textContent=pc(pb,1);o('pl').textContent=pc(pl,1);o('ra').textContent='R$ '+Math.round(ano).toLocaleString('pt-BR');
     var x=Math.max(0,Math.min(100,(pm-0.3)/0.7*100));o('pin').style.left=x+'%';
     o('msg').innerHTML=pm>=1?'Acima de 1% ao mês: excelente. Vale conferir se o aluguel se sustenta no mercado.':pm>=0.5?'<strong>Dentro da faixa boa de Santa Maria</strong> (em torno de 0,5% ao mês, perto de 1% nos melhores casos). É renda todo mês, com um imóvel que continua no seu nome.':'Abaixo de 0,5% ao mês. Para renda, vale buscar um preço de compra melhor: na planta, perto da UFSM, a conta costuma fechar melhor.';}
-  R.querySelectorAll('input').forEach(function(i){i.addEventListener('input',calc);});calc();})();</script></div></div>
+  R.querySelectorAll('input').forEach(function(i){i.addEventListener('input',calc);});calc();})();</script></div></div><!--/kt:m--></div></details><!--/kt:vm-->
+
   <div class="cta-inline"><p><strong>Quer saber quanto renderia um imóvel específico?</strong> A Kamila mostra os aluguéis reais da região antes de você decidir. É gratuito e sem compromisso.</p><div class="btn-group"><a href="https://wa.me/5555991346393?text=Ol%C3%A1%20Kamila!%20Vi%20a%20rentabilidade%20do%20aluguel%20em%20Santa%20Maria%20no%20site%20e%20quero%20saber%20quanto%20renderia%20um%20im%C3%B3vel." target="_blank" rel="noopener" class="sm-btn sm-btn-gold" data-corretor="Kamila" data-origem="guia_rentabilidade-aluguel-santa-maria_meio"><span class="sm-dot"></span>Chamar a Kamila no WhatsApp</a></div></div>
   <h2 id="onde">Onde investir <em>para alugar</em></h2><!--kt:l--><p class="cl-lead">Camobi tem a maior procura de estudantes e militares. <b>No Centro, quem quer fazer tudo a pé.</b></p><!--/kt:l-->
-  <!--kt:o:128-->
-  <!--kt:o:129-->
-  <!--kt:o:130-->
-  <!--kt:o:131-->
+  <!--kt:o:385-->
+  <!--kt:o:386-->
+  <!--kt:o:387-->
+  <!--kt:o:388-->
   <h3>Compactos na planta</h3>
-  <!--kt:o:132--><!--kt:vm--><details class="vm"><summary>Ver mais</summary><div class="vm-b"><!--kt:m:128--><h3>Camobi, perto da UFSM</h3><!--/kt:m-->
-<!--kt:m:129--><p>O bairro com mais procura de estudantes e militares. Studios e 1 dormitório perto do campus têm locação rápida e os melhores percentuais de aluguel. Veja <a class="inline" href="imoveis-camobi-santa-maria.html">imóveis em Camobi</a> e o <a class="inline" href="levve-garden-living-camobi.html">Levve Garden Living</a>, lançamento da Satre perto da UFSM.</p><!--/kt:m-->
-<!--kt:m:130--><h3>Centro, perto da UFN</h3><!--/kt:m-->
-<!--kt:m:131--><p>Procura de estudantes, servidores e profissionais que querem tudo a pé. Veja <a class="inline" href="imoveis-centro-santa-maria.html">imóveis no Centro</a> e o <a class="inline" href="apartamento-1-dormitorio-centro-santa-maria.html">1 dormitório no Centro</a>.</p><!--/kt:m-->
-<!--kt:m:132--><p>Comprar na planta costuma dar o melhor percentual de aluguel: você paga menos que o preço do pronto e parcela durante a obra. Veja <a class="inline" href="studio-kitnet-santa-maria.html">studios e kitnets</a> e <a class="inline" href="imoveis-na-planta-santa-maria.html">imóveis na planta</a>.</p><!--/kt:m--></div></details><!--/kt:vm-->
+  <!--kt:o:389--><!--kt:vm--><details class="vm"><summary>Ver mais</summary><div class="vm-b"><!--kt:m:385--><h3>Camobi, perto da UFSM</h3><!--/kt:m-->
+<!--kt:m:386--><p>O bairro com mais procura de estudantes e militares. Studios e 1 dormitório perto do campus têm locação rápida e os melhores percentuais de aluguel. Veja <a class="inline" href="imoveis-camobi-santa-maria.html">imóveis em Camobi</a> e o <a class="inline" href="levve-garden-living-camobi.html">Levve Garden Living</a>, lançamento da Satre perto da UFSM.</p><!--/kt:m-->
+<!--kt:m:387--><h3>Centro, perto da UFN</h3><!--/kt:m-->
+<!--kt:m:388--><p>Procura de estudantes, servidores e profissionais que querem tudo a pé. Veja <a class="inline" href="imoveis-centro-santa-maria.html">imóveis no Centro</a> e o <a class="inline" href="apartamento-1-dormitorio-centro-santa-maria.html">1 dormitório no Centro</a>.</p><!--/kt:m-->
+<!--kt:m:389--><p>Comprar na planta costuma dar o melhor percentual de aluguel: você paga menos que o preço do pronto e parcela durante a obra. Veja <a class="inline" href="studio-kitnet-santa-maria.html">studios e kitnets</a> e <a class="inline" href="imoveis-na-planta-santa-maria.html">imóveis na planta</a>.</p><!--/kt:m--></div></details><!--/kt:vm-->
 
   <h2 id="valoriza">Aluguel <em>e valorização</em></h2><!--kt:l--><p class="cl-lead">O m² de Santa Maria subiu 12,56% em 2025. <b>E o aluguel é corrigido todo ano.</b></p><!--/kt:l-->
-  <!--kt:o:133--><!--kt:vm--><details class="vm"><summary>Ver mais</summary><div class="vm-b"><!--kt:m:133--><p>Além da renda todo mês, o imóvel valoriza. O m² de Santa Maria subiu <strong>12,56% em 2025</strong> (Índice FipeZAP) e estava em R$ 5.413 em novembro de 2026. No Vibe, da Satre, em Camobi, a valorização do lançamento à entrega foi de <strong>quase 70% em cerca de 4 anos</strong>. E o aluguel é corrigido todo ano, acompanhando a inflação.</p><!--/kt:m--></div></details><!--/kt:vm-->
+  <!--kt:o:390-->
+  <!--kt:o:391--><!--kt:vm--><details class="vm"><summary>Ver mais</summary><div class="vm-b"><!--kt:m:390--><p>Além da renda todo mês, o imóvel valoriza. O m² de Santa Maria subiu <strong>12,56% em 2025</strong> (Índice FipeZAP) e estava em R$ 5.413 em novembro de 2026. No Vibe, da Satre, em Camobi, a valorização do lançamento à entrega foi de <strong>quase 70% em cerca de 4 anos</strong>. E o aluguel é corrigido todo ano, acompanhando a inflação.</p><!--/kt:m-->
+<!--kt:m:391--><div class="kv"><div class="kv-tw"><table class="kv-tb"><thead><tr><th>Ano</th><th class="n">m² médio em Santa Maria</th></tr></thead><tbody><tr><td>2020</td><td class="n">R$ 4.309</td></tr><tr><td>2021</td><td class="n">R$ 4.644</td></tr><tr><td>2022</td><td class="n">R$ 4.812</td></tr><tr><td>2023</td><td class="n">R$ 4.877</td></tr><tr><td>2024</td><td class="n">R$ 4.814</td></tr><tr class="hl"><td>2025</td><td class="n">R$ 5.416</td></tr><tr><td>nov/2026</td><td class="n">R$ 5.413</td></tr></tbody></table></div>
+  <p class="kv-src">Índice FipeZAP, preço médio de dezembro de cada ano e de novembro de 2026.</p></div><!--/kt:m--></div></details><!--/kt:vm-->
 
-  <div class="kv"><div class="kv-tw"><table class="kv-tb"><thead><tr><th>Ano</th><th class="n">m² médio em Santa Maria</th></tr></thead><tbody><tr><td>2020</td><td class="n">R$ 4.309</td></tr><tr><td>2021</td><td class="n">R$ 4.644</td></tr><tr><td>2022</td><td class="n">R$ 4.812</td></tr><tr><td>2023</td><td class="n">R$ 4.877</td></tr><tr><td>2024</td><td class="n">R$ 4.814</td></tr><tr class="hl"><td>2025</td><td class="n">R$ 5.416</td></tr><tr><td>nov/2026</td><td class="n">R$ 5.413</td></tr></tbody></table></div>
-  <p class="kv-src">Índice FipeZAP, preço médio de dezembro de cada ano e de novembro de 2026.</p></div>
   <h2 id="renda-fixa">Aluguel ou <em>renda fixa?</em></h2><!--kt:l--><p class="cl-lead">A renda fixa paga bem hoje. <b>O imóvel soma aluguel, valorização e patrimônio real.</b></p><!--/kt:l-->
-  <!--kt:o:134-->
-  <!--kt:o:135--><!--kt:vm--><details class="vm"><summary>Ver mais</summary><div class="vm-b"><!--kt:m:134--><p>Com a Selic em 13,75% ao ano (Copom, novembro de 2026), a renda fixa paga bem. Mas o imóvel soma três coisas que a aplicação não tem: <strong>aluguel que sobe com a inflação</strong>, <strong>valorização</strong> e <strong>patrimônio real</strong>, que não depende da taxa de juros. Quando os juros caírem, a aplicação passa a render menos, e o aluguel continua.</p><!--/kt:m-->
-<!--kt:m:135--><p>Por isso muitos investidores combinam os dois: compram na planta, pagando ao longo da obra direto com a construtora, e deixam o restante do dinheiro aplicado até as chaves. Veja também <a class="inline" href="investir-em-imoveis-santa-maria.html">como investir em imóveis em Santa Maria</a>.</p><!--/kt:m--></div></details><!--/kt:vm-->
+  <!--kt:o:392-->
+  <!--kt:o:393--><!--kt:vm--><details class="vm"><summary>Ver mais</summary><div class="vm-b"><!--kt:m:392--><p>Com a Selic em 13,75% ao ano (Copom, novembro de 2026), a renda fixa paga bem. Mas o imóvel soma três coisas que a aplicação não tem: <strong>aluguel que sobe com a inflação</strong>, <strong>valorização</strong> e <strong>patrimônio real</strong>, que não depende da taxa de juros. Quando os juros caírem, a aplicação passa a render menos, e o aluguel continua.</p><!--/kt:m-->
+<!--kt:m:393--><p>Por isso muitos investidores combinam os dois: compram na planta, pagando ao longo da obra direto com a construtora, e deixam o restante do dinheiro aplicado até as chaves. Veja também <a class="inline" href="investir-em-imoveis-santa-maria.html">como investir em imóveis em Santa Maria</a>.</p><!--/kt:m--></div></details><!--/kt:vm-->
 
   <h2 id="litoral">E o <em>litoral?</em></h2>
   <p>Se o seu objetivo é ver o patrimônio crescer, o litoral de SC tem outra vocação: valorização. Veja os dois lados:</p>
-  <div class="kv kv-cmp"><a href="investir-em-imoveis-santa-maria.html"><small>Santa Maria</small><strong>Renda todo mês</strong><span>Aluguel em torno de 0,5% ao mês sobre o valor do imóvel, chegando perto de 1% nos melhores casos, com a demanda de quem estuda e trabalha na cidade, e entrada bem menor: o m² custa cerca de um terço do de Itapema.</span><u>Investir em Santa Maria →</u></a>
-  <a class="m" href="litoral-sc/investir-em-itapema-porto-belo.html"><small>Litoral de SC</small><strong>Patrimônio que cresce</strong><span>Valorização forte: o m² de Itapema subiu 108% em 5 anos, mais que o triplo da inflação, e o imóvel ainda pode render na temporada.</span><u>Investir no litoral →</u></a></div>
+  <!--kt:o:394--><!--kt:vm--><details class="vm"><summary>Ver mais</summary><div class="vm-b"><!--kt:m:394--><div class="kv kv-cmp"><a href="investir-em-imoveis-santa-maria.html"><small>Santa Maria</small><strong>Renda todo mês</strong><span>Aluguel em torno de 0,5% ao mês sobre o valor do imóvel, chegando perto de 1% nos melhores casos, com a demanda de quem estuda e trabalha na cidade, e entrada bem menor: o m² custa cerca de um terço do de Itapema.</span><u>Investir em Santa Maria →</u></a>
+  <a class="m" href="litoral-sc/investir-em-itapema-porto-belo.html"><small>Litoral de SC</small><strong>Patrimônio que cresce</strong><span>Valorização forte: o m² de Itapema subiu 108% em 5 anos, mais que o triplo da inflação, e o imóvel ainda pode render na temporada.</span><u>Investir no litoral →</u></a></div><!--/kt:m--></div></details><!--/kt:vm-->
+
   </article>
 
   <h2 class="rv" style="font-family:'Cormorant Garamond',serif;font-size:clamp(28px,3.4vw,40px);font-weight:300;margin:58px 0 10px">Perguntas <em>frequentes</em></h2>

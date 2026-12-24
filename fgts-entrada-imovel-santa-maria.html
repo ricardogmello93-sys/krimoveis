@@ -497,6 +497,13 @@ summary.faq-q::-webkit-details-marker{display:none}
 summary.faq-q::after{content:'+';color:var(--gold2);font-weight:300;font-size:22px;line-height:1;flex:none}
 details[open]>summary.faq-q::after{content:'–'}
 details.faq-item .faq-a{padding:0 0 20px}
+.art>h2:not(:first-of-type){margin-top:clamp(72px,9vw,112px)}
+.vm.vm-c{border-top:0;margin:20px 0 8px}
+.vm.vm-c>summary{border:1px solid var(--gold2);border-radius:999px;padding:15px 24px;letter-spacing:.12em}
+.vm.vm-c>summary::before{content:'→';font-size:16px}
+.vm.vm-c[open]>summary::before{content:'–'}
+.vm.vm-c[open]>summary{margin-bottom:18px}
+.vm-c .vm-b>*>h3:first-child{display:none}
 </style><!--kt:on-->
 </head>
 <body>
@@ -544,13 +551,15 @@ details.faq-item .faq-a{padding:0 0 20px}
   <article class="art">
   <div class="nv-ans"><span>Resposta rápida</span><p>Pode usar o FGTS quem soma <strong>pelo menos 3 anos de trabalho com FGTS</strong>, <strong>não tem financiamento ativo no SFH</strong> e <strong>não tem imóvel residencial na cidade onde mora ou trabalha</strong>. O imóvel precisa ser residencial urbano, para a sua moradia, com avaliação de até <strong>R$&nbsp;2,25 milhões</strong>.</p></div>
 
-  <h2 id="quem-pode">Quem pode <em>usar</em></h2>
-  <ul class="bullets">
+  <h2 id="quem-pode">Quem pode <em>usar</em></h2><!--kt:l--><p class="cl-lead">3 anos de FGTS e nenhum financiamento ativo no SFH. <b>São as regras principais.</b></p><!--/kt:l-->
+  <!--kt:o:201-->
+  <!--kt:o:202--><!--kt:vm--><details class="vm"><summary>Ver mais</summary><div class="vm-b"><!--kt:m:201--><ul class="bullets">
     <li><strong>3 anos de FGTS:</strong> somando todos os períodos, seguidos ou não, na mesma empresa ou em empresas diferentes.</li>
     <li><strong>Sem financiamento no SFH:</strong> não pode ter financiamento ativo pelo Sistema Financeiro de Habitação em nenhum lugar do Brasil.</li>
     <li><strong>Sem imóvel na cidade:</strong> não pode ser dono, possuidor, promitente comprador, usufrutuário ou cessionário de imóvel residencial urbano, pronto ou em obra, na cidade onde mora nem onde trabalha. A regra vale também para as cidades vizinhas que fazem divisa e as da mesma região metropolitana.</li>
-  </ul>
-  <div class="note"><p>Tem imóvel em outra cidade, longe de onde você mora e trabalha? Em muitos casos isso não impede o uso. A Kamila confere o seu caso antes de você contar com esse dinheiro.</p></div>
+  </ul><!--/kt:m-->
+<!--kt:m:202--><div class="note"><p>Tem imóvel em outra cidade, longe de onde você mora e trabalha? Em muitos casos isso não impede o uso. A Kamila confere o seu caso antes de você contar com esse dinheiro.</p></div><!--/kt:m--></div></details><!--/kt:vm-->
+
 
   <h2 id="qual-imovel">Em qual <em>imóvel</em></h2>
   <ul class="bullets">
@@ -560,13 +569,14 @@ details.faq-item .faq-a{padding:0 0 20px}
     <li>Registrado no cartório e sem impedimento à venda. No fim da obra, precisa estar em plenas condições de moradia.</li>
   </ul>
 
-  <h2 id="como-usar">Os jeitos <em>de usar</em></h2>
-  <div class="steps">
+  <h2 id="como-usar">Os jeitos <em>de usar</em></h2><!--kt:l--><p class="cl-lead">Na entrada ou nos depósitos futuros. <b>A Kamila mostra qual baixa mais a sua parcela.</b></p><!--/kt:l-->
+  <!--kt:o:203--><!--kt:vm--><details class="vm"><summary>Ver mais</summary><div class="vm-b"><!--kt:m:203--><div class="steps">
     <div class="step"><span class="step-num">1</span><div class="step-content"><span class="step-title">Na entrada</span><span class="step-desc">O saldo entra na hora do contrato, como parte do pagamento. Diminui o valor financiado e a parcela.</span></div></div>
     <div class="step"><span class="step-num">2</span><div class="step-content"><span class="step-title">Nos depósitos futuros</span><span class="step-desc">Na compra de imóvel residencial urbano, os depósitos que o empregador ainda vai fazer podem pagar parte da prestação. A adesão é feita no contrato.</span></div></div>
     <div class="step"><span class="step-num">3</span><div class="step-content"><span class="step-title">Em parte das parcelas</span><span class="step-desc">Durante o financiamento, o FGTS pode reduzir em até 80% o valor das prestações por 12 meses seguidos.</span></div></div>
     <div class="step"><span class="step-num">4</span><div class="step-content"><span class="step-title">Para abater ou quitar</span><span class="step-desc">O saldo pode amortizar ou quitar o saldo devedor do financiamento.</span></div></div>
-  </div>
+  </div><!--/kt:m--></div></details><!--/kt:vm-->
+
   <div class="cta-inline"><p><strong>Quer a conta feita para o seu caso?</strong> A Kamila simula com a sua renda e o seu FGTS, sem custo e sem compromisso.</p><div class="btn-group"><a href="https://wa.me/5555991346393?text=Ol%C3%A1%20Kamila!%20Vi%20a%20p%C3%A1gina%20do%20FGTS%20e%20quero%20saber%20quanto%20o%20meu%20FGTS%20ajuda%20na%20entrada." target="_blank" rel="noopener" class="sm-btn sm-btn-gold" data-corretor="Kamila" data-chame data-origem="novidade_fgts_meio"><span class="sm-dot"></span>Quero saber quanto o meu FGTS ajuda</a></div></div>
 
   <h2 id="nao-pode">O que o FGTS <em>não paga</em></h2>
@@ -578,9 +588,10 @@ details.faq-item .faq-a{padding:0 0 20px}
   </ul>
 
   <h2 id="documentos">Documentos</h2><!--kt:l--><p class="cl-lead">Identidade, extrato do FGTS, carteira de trabalho e Imposto de Renda. <b>A lista completa está no guia de documentos.</b></p><!--/kt:l-->
-  <!--kt:o:59--><!--kt:vm--><details class="vm"><summary>Ver mais</summary><div class="vm-b"><!--kt:m:59--><p>Documento de identidade, extrato da conta do FGTS, carteira de trabalho para comprovar o tempo de FGTS e a declaração de Imposto de Renda (do casal, se for casado ou em união estável). A lista completa para o financiamento está em <a class="inline" href="documentos-financiar-imovel-santa-maria.html">documentos para financiar</a>. No Minha Casa Minha Vida o FGTS também pode entrar: veja o <a class="inline" href="mcmv-santa-maria.html">guia do MCMV em Santa Maria</a>.</p><!--/kt:m--></div></details><!--/kt:vm-->
+  <!--kt:o:204-->
+  <!--kt:o:205--><!--kt:vm--><details class="vm"><summary>Ver mais</summary><div class="vm-b"><!--kt:m:204--><p>Documento de identidade, extrato da conta do FGTS, carteira de trabalho para comprovar o tempo de FGTS e a declaração de Imposto de Renda (do casal, se for casado ou em união estável). A lista completa para o financiamento está em <a class="inline" href="documentos-financiar-imovel-santa-maria.html">documentos para financiar</a>. No Minha Casa Minha Vida o FGTS também pode entrar: veja o <a class="inline" href="mcmv-santa-maria.html">guia do MCMV em Santa Maria</a>.</p><!--/kt:m-->
+<!--kt:m:205--><div class="nv-fontes"><p>Fontes</p><ul><li><a href="https://www.caixa.gov.br/voce/habitacao/paginas/utilizacao-fgts.aspx" target="_blank" rel="noopener">Caixa: FGTS para casa própria (condições)</a></li></ul></div><!--/kt:m--></div></details><!--/kt:vm-->
 
-  <div class="nv-fontes"><p>Fontes</p><ul><li><a href="https://www.caixa.gov.br/voce/habitacao/paginas/utilizacao-fgts.aspx" target="_blank" rel="noopener">Caixa: FGTS para casa própria (condições)</a></li></ul></div>
   </article>
 
   <!--nv:q--><div class="nv-q rv"><div class="nv-q-h"><p>Novidades do MCMV <em>e do financiamento</em></p><a href="novidades-mcmv-financiamento-santa-maria.html">Ver todas</a></div><ul class="nv-l"><li><a href="novos-tetos-juros-mcmv-santa-maria.html"><time datetime="2026-12-17">17/12/2026</time><b>Novos tetos e juros do MCMV</b><small>Teto de R$ 250 mil nas Faixas 1 e 2 em Santa Maria e juros menores em parte das Faixas 3 e 4. Aprovado em 17/12/2026.</small><i>→</i></a></li><li><a href="mcmv-2027-santa-maria.html"><time datetime="2026-12-16">16/12/2026</time><b>MCMV 2027</b><small>Novos tetos e juros aprovados em 17/12/2026, as faixas de renda e se vale esperar para comprar.</small><i>→</i></a></li><li><a href="faixa-4-mcmv-santa-maria.html"><time datetime="2026-12-16">16/12/2026</time><b>Faixa 4 do MCMV</b><small>Renda de R$ 9.600 a R$ 13 mil, imóvel até R$ 600 mil, juros de 9% ao ano para renda de até R$ 11,6 mil.</small><i>→</i></a></li></ul></div><!--/nv:q-->

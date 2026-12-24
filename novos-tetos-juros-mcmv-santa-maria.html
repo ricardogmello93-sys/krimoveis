@@ -499,6 +499,13 @@ summary.faq-q::-webkit-details-marker{display:none}
 summary.faq-q::after{content:'+';color:var(--gold2);font-weight:300;font-size:22px;line-height:1;flex:none}
 details[open]>summary.faq-q::after{content:'–'}
 details.faq-item .faq-a{padding:0 0 20px}
+.art>h2:not(:first-of-type){margin-top:clamp(72px,9vw,112px)}
+.vm.vm-c{border-top:0;margin:20px 0 8px}
+.vm.vm-c>summary{border:1px solid var(--gold2);border-radius:999px;padding:15px 24px;letter-spacing:.12em}
+.vm.vm-c>summary::before{content:'→';font-size:16px}
+.vm.vm-c[open]>summary::before{content:'–'}
+.vm.vm-c[open]>summary{margin-bottom:18px}
+.vm-c .vm-b>*>h3:first-child{display:none}
 </style><!--kt:on-->
 </head>
 <body>
@@ -546,14 +553,17 @@ details.faq-item .faq-a{padding:0 0 20px}
   <article class="art">
   <div class="nv-ans"><span>Resposta rápida</span><p>Em 17 de dezembro de 2026, o Conselho Curador do FGTS aprovou: <strong>teto maior nas Faixas 1 e 2</strong>, que em Santa Maria passa de R$&nbsp;235 mil para <strong>R$&nbsp;250 mil</strong>; na <strong>Faixa 3</strong>, para renda de R$&nbsp;5 mil a R$&nbsp;7,6 mil, juros de <strong>7,5% ao ano</strong> (eram 8,16%); na <strong>Faixa 4</strong>, para renda de até R$&nbsp;11,6 mil, juros de <strong>9% ao ano</strong> (eram 10%).</p></div>
 
-  <h2 id="o-que-mudou">O que <em>mudou</em></h2>
-  <ul class="bullets">
+  <h2 id="o-que-mudou">O que <em>mudou</em></h2><!--kt:l--><p class="cl-lead">Os tetos das Faixas 1 e 2 subiram em média 7%. <b>E os juros caíram em parte das Faixas 3 e 4.</b></p><!--/kt:l-->
+  <!--kt:o:366-->
+  <!--kt:o:367-->
+<!--kt:o:368-->
+  <!--kt:o:369--><!--kt:vm--><details class="vm"><summary>Ver mais</summary><div class="vm-b"><!--kt:m:366--><ul class="bullets">
     <li><strong>Faixas 1 e 2 (renda de até R$&nbsp;5 mil):</strong> os limites de valor do imóvel subiram em média 7%. O valor depende do tamanho e da classificação da cidade. O maior teto do país passou a R$&nbsp;290 mil, nas grandes metrópoles.</li>
     <li><strong>Faixa 3:</strong> a família com renda de R$&nbsp;5.000,01 a R$&nbsp;7.600 passa a pagar 7,5% ao ano, contra 8,16% antes. De R$&nbsp;7.600,01 a R$&nbsp;9.600, a taxa não mudou.</li>
     <li><strong>Faixa 4 (Classe Média):</strong> com renda de até R$&nbsp;11.600, a taxa cai de 10% para 9% ao ano. Acima disso, até R$&nbsp;13 mil, segue 10%.</li>
     <li><strong>O que não mudou:</strong> as faixas de renda, o teto da Faixa 3 (R$&nbsp;400 mil) e o da Faixa 4 (R$&nbsp;600 mil).</li>
-  </ul>
-  <div class="nv-tab" role="table" aria-label="Faixas do Minha Casa Minha Vida em Santa Maria">
+  </ul><!--/kt:m-->
+<!--kt:m:367--><div class="nv-tab" role="table" aria-label="Faixas do Minha Casa Minha Vida em Santa Maria">
   <div class="nv-tr nv-th" role="row"><span role="columnheader">Faixa</span><span role="columnheader">Renda familiar bruta</span><span role="columnheader">Imóvel em Santa Maria</span></div>
   <div class="nv-tr" role="row"><span role="cell"><b>1</b></span><span role="cell">até R$&nbsp;3.200</span><span role="cell">até R$&nbsp;235 mil hoje<small style="display:block;margin-top:3px;font-size:12.5px;color:#e2c77e">R$&nbsp;250 mil quando a Caixa aplicar · com subsídio</small></span></div>
   <div class="nv-tr" role="row"><span role="cell"><b>2</b></span><span role="cell">R$&nbsp;3.200,01 a R$&nbsp;5.000</span><span role="cell">até R$&nbsp;235 mil hoje<small style="display:block;margin-top:3px;font-size:12.5px;color:#e2c77e">R$&nbsp;250 mil quando a Caixa aplicar · com subsídio</small></span></div>
@@ -561,36 +571,40 @@ details.faq-item .faq-a{padding:0 0 20px}
   <div class="nv-tr" role="row"><span role="cell"><b>3</b></span><span role="cell">R$&nbsp;7.600,01 a R$&nbsp;9.600</span><span role="cell">até R$&nbsp;400 mil<small style="display:block;margin-top:3px;font-size:12.5px;color:#e2c77e">juros sem mudança</small></span></div>
   <div class="nv-tr" role="row"><span role="cell"><b>4</b></span><span role="cell">R$&nbsp;9.600,01 a R$&nbsp;11.600</span><span role="cell">até R$&nbsp;600 mil<small style="display:block;margin-top:3px;font-size:12.5px;color:#e2c77e">juros de 9% ao ano (eram 10%)</small></span></div>
   <div class="nv-tr" role="row"><span role="cell"><b>4</b></span><span role="cell">R$&nbsp;11.600,01 a R$&nbsp;13.000</span><span role="cell">até R$&nbsp;600 mil<small style="display:block;margin-top:3px;font-size:12.5px;color:#e2c77e">juros de 10% ao ano</small></span></div>
-</div>
-<p style="margin:-14px 0 26px;font-size:13.5px;line-height:1.55;color:rgba(244,242,238,.62)">Tetos das Faixas 1 e 2 e juros novos aprovados pelo Conselho Curador do FGTS em 17/12/2026. Passam a valer quando a Caixa aplicar nas contratações; até lá, a simulação pode sair pelas regras anteriores.</p>
-  <div class="note"><p>A taxa de 7% para a Faixa 3 que circula nas redes é a de quem tem FGTS nas regiões Norte e Nordeste, como diz a própria tabela divulgada. A taxa informada pelo Ministério do Trabalho é de 7,5% ao ano.</p></div>
+</div><!--/kt:m-->
+<!--kt:m:368--><p style="margin:-14px 0 26px;font-size:13.5px;line-height:1.55;color:rgba(244,242,238,.62)">Tetos das Faixas 1 e 2 e juros novos aprovados pelo Conselho Curador do FGTS em 17/12/2026. Passam a valer quando a Caixa aplicar nas contratações; até lá, a simulação pode sair pelas regras anteriores.</p><!--/kt:m-->
+<!--kt:m:369--><div class="note"><p>A taxa de 7% para a Faixa 3 que circula nas redes é a de quem tem FGTS nas regiões Norte e Nordeste, como diz a própria tabela divulgada. A taxa informada pelo Ministério do Trabalho é de 7,5% ao ano.</p></div><!--/kt:m--></div></details><!--/kt:vm-->
+
 
   <h2 id="santa-maria">O teto <em>em Santa Maria</em></h2><!--kt:l--><p class="cl-lead">Santa Maria é capital regional, com cerca de 270 mil habitantes. <b>O teto das Faixas 1 e 2 passa de R$ 235 mil para R$ 250 mil.</b></p><!--/kt:l-->
-  <!--kt:o:122-->
-  <!--kt:o:123--><!--kt:vm--><details class="vm"><summary>Ver mais</summary><div class="vm-b"><!--kt:m:122--><p>Na tabela aprovada pelo Conselho, o teto das Faixas 1 e 2 depende do número de habitantes e da classificação da cidade. Santa Maria tem cerca de 270 mil habitantes e é uma capital regional na classificação do IBGE. As capitais regionais de 100 mil a 300 mil habitantes passam de R$&nbsp;235 mil para <strong>R$&nbsp;250 mil</strong>, quando a Caixa aplicar.</p><!--/kt:m-->
-<!--kt:m:123--><p>Na prática, mais apartamentos de 2 dormitórios passam a caber nas Faixas 1 e 2, as únicas com subsídio. Quem olhou um imóvel que ficava um pouco acima do teto pode refazer a conta. A Caixa confirma o enquadramento de cada imóvel na análise, e a Kamila confere isso antes de você escolher. Veja os <a class="inline" href="apartamento-2-dormitorios-santa-maria.html">apartamentos de 2 dormitórios em Santa Maria</a>.</p><!--/kt:m--></div></details><!--/kt:vm-->
+  <!--kt:o:370-->
+  <!--kt:o:371--><!--kt:vm--><details class="vm"><summary>Ver mais</summary><div class="vm-b"><!--kt:m:370--><p>Na tabela aprovada pelo Conselho, o teto das Faixas 1 e 2 depende do número de habitantes e da classificação da cidade. Santa Maria tem cerca de 270 mil habitantes e é uma capital regional na classificação do IBGE. As capitais regionais de 100 mil a 300 mil habitantes passam de R$&nbsp;235 mil para <strong>R$&nbsp;250 mil</strong>, quando a Caixa aplicar.</p><!--/kt:m-->
+<!--kt:m:371--><p>Na prática, mais apartamentos de 2 dormitórios passam a caber nas Faixas 1 e 2, as únicas com subsídio. Quem olhou um imóvel que ficava um pouco acima do teto pode refazer a conta. A Caixa confirma o enquadramento de cada imóvel na análise, e a Kamila confere isso antes de você escolher. Veja os <a class="inline" href="apartamento-2-dormitorios-santa-maria.html">apartamentos de 2 dormitórios em Santa Maria</a>.</p><!--/kt:m--></div></details><!--/kt:vm-->
 
 
-  <h2 id="juros">Os juros novos <em>na prática</em></h2>
-  <p>Dois exemplos com a tabela SAC, que a Caixa usa na maioria dos contratos. Os valores são da primeira parcela, sem seguros e sem TR:</p>
-  <ul class="bullets">
+  <h2 id="juros">Os juros novos <em>na prática</em></h2><!--kt:l--><p class="cl-lead">Juros menores baixam a parcela. <b>E o mesmo salário passa a caber num financiamento maior.</b></p><!--/kt:l-->
+  <!--kt:o:372-->
+  <!--kt:o:373-->
+  <!--kt:o:374--><!--kt:vm--><details class="vm"><summary>Ver mais</summary><div class="vm-b"><!--kt:m:372--><p>Dois exemplos com a tabela SAC, que a Caixa usa na maioria dos contratos. Os valores são da primeira parcela, sem seguros e sem TR:</p><!--/kt:m-->
+<!--kt:m:373--><ul class="bullets">
     <li><strong>Faixa 3:</strong> financiar R$&nbsp;240 mil em 35 anos. A primeira parcela cai de cerca de R$&nbsp;2.203 para R$&nbsp;2.071, uns R$&nbsp;130 a menos por mês.</li>
     <li><strong>Faixa 4:</strong> imóvel de R$&nbsp;400 mil com 20% de entrada, financiando R$&nbsp;320 mil em 35 anos. A primeira parcela cai de cerca de R$&nbsp;3.429 para R$&nbsp;3.162, uns R$&nbsp;265 a menos por mês.</li>
-  </ul>
-  <!--kt:o:124--><!--kt:vm--><details class="vm"><summary>Ver mais</summary><div class="vm-b"><!--kt:m:124--><p>Parcela menor também ajuda a aprovar: o banco limita a parcela a uma parte da renda, então o mesmo salário passa a caber num financiamento um pouco maior.</p><!--/kt:m--></div></details><!--/kt:vm-->
+  </ul><!--/kt:m-->
+<!--kt:m:374--><p>Parcela menor também ajuda a aprovar: o banco limita a parcela a uma parte da renda, então o mesmo salário passa a caber num financiamento um pouco maior.</p><!--/kt:m--></div></details><!--/kt:vm-->
 
   <div class="cta-inline"><p><strong>Quer a conta feita para o seu caso?</strong> A Kamila simula com a sua renda e o seu FGTS, sem custo e sem compromisso.</p><div class="btn-group"><a href="https://wa.me/5555991346393?text=Ol%C3%A1%20Kamila!%20Vi%20a%20not%C3%ADcia%20dos%20novos%20juros%20do%20MCMV%20e%20quero%20saber%20quanto%20fica%20a%20minha%20parcela." target="_blank" rel="noopener" class="sm-btn sm-btn-gold" data-corretor="Kamila" data-chame data-origem="novidade_tetos_meio"><span class="sm-dot"></span>Quero a minha parcela nova</a></div></div>
 
   <h2 id="quando">Quando <em>começa a valer</em></h2><!--kt:l--><p class="cl-lead">Aprovado em 17/12/2026, ainda sem data nos bancos. <b>Esta página muda no dia em que valer.</b></p><!--/kt:l-->
-  <!--kt:o:125--><!--kt:vm--><details class="vm"><summary>Ver mais</summary><div class="vm-b"><!--kt:m:125--><p>A decisão saiu numa reunião extraordinária do Conselho Curador do FGTS em 17 de dezembro de 2026. O governo ainda não informou a data em que as novas condições chegam aos bancos. Até a Caixa aplicar, a simulação pode sair pelas regras anteriores. Esta página muda no dia em que isso acontecer.</p><!--/kt:m--></div></details><!--/kt:vm-->
+  <!--kt:o:375--><!--kt:vm--><details class="vm"><summary>Ver mais</summary><div class="vm-b"><!--kt:m:375--><p>A decisão saiu numa reunião extraordinária do Conselho Curador do FGTS em 17 de dezembro de 2026. O governo ainda não informou a data em que as novas condições chegam aos bancos. Até a Caixa aplicar, a simulação pode sair pelas regras anteriores. Esta página muda no dia em que isso acontecer.</p><!--/kt:m--></div></details><!--/kt:vm-->
 
 
   <h2 id="agora">O que fazer <em>agora</em></h2><!--kt:l--><p class="cl-lead">Adiante o que não depende da regra: documentos, FGTS e crédito. <b>Quando a Caixa aplicar, falta pouco para assinar.</b></p><!--/kt:l-->
-  <!--kt:o:126-->
-  <!--kt:o:127--><!--kt:vm--><details class="vm"><summary>Ver mais</summary><div class="vm-b"><!--kt:m:126--><p>Se a sua renda está entre R$&nbsp;5 mil e R$&nbsp;7,6 mil ou entre R$&nbsp;9,6 mil e R$&nbsp;11,6 mil, ou se o imóvel que você quer ficava um pouco acima do teto das Faixas 1 e 2, vale adiantar o que não depende da regra: documentos, <a class="inline" href="fgts-entrada-imovel-santa-maria.html">FGTS</a> e análise de crédito. Assim, quando a Caixa aplicar as condições novas, falta pouco para assinar. A Kamila faz a simulação hoje e refaz a conta pela regra nova.</p><!--/kt:m-->
-<!--kt:m:127--><p>Para entender o programa do começo, veja o <a class="inline" href="mcmv-santa-maria.html">guia do Minha Casa Minha Vida em Santa Maria</a> e a <a class="inline" href="faixa-4-mcmv-santa-maria.html">Faixa 4</a>.</p><!--/kt:m--></div></details><!--/kt:vm-->
+  <!--kt:o:376-->
+  <!--kt:o:377-->
+  <!--kt:o:378--><!--kt:vm--><details class="vm"><summary>Ver mais</summary><div class="vm-b"><!--kt:m:376--><p>Se a sua renda está entre R$&nbsp;5 mil e R$&nbsp;7,6 mil ou entre R$&nbsp;9,6 mil e R$&nbsp;11,6 mil, ou se o imóvel que você quer ficava um pouco acima do teto das Faixas 1 e 2, vale adiantar o que não depende da regra: documentos, <a class="inline" href="fgts-entrada-imovel-santa-maria.html">FGTS</a> e análise de crédito. Assim, quando a Caixa aplicar as condições novas, falta pouco para assinar. A Kamila faz a simulação hoje e refaz a conta pela regra nova.</p><!--/kt:m-->
+<!--kt:m:377--><p>Para entender o programa do começo, veja o <a class="inline" href="mcmv-santa-maria.html">guia do Minha Casa Minha Vida em Santa Maria</a> e a <a class="inline" href="faixa-4-mcmv-santa-maria.html">Faixa 4</a>.</p><!--/kt:m-->
+<!--kt:m:378--><div class="nv-fontes"><p>Fontes</p><ul><li><a href="https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/dezembro/conselho-curador-do-fgts-aprova-reducao-de-juros-e-ampliacao-dos-limites-de-financiamento-do-minha-casa-minha-vida" target="_blank" rel="noopener">Ministério do Trabalho e Emprego: Conselho Curador do FGTS aprova redução de juros e ampliação dos limites do MCMV (17/12/2026)</a></li><li><a href="https://www.ibge.gov.br/geociencias/organizacao-do-territorio/redes-e-fluxos-geograficos/15798-regioes-de-influencia-das-cidades.html" target="_blank" rel="noopener">IBGE: Regiões de Influência das Cidades (REGIC 2018)</a></li><li><a href="https://www.caixa.gov.br/voce/habitacao/minha-casa-minha-vida/Paginas/default.aspx" target="_blank" rel="noopener">Caixa: Minha Casa, Minha Vida</a></li></ul></div><!--/kt:m--></div></details><!--/kt:vm-->
 
-  <div class="nv-fontes"><p>Fontes</p><ul><li><a href="https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/dezembro/conselho-curador-do-fgts-aprova-reducao-de-juros-e-ampliacao-dos-limites-de-financiamento-do-minha-casa-minha-vida" target="_blank" rel="noopener">Ministério do Trabalho e Emprego: Conselho Curador do FGTS aprova redução de juros e ampliação dos limites do MCMV (17/12/2026)</a></li><li><a href="https://www.ibge.gov.br/geociencias/organizacao-do-territorio/redes-e-fluxos-geograficos/15798-regioes-de-influencia-das-cidades.html" target="_blank" rel="noopener">IBGE: Regiões de Influência das Cidades (REGIC 2018)</a></li><li><a href="https://www.caixa.gov.br/voce/habitacao/minha-casa-minha-vida/Paginas/default.aspx" target="_blank" rel="noopener">Caixa: Minha Casa, Minha Vida</a></li></ul></div>
   </article>
 
   <!--nv:q--><div class="nv-q rv"><div class="nv-q-h"><p>Novidades do MCMV <em>e do financiamento</em></p><a href="novidades-mcmv-financiamento-santa-maria.html">Ver todas</a></div><ul class="nv-l"><li><a href="mcmv-2027-santa-maria.html"><time datetime="2026-12-16">16/12/2026</time><b>MCMV 2027</b><small>Novos tetos e juros aprovados em 17/12/2026, as faixas de renda e se vale esperar para comprar.</small><i>→</i></a></li><li><a href="faixa-4-mcmv-santa-maria.html"><time datetime="2026-12-16">16/12/2026</time><b>Faixa 4 do MCMV</b><small>Renda de R$ 9.600 a R$ 13 mil, imóvel até R$ 600 mil, juros de 9% ao ano para renda de até R$ 11,6 mil.</small><i>→</i></a></li><li><a href="fgts-entrada-imovel-santa-maria.html"><time datetime="2026-12-16">16/12/2026</time><b>FGTS na entrada</b><small>Quem pode usar, em que imóvel e de quais jeitos: entrada, parte das parcelas ou para abater a dívida. As regras da Caixa.</small><i>→</i></a></li></ul></div><!--/nv:q-->

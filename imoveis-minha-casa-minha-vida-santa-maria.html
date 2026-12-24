@@ -531,6 +531,13 @@ summary.faq-q::-webkit-details-marker{display:none}
 summary.faq-q::after{content:'+';color:var(--gold2);font-weight:300;font-size:22px;line-height:1;flex:none}
 details[open]>summary.faq-q::after{content:'–'}
 details.faq-item .faq-a{padding:0 0 20px}
+.art>h2:not(:first-of-type){margin-top:clamp(72px,9vw,112px)}
+.vm.vm-c{border-top:0;margin:20px 0 8px}
+.vm.vm-c>summary{border:1px solid var(--gold2);border-radius:999px;padding:15px 24px;letter-spacing:.12em}
+.vm.vm-c>summary::before{content:'→';font-size:16px}
+.vm.vm-c[open]>summary::before{content:'–'}
+.vm.vm-c[open]>summary{margin-bottom:18px}
+.vm-c .vm-b>*>h3:first-child{display:none}
 </style><!--kt:on-->
 </head>
 <body>
@@ -564,7 +571,7 @@ details.faq-item .faq-a{padding:0 0 20px}
   <article class="art">
   <div class="nv-ans"><span>Resposta rápida</span><p>Em Santa Maria, o Minha Casa Minha Vida vale para imóvel de até <strong>R$&nbsp;235 mil nas Faixas 1 e 2</strong> (R$&nbsp;250 mil quando a Caixa aplicar o teto novo), <strong>R$&nbsp;400 mil na Faixa 3</strong> e <strong>R$&nbsp;600 mil na Faixa 4</strong>, para famílias com renda de até <strong>R$&nbsp;13 mil</strong>. A parcela costuma poder chegar a <strong>30% da renda</strong>. Faça a conta abaixo com a sua renda.</p></div>
   <h2 id="conta">Faça a conta <em>com a sua renda</em></h2>
-  <div class="cb" id="cb">
+  <!--kt:o:247--><!--kt:vm--><details class="vm vm-c"><summary>Fazer a conta</summary><div class="vm-b"><!--kt:m:247--><div class="cb" id="cb">
   <div class="cb-in">
     <label for="cbRenda">Renda bruta da família <small>(somando quem vai comprar junto)</small></label>
     <input id="cbRenda" inputmode="numeric" placeholder="R$&nbsp;4.000" autocomplete="off">
@@ -575,7 +582,8 @@ details.faq-item .faq-a{padding:0 0 20px}
   <div class="cb-go">
     <a class="sm-btn sm-btn-gold" id="cbWa" href="https://wa.me/5555991346393?text=Ol%C3%A1%20Kamila!%20Quero%20ver%20os%20im%C3%B3veis%20do%20Minha%20Casa%20Minha%20Vida%20que%20cabem%20na%20minha%20renda." target="_blank" rel="noopener" data-corretor="Kamila" data-chame data-origem="mcmv_cabe"><span class="sm-dot"></span><span id="cbWaT">Ver os imóveis que cabem</span></a>
   </div>
-</div>
+</div><!--/kt:m--></div></details><!--/kt:vm-->
+
   <!--mv:esp--><section class="esp" id="especialista" aria-labelledby="esp-t">
 <figure class="esp-f" style="margin:0"><img src="images/kamila-recorte.webp" alt="Kamila Xavier, corretora de imóveis e especialista em financiamento imobiliário em Santa Maria" width="900" height="1200" loading="lazy" decoding="async"><figcaption><b>Kamila Xavier</b>CRECI/RS 78710 · Engenheira civil</figcaption></figure>
 <div class="esp-b"><p class="esp-k">Especialista em financiamento imobiliário</p>
@@ -590,36 +598,42 @@ details.faq-item .faq-a{padding:0 0 20px}
 <blockquote class="esp-q">“Me auxiliaram em todo o processo, demonstrando conhecimento, capacidade e experiência.”<cite>Julio · avaliação 5 estrelas no Google</cite></blockquote>
 <div class="esp-c"><a class="sm-btn sm-btn-gold" href="https://wa.me/5555991346393?text=Ol%C3%A1%20Kamila!%20Quero%20ver%20os%20im%C3%B3veis%20do%20Minha%20Casa%20Minha%20Vida%20que%20cabem%20na%20minha%20renda." target="_blank" rel="noopener" data-corretor="Kamila" data-chame data-origem="especialista_cabe"><span class="sm-dot"></span>Quero simular com a Kamila</a></div>
 </section><!--/mv:esp--><h2 id="lista">Por que os imóveis <em>vêm pelo WhatsApp</em></h2><!--kt:l--><p class="cl-lead">O que entra no Minha Casa Minha Vida muda o tempo todo. <b>Por isso a Kamila confere antes e manda só o que cabe na sua conta.</b></p><!--/kt:l-->
-  <!--kt:o:79-->
-  <!--kt:o:80--><!--kt:vm--><details class="vm"><summary>Ver mais</summary><div class="vm-b"><!--kt:m:79--><p>O que entra no Minha Casa Minha Vida muda o tempo todo. Imóvel é vendido, o preço muda, e cada um tem a sua condição: se aceita FGTS, se passa na avaliação da Caixa, se a documentação está em dia. Uma lista parada no site ficaria velha rápido.</p><!--/kt:m-->
-<!--kt:m:80--><p>Por isso a Kamila confere antes e manda só o que cabe na sua conta. Ela trabalha em parceria com a Santa Imóveis e acompanha os lançamentos das construtoras de Santa Maria. E é engenheira civil, o que ajuda a olhar o imóvel além da foto.</p><!--/kt:m--></div></details><!--/kt:vm-->
-
-  <div class="cb-dif"><ul>
+  <!--kt:o:248-->
+  <!--kt:o:249-->
+  <!--kt:o:250--><!--kt:vm--><details class="vm"><summary>Ver mais</summary><div class="vm-b"><!--kt:m:248--><p>O que entra no Minha Casa Minha Vida muda o tempo todo. Imóvel é vendido, o preço muda, e cada um tem a sua condição: se aceita FGTS, se passa na avaliação da Caixa, se a documentação está em dia. Uma lista parada no site ficaria velha rápido.</p><!--/kt:m-->
+<!--kt:m:249--><p>Por isso a Kamila confere antes e manda só o que cabe na sua conta. Ela trabalha em parceria com a Santa Imóveis e acompanha os lançamentos das construtoras de Santa Maria. E é engenheira civil, o que ajuda a olhar o imóvel além da foto.</p><!--/kt:m-->
+<!--kt:m:250--><div class="cb-dif"><ul>
     <li><strong>Os imóveis que cabem na sua parcela</strong>, com fotos e endereço</li>
     <li><strong>A conta de cada um:</strong> entrada, FGTS e parcela</li>
     <li><strong>Se você tem direito a subsídio</strong>, depois da simulação na Caixa</li>
     <li><strong>O passo a passo até as chaves</strong>, com os documentos</li>
-  </ul></div>
-  <h2 id="faixas">Faixas e tetos <em>em Santa Maria</em></h2>
-  <div class="nv-tab" role="table" aria-label="Faixas do Minha Casa Minha Vida em Santa Maria">
+  </ul></div><!--/kt:m--></div></details><!--/kt:vm-->
+
+  <h2 id="faixas">Faixas e tetos <em>em Santa Maria</em></h2><!--kt:l--><p class="cl-lead">Quatro faixas, pela renda bruta da família. <b>Nas Faixas 1 e 2 tem subsídio; a Faixa 4 vai até R$ 600 mil.</b></p><!--/kt:l-->
+  <!--kt:o:251-->
+  <!--kt:o:252--><!--kt:vm--><details class="vm"><summary>Ver mais</summary><div class="vm-b"><!--kt:m:251--><div class="nv-tab" role="table" aria-label="Faixas do Minha Casa Minha Vida em Santa Maria">
     <div class="nv-tr nv-th" role="row"><span role="columnheader">Faixa</span><span role="columnheader">Renda familiar bruta</span><span role="columnheader">Imóvel em Santa Maria</span></div>
     <div class="nv-tr" role="row"><span role="cell"><b>1</b></span><span role="cell">até R$&nbsp;3.200</span><span role="cell">até R$&nbsp;235 mil hoje (R$&nbsp;250 mil quando a Caixa aplicar), com subsídio</span></div>
     <div class="nv-tr" role="row"><span role="cell"><b>2</b></span><span role="cell">R$&nbsp;3.200,01 a R$&nbsp;5.000</span><span role="cell">até R$&nbsp;235 mil hoje (R$&nbsp;250 mil quando a Caixa aplicar), com subsídio</span></div>
     <div class="nv-tr" role="row"><span role="cell"><b>3</b></span><span role="cell">R$&nbsp;5.000,01 a R$&nbsp;9.600</span><span role="cell">até R$&nbsp;400 mil</span></div>
     <div class="nv-tr" role="row"><span role="cell"><b>4</b></span><span role="cell">R$&nbsp;9.600,01 a R$&nbsp;13.000</span><span role="cell">até R$&nbsp;600 mil</span></div>
-  </div>
-  <p>Os tetos das Faixas 1 e 2 e os juros novos foram aprovados pelo Conselho Curador do FGTS em 17/12/2026 e passam a valer quando a Caixa aplicar. <a class="inline" href="novos-tetos-juros-mcmv-santa-maria.html">Veja o que mudou</a>. A renda é a bruta, somando todos que vão comprar juntos.</p>
-  <h2 id="tipo">Apartamento ou casa, <em>pronto ou na planta</em></h2>
-  <ul class="bullets">
+  </div><!--/kt:m-->
+<!--kt:m:252--><p>Os tetos das Faixas 1 e 2 e os juros novos foram aprovados pelo Conselho Curador do FGTS em 17/12/2026 e passam a valer quando a Caixa aplicar. <a class="inline" href="novos-tetos-juros-mcmv-santa-maria.html">Veja o que mudou</a>. A renda é a bruta, somando todos que vão comprar juntos.</p><!--/kt:m--></div></details><!--/kt:vm-->
+
+  <h2 id="tipo">Apartamento ou casa, <em>pronto ou na planta</em></h2><!--kt:l--><p class="cl-lead">Pronto, você se muda logo. <b>Na planta, paga parte direto com a construtora durante a obra.</b></p><!--/kt:l-->
+  <!--kt:o:253-->
+  <!--kt:o:254--><!--kt:vm--><details class="vm"><summary>Ver mais</summary><div class="vm-b"><!--kt:m:253--><ul class="bullets">
     <li><strong>Pronto:</strong> você financia e se muda logo depois da assinatura. A parcela do banco começa quando você já mora.</li>
     <li><strong>Na planta:</strong> o comum é pagar uma parte direto com a construtora durante a obra e financiar o saldo depois. <a class="inline" href="imoveis-na-planta-santa-maria.html">Veja como funciona</a>.</li>
     <li><strong>Casa ou apartamento:</strong> os dois entram, se o valor ficar dentro do teto da sua faixa e o imóvel passar na análise da Caixa.</li>
-  </ul>
-  <p>A Kamila diz qual caminho fecha melhor com a sua renda e com o seu prazo.</p>
-  <h2 id="sorteio">Esperando o sorteio <em>da prefeitura?</em></h2><!--kt:l--><p class="cl-lead">Sorteio é só da moradia subsidiada da Faixa 1. <b>Para comprar financiado, não tem fila.</b></p><!--/kt:l-->
-  <!--kt:o:81--><!--kt:vm--><details class="vm"><summary>Ver mais</summary><div class="vm-b"><!--kt:m:81--><p>Inscrição, sorteio e lista de contemplados são só das moradias subsidiadas da Faixa 1, feitas com a prefeitura. Para comprar com financiamento, nas Faixas 1 a 4, não tem fila nem sorteio: você escolhe o imóvel e a Caixa analisa o crédito. Muita gente que espera o sorteio já tem renda para comprar direto. <a class="inline" href="sorteio-ou-compra-mcmv-santa-maria.html">Veja a diferença</a>.</p><!--/kt:m--></div></details><!--/kt:vm-->
+  </ul><!--/kt:m-->
+<!--kt:m:254--><p>A Kamila diz qual caminho fecha melhor com a sua renda e com o seu prazo.</p><!--/kt:m--></div></details><!--/kt:vm-->
 
-  <div class="nv-fontes"><p>Fontes</p><ul><li><a href="https://www.caixa.gov.br/voce/habitacao/minha-casa-minha-vida/Paginas/default.aspx" target="_blank" rel="noopener">Caixa: Minha Casa, Minha Vida</a></li><li><a href="https://www.caixa.gov.br/voce/habitacao/paginas/utilizacao-fgts.aspx" target="_blank" rel="noopener">Caixa: FGTS para casa própria (condições)</a></li><li><a href="https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/dezembro/conselho-curador-do-fgts-aprova-reducao-de-juros-e-ampliacao-dos-limites-de-financiamento-do-minha-casa-minha-vida" target="_blank" rel="noopener">Ministério do Trabalho e Emprego: Conselho Curador do FGTS aprova redução de juros e ampliação dos limites do MCMV (17/12/2026)</a></li></ul></div>
+  <h2 id="sorteio">Esperando o sorteio <em>da prefeitura?</em></h2><!--kt:l--><p class="cl-lead">Sorteio é só da moradia subsidiada da Faixa 1. <b>Para comprar financiado, não tem fila.</b></p><!--/kt:l-->
+  <!--kt:o:255-->
+  <!--kt:o:256--><!--kt:vm--><details class="vm"><summary>Ver mais</summary><div class="vm-b"><!--kt:m:255--><p>Inscrição, sorteio e lista de contemplados são só das moradias subsidiadas da Faixa 1, feitas com a prefeitura. Para comprar com financiamento, nas Faixas 1 a 4, não tem fila nem sorteio: você escolhe o imóvel e a Caixa analisa o crédito. Muita gente que espera o sorteio já tem renda para comprar direto. <a class="inline" href="sorteio-ou-compra-mcmv-santa-maria.html">Veja a diferença</a>.</p><!--/kt:m-->
+<!--kt:m:256--><div class="nv-fontes"><p>Fontes</p><ul><li><a href="https://www.caixa.gov.br/voce/habitacao/minha-casa-minha-vida/Paginas/default.aspx" target="_blank" rel="noopener">Caixa: Minha Casa, Minha Vida</a></li><li><a href="https://www.caixa.gov.br/voce/habitacao/paginas/utilizacao-fgts.aspx" target="_blank" rel="noopener">Caixa: FGTS para casa própria (condições)</a></li><li><a href="https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/dezembro/conselho-curador-do-fgts-aprova-reducao-de-juros-e-ampliacao-dos-limites-de-financiamento-do-minha-casa-minha-vida" target="_blank" rel="noopener">Ministério do Trabalho e Emprego: Conselho Curador do FGTS aprova redução de juros e ampliação dos limites do MCMV (17/12/2026)</a></li></ul></div><!--/kt:m--></div></details><!--/kt:vm-->
+
   </article>
 
   <!--nv:q--><div class="nv-q rv"><div class="nv-q-h"><p>Novidades do MCMV <em>e do financiamento</em></p><a href="novidades-mcmv-financiamento-santa-maria.html">Ver todas</a></div><ul class="nv-l"><li><a href="novos-tetos-juros-mcmv-santa-maria.html"><time datetime="2026-12-17">17/12/2026</time><b>Novos tetos e juros do MCMV</b><small>Teto de R$ 250 mil nas Faixas 1 e 2 em Santa Maria e juros menores em parte das Faixas 3 e 4. Aprovado em 17/12/2026.</small><i>→</i></a></li><li><a href="mcmv-2027-santa-maria.html"><time datetime="2026-12-16">16/12/2026</time><b>MCMV 2027</b><small>Novos tetos e juros aprovados em 17/12/2026, as faixas de renda e se vale esperar para comprar.</small><i>→</i></a></li><li><a href="faixa-4-mcmv-santa-maria.html"><time datetime="2026-12-16">16/12/2026</time><b>Faixa 4 do MCMV</b><small>Renda de R$ 9.600 a R$ 13 mil, imóvel até R$ 600 mil, juros de 9% ao ano para renda de até R$ 11,6 mil.</small><i>→</i></a></li></ul></div><!--/nv:q-->
