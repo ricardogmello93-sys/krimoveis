@@ -228,15 +228,15 @@ fbq('track', 'PageView');
 .mv-who img{width:34px;height:34px;border-radius:50%;object-fit:cover;object-position:50% 20%;background:#f3eadb}
 .mv-who b{font-weight:600}.mv-who span span{color:#e2c77e}
 .esp{display:grid;grid-template-columns:190px 1fr;gap:20px 28px;align-items:center;margin:10px 0 40px;padding:30px;border-radius:24px;border:1px solid rgba(226,199,126,.35);background:linear-gradient(160deg,rgba(226,199,126,.09),rgba(157,147,237,.06) 60%,rgba(255,255,255,.02))}
-.esp-f{position:relative;border-radius:18px;overflow:hidden;aspect-ratio:4/5;background:linear-gradient(180deg,#f6efe1,#e9dcc0)}
-.esp-f img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 22%}
-.esp-f figcaption{position:absolute;left:10px;right:10px;bottom:10px;padding:9px 12px;border-radius:12px;background:rgba(11,9,28,.82);color:#f3eadb;font:400 12px/1.35 'DM Sans',system-ui,sans-serif}
-.esp-f figcaption b{display:block;font-size:13.5px;font-weight:600}
+.esp-f{position:relative;isolation:isolate;padding-top:6px}
+.esp-f img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 12%;-webkit-mask-image:linear-gradient(180deg,#000 72%,transparent 98%);mask-image:linear-gradient(180deg,#000 72%,transparent 98%)}
+.esp-f figcaption{position:static;margin-top:-6px;text-align:center;color:rgba(243,234,219,.72);font:400 12.5px/1.45 'DM Sans',system-ui,sans-serif}
+.esp-f figcaption b{display:block;font:400 19px/1.2 'Cormorant Garamond',Georgia,serif;color:#f3eadb;letter-spacing:.01em}
 .esp-k{margin:0 0 10px;font:500 11px/1 'DM Sans',system-ui,sans-serif;letter-spacing:.26em;text-transform:uppercase;color:#e2c77e}
 .esp h2{margin:0 0 12px!important;font-family:'Cormorant Garamond',Georgia,serif;font-weight:400;font-size:clamp(27px,3.2vw,36px);line-height:1.12}
 .esp-b>p{margin:0;font-size:15.5px;line-height:1.65;opacity:.92}
-.esp-l,.esp-q,.esp-c{grid-column:1/-1}.esp-l{list-style:none;margin:8px 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.esp-l li{padding:14px 16px;border-radius:14px;border:1px solid rgba(226,199,126,.2);background:rgba(255,255,255,.03);font-size:14px;line-height:1.5;opacity:.95}
+.esp-l,.esp-q,.esp-c{grid-column:1/-1}.esp-l{list-style:none;margin:8px 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:8px 36px}
+.esp-l li{padding:16px 0 4px;border-top:1px solid rgba(226,199,126,.28);font-size:14px;line-height:1.55;color:rgba(243,234,219,.78)}
 .esp-l b{display:block;margin-bottom:3px;color:#f3eadb;font-size:14.5px}
 .esp-q{margin:4px 0 0;padding:0 0 0 16px;border-left:2px solid #e2c77e;font:italic 400 19px/1.4 'Cormorant Garamond',Georgia,serif;color:#f3eadb}
 .esp-q cite{display:block;margin-top:6px;font:normal 500 12px/1.3 'DM Sans',system-ui,sans-serif;letter-spacing:.04em;color:rgba(243,234,219,.7)}
@@ -254,7 +254,7 @@ fbq('track', 'PageView');
 .mv-alem{margin:6px 0 34px;padding:18px 22px;border-radius:16px;border:1px solid rgba(157,147,237,.4);background:rgba(157,147,237,.07);font-size:15px;line-height:1.6}
 .mv-alem b{color:#f3eadb}.mv-alem a{color:#e2c77e;white-space:nowrap}
 .kx-fxr>a[data-chame],.kx-fxr .kr-chm-b{flex:1 1 220px}
-@media (max-width:760px){.esp{grid-template-columns:1fr;padding:22px 18px;gap:20px}.esp-f{max-width:200px;width:100%;margin:0 auto}.esp-f figcaption{font-size:11px;padding:7px 10px}.esp-f figcaption b{font-size:12.5px}.esp-k{font-size:10px;letter-spacing:.16em;text-align:center}.esp h2{text-align:center}.esp-b>p{font-size:15px;line-height:1.6}.esp-l{gap:8px}.esp-l li{padding:11px 14px;font-size:13.5px}.esp-l b{font-size:14px}.esp-q{font-size:17px}.kx-rr>a.kx-btn{display:flex;width:100%;text-align:center}.esp-l{grid-template-columns:1fr}
+@media (max-width:760px){.esp{grid-template-columns:1fr;padding:22px 18px;gap:20px}.esp-f{max-width:200px;width:100%;margin:0 auto}.esp-f figcaption{font-size:12px}.esp-k{font-size:10px;letter-spacing:.16em;text-align:center}.esp h2{text-align:center}.esp-b>p{font-size:15px;line-height:1.6}.esp-l{gap:8px}.esp-l li{padding:11px 14px;font-size:13.5px}.esp-l b{font-size:14px}.esp-q{font-size:17px}.kx-rr>a.kx-btn{display:flex;width:100%;text-align:center}.esp-l{grid-template-columns:1fr}
 .esp-c>a.sm-btn,.esp-c .kr-chm-b{display:flex!important;align-items:center;justify-content:center;text-align:center;box-sizing:border-box;width:100%!important;max-width:100%!important;min-height:58px;padding:10px 20px!important;line-height:1.3!important;font-size:12.5px!important;letter-spacing:.12em!important}
 .mv-emps{grid-template-columns:1fr 1fr;gap:10px}.mv-emps b{font-size:17px}.mv-emps div{padding:10px 12px 12px}.mv-emps span{font-size:12px}.mv-who{font-size:12.5px}}
 </style>
@@ -436,7 +436,7 @@ html.smn-lock{overflow:hidden}
       "name": "Quem pode participar do sorteio da Faixa 1?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Famílias com renda de até R$ 3.200 por mês, com Cadastro Único atualizado, sem imóvel residencial no país, sem financiamento habitacional ativo e sem benefício parecido nos últimos 10 anos."
+        "text": "Famílias com renda de até R$ 3.200 por mês, com Cadastro Único atualizado, sem imóvel residencial no país, sem financiamento habitacional ativo e sem benefício parecido nos últimos 10 anos. A inscrição é feita na prefeitura de Santa Maria, não com corretor."
       }
     }
   ]
@@ -519,7 +519,7 @@ details.faq-item .faq-a{padding:0 0 20px}
 
 <main class="g-wrap">
   <div class="byline"><img src="images/kamila-avatar.webp" alt="Kamila Xavier" width="50" height="50"><p>Por <strong>Kamila Xavier</strong>, corretora de imóveis em Santa Maria (CRECI/RS 78710)<br>Publicado em 16/12/2026</p></div>
-  <p class="lead">Muita gente procura "inscrição do Minha Casa Minha Vida" ou "lista de contemplados" achando que só assim consegue a casa. Existem dois caminhos diferentes no programa, e a maioria das famílias de Santa Maria que compra pelo MCMV não passa por sorteio nenhum.</p>
+  <p class="lead">Muita gente procura "inscrição do Minha Casa Minha Vida" ou "lista de contemplados" achando que só assim consegue a casa. Existem dois caminhos diferentes no programa, e a maioria das famílias de Santa Maria que compra pelo MCMV não passa por sorteio nenhum. Inscrição e sorteio são feitos na prefeitura, pelo Cadastro Único; a Kamila não faz inscrição. O atendimento dela é para quem vai comprar com financiamento.</p>
   <!--mv:esp--><section class="esp" id="especialista" aria-labelledby="esp-t">
 <figure class="esp-f" style="margin:0"><img src="images/kamila-recorte.webp" alt="Kamila Xavier, corretora de imóveis e especialista em financiamento imobiliário em Santa Maria" width="900" height="1200" loading="lazy" decoding="async"><figcaption><b>Kamila Xavier</b>CRECI/RS 78710 · Engenheira civil</figcaption></figure>
 <div class="esp-b"><p class="esp-k">Especialista em financiamento imobiliário</p>
@@ -543,7 +543,7 @@ details.faq-item .faq-a{padding:0 0 20px}
   <article class="art">
   <div class="nv-ans"><span>Resposta rápida</span><p><strong>Inscrição, sorteio e lista de contemplados</strong> são só das moradias subsidiadas da Faixa 1, para famílias com renda de até R$&nbsp;3.200, feitas com a prefeitura. Para <strong>comprar pelo Minha Casa Minha Vida com financiamento</strong>, nas Faixas 1 a 4, não há inscrição nem fila: você escolhe o imóvel e a Caixa analisa o crédito.</p></div>
 
-  <h2 id="dois-caminhos">Os dois <em>caminhos</em></h2><!--kt:l--><p class="cl-lead">Sorteio é da moradia subsidiada, para renda de até R$ 3.200. <b>A compra financiada vai até R$ 13 mil de renda.</b></p><!--/kt:l-->
+  <h2 id="dois-caminhos">Os dois <em>caminhos</em></h2><!--kt:l--><p class="cl-lead">Sorteio é da moradia subsidiada, com inscrição na prefeitura. <b>A Kamila atende só a compra com financiamento.</b></p><!--/kt:l-->
   <!--kt:o:395--><!--kt:vm--><details class="vm"><summary>Ver mais</summary><div class="vm-b"><!--kt:m:395--><div class="nv-tab nv-tab2" role="table" aria-label="Sorteio ou compra direta">
     <div class="nv-tr nv-th" role="row"><span role="columnheader"></span><span role="columnheader">Moradia subsidiada (Faixa 1)</span><span role="columnheader">Compra com financiamento</span></div>
     <div class="nv-tr" role="row"><span role="cell"><b>Renda</b></span><span role="cell">até R$&nbsp;3.200</span><span role="cell">até R$&nbsp;13 mil (Faixas 1 a 4)</span></div>
@@ -553,24 +553,25 @@ details.faq-item .faq-a{padding:0 0 20px}
   </div><!--/kt:m--></div></details><!--/kt:vm-->
 
 
-  <h2 id="sorteio">Moradia subsidiada da Faixa 1 <em>(com sorteio)</em></h2>
-  <p>São imóveis produzidos com recursos do governo federal para famílias com renda de até R$&nbsp;3.200 por mês. Pela página da Caixa, funciona assim:</p>
+  <h2 id="sorteio">Moradia subsidiada da Faixa 1 <em>(com sorteio)</em></h2><!--kt:l--><p class="cl-lead">Inscrição, Cadastro Único e lista de contemplados ficam com a prefeitura. <b>Dúvida sobre sorteio se resolve lá.</b></p><!--/kt:l-->
   <!--kt:o:396-->
-  <!--kt:o:397--><!--kt:vm--><details class="vm"><summary>Ver mais</summary><div class="vm-b"><!--kt:m:396--><ul class="bullets">
+  <!--kt:o:397-->
+  <!--kt:o:398--><!--kt:vm--><details class="vm"><summary>Ver mais</summary><div class="vm-b"><!--kt:m:396--><p>São imóveis produzidos com recursos do governo federal para famílias com renda de até R$&nbsp;3.200 por mês. Pela página da Caixa, funciona assim:</p><!--/kt:m-->
+<!--kt:m:397--><ul class="bullets">
     <li><strong>Inscrição:</strong> no Cadastro Habitacional da prefeitura (ou de entidade organizadora habilitada) e com o Cadastro Único atualizado, que é obrigatório.</li>
     <li><strong>Seleção:</strong> quando há imóveis disponíveis na cidade, a prefeitura envia a lista de candidatos à Caixa, que confere as regras. A prefeitura divulga a lista dos selecionados.</li>
     <li><strong>Pagamento:</strong> 60 parcelas sem juros, de no mínimo R$&nbsp;80. Quem recebe Bolsa Família ou BPC recebe o imóvel quitado.</li>
     <li><strong>Quem não pode:</strong> quem tem imóvel residencial em qualquer lugar do país, quem tem financiamento habitacional ativo ou quem já recebeu benefício parecido nos últimos 10 anos.</li>
     <li><strong>Regra do imóvel:</strong> é para morar. Vender, alugar ou ceder durante o contrato não é permitido.</li>
   </ul><!--/kt:m-->
-<!--kt:m:397--><p>Em Santa Maria, a inscrição e a lista de contemplados são com a prefeitura. Não há data fixa: depende de haver empreendimentos dessa modalidade na cidade.</p><!--/kt:m--></div></details><!--/kt:vm-->
+<!--kt:m:398--><p>Em Santa Maria, a inscrição e a lista de contemplados são com a prefeitura. Não há data fixa: depende de haver empreendimentos dessa modalidade na cidade.</p><!--/kt:m--></div></details><!--/kt:vm-->
 
 
   <h2 id="compra">Compra com financiamento <em>(sem fila)</em></h2><!--kt:l--><p class="cl-lead">É o caminho da maioria. <b>Você escolhe o imóvel e a Caixa analisa o crédito.</b></p><!--/kt:l-->
-  <!--kt:o:398-->
   <!--kt:o:399-->
-<!--kt:o:400--><!--kt:vm--><details class="vm"><summary>Ver mais</summary><div class="vm-b"><!--kt:m:398--><p>É o caminho da maioria. A família escolhe o imóvel dentro do teto da sua faixa, a Caixa analisa o crédito e enquadra pela renda. Nas Faixas 1 e 2 pode haver subsídio, e o FGTS pode entrar na entrada.</p><!--/kt:m-->
-<!--kt:m:399--><div class="nv-tab" role="table" aria-label="Faixas do Minha Casa Minha Vida em Santa Maria">
+  <!--kt:o:400-->
+<!--kt:o:401--><!--kt:vm--><details class="vm"><summary>Ver mais</summary><div class="vm-b"><!--kt:m:399--><p>É o caminho da maioria. A família escolhe o imóvel dentro do teto da sua faixa, a Caixa analisa o crédito e enquadra pela renda. Nas Faixas 1 e 2 pode haver subsídio, e o FGTS pode entrar na entrada.</p><!--/kt:m-->
+<!--kt:m:400--><div class="nv-tab" role="table" aria-label="Faixas do Minha Casa Minha Vida em Santa Maria">
   <div class="nv-tr nv-th" role="row"><span role="columnheader">Faixa</span><span role="columnheader">Renda familiar bruta</span><span role="columnheader">Imóvel em Santa Maria</span></div>
   <div class="nv-tr" role="row"><span role="cell"><b>1</b></span><span role="cell">até R$&nbsp;3.200</span><span role="cell">até R$&nbsp;235 mil hoje<small style="display:block;margin-top:3px;font-size:12.5px;color:#e2c77e">R$&nbsp;250 mil quando a Caixa aplicar · com subsídio</small></span></div>
   <div class="nv-tr" role="row"><span role="cell"><b>2</b></span><span role="cell">R$&nbsp;3.200,01 a R$&nbsp;5.000</span><span role="cell">até R$&nbsp;235 mil hoje<small style="display:block;margin-top:3px;font-size:12.5px;color:#e2c77e">R$&nbsp;250 mil quando a Caixa aplicar · com subsídio</small></span></div>
@@ -579,16 +580,16 @@ details.faq-item .faq-a{padding:0 0 20px}
   <div class="nv-tr" role="row"><span role="cell"><b>4</b></span><span role="cell">R$&nbsp;9.600,01 a R$&nbsp;11.600</span><span role="cell">até R$&nbsp;600 mil<small style="display:block;margin-top:3px;font-size:12.5px;color:#e2c77e">juros de 9% ao ano (eram 10%)</small></span></div>
   <div class="nv-tr" role="row"><span role="cell"><b>4</b></span><span role="cell">R$&nbsp;11.600,01 a R$&nbsp;13.000</span><span role="cell">até R$&nbsp;600 mil<small style="display:block;margin-top:3px;font-size:12.5px;color:#e2c77e">juros de 10% ao ano</small></span></div>
 </div><!--/kt:m-->
-<!--kt:m:400--><p style="margin:-14px 0 26px;font-size:13.5px;line-height:1.55;color:rgba(244,242,238,.62)">Tetos das Faixas 1 e 2 e juros novos aprovados pelo Conselho Curador do FGTS em 17/12/2026. Passam a valer quando a Caixa aplicar nas contratações; até lá, a simulação pode sair pelas regras anteriores.</p><!--/kt:m--></div></details><!--/kt:vm-->
+<!--kt:m:401--><p style="margin:-14px 0 26px;font-size:13.5px;line-height:1.55;color:rgba(244,242,238,.62)">Tetos das Faixas 1 e 2 e juros novos aprovados pelo Conselho Curador do FGTS em 17/12/2026. Passam a valer quando a Caixa aplicar nas contratações; até lá, a simulação pode sair pelas regras anteriores.</p><!--/kt:m--></div></details><!--/kt:vm-->
 
   <div class="cta-inline"><p><strong>Quer a conta feita para o seu caso?</strong> A Kamila simula com a sua renda e o seu FGTS, sem custo e sem compromisso.</p><div class="btn-group"><a href="https://wa.me/5555991346393?text=Ol%C3%A1%20Kamila!%20Vi%20a%20p%C3%A1gina%20sobre%20sorteio%20e%20quero%20simular%20a%20compra%20direta%20pelo%20Minha%20Casa%20Minha%20Vida." target="_blank" rel="noopener" class="sm-btn sm-btn-gold" data-corretor="Kamila" data-chame data-origem="novidade_sorteio_meio"><span class="sm-dot"></span>Quero simular a compra direta</a></div></div>
 
-  <h2 id="qual">Qual caminho <em>é o seu</em></h2><!--kt:l--><p class="cl-lead">Renda da família acima de R$ 3.200? <b>O caminho é a compra com financiamento.</b></p><!--/kt:l-->
-  <!--kt:o:401-->
+  <h2 id="qual">Qual caminho <em>é o seu</em></h2><!--kt:l--><p class="cl-lead">Renda da família acima de R$ 3.200? <b>O caminho é a compra com financiamento, e é aí que a Kamila ajuda.</b></p><!--/kt:l-->
   <!--kt:o:402-->
-  <!--kt:o:403--><!--kt:vm--><details class="vm"><summary>Ver mais</summary><div class="vm-b"><!--kt:m:401--><p>Se a renda da família passa de R$&nbsp;3.200, o caminho é a compra com financiamento. Se fica até R$&nbsp;3.200, os dois podem servir: dá para se inscrever na prefeitura e, ao mesmo tempo, simular a compra direta. Só que quem compra pelo financiamento passa a ter imóvel e deixa de poder participar do sorteio. Por isso vale fazer a conta antes.</p><!--/kt:m-->
-<!--kt:m:402--><p>A Kamila simula a compra direta e mostra a parcela. Para entender o programa todo, veja o <a class="inline" href="mcmv-santa-maria.html">guia do Minha Casa Minha Vida em Santa Maria</a>.</p><!--/kt:m-->
-<!--kt:m:403--><div class="nv-fontes"><p>Fontes</p><ul><li><a href="https://www.caixa.gov.br/voce/habitacao/minha-casa-minha-vida/faixa-i/Paginas/default.aspx" target="_blank" rel="noopener">Caixa: Minha Casa, Minha Vida Faixa I (moradias subsidiadas)</a></li><li><a href="https://www.caixa.gov.br/voce/habitacao/minha-casa-minha-vida/Paginas/default.aspx" target="_blank" rel="noopener">Caixa: Minha Casa, Minha Vida</a></li></ul></div><!--/kt:m--></div></details><!--/kt:vm-->
+  <!--kt:o:403-->
+  <!--kt:o:404--><!--kt:vm--><details class="vm"><summary>Ver mais</summary><div class="vm-b"><!--kt:m:402--><p>Se a renda da família passa de R$&nbsp;3.200, o caminho é a compra com financiamento. Se fica até R$&nbsp;3.200, os dois podem servir: dá para se inscrever na prefeitura e, ao mesmo tempo, simular a compra direta. Só que quem compra pelo financiamento passa a ter imóvel e deixa de poder participar do sorteio. Por isso vale fazer a conta antes.</p><!--/kt:m-->
+<!--kt:m:403--><p>A Kamila simula a compra direta e mostra a parcela. Para entender o programa todo, veja o <a class="inline" href="mcmv-santa-maria.html">guia do Minha Casa Minha Vida em Santa Maria</a>.</p><!--/kt:m-->
+<!--kt:m:404--><div class="nv-fontes"><p>Fontes</p><ul><li><a href="https://www.caixa.gov.br/voce/habitacao/minha-casa-minha-vida/faixa-i/Paginas/default.aspx" target="_blank" rel="noopener">Caixa: Minha Casa, Minha Vida Faixa I (moradias subsidiadas)</a></li><li><a href="https://www.caixa.gov.br/voce/habitacao/minha-casa-minha-vida/Paginas/default.aspx" target="_blank" rel="noopener">Caixa: Minha Casa, Minha Vida</a></li></ul></div><!--/kt:m--></div></details><!--/kt:vm-->
 
   </article>
 
@@ -597,7 +598,7 @@ details.faq-item .faq-a{padding:0 0 20px}
   <h2 class="rv" style="font-family:'Cormorant Garamond',serif;font-size:clamp(28px,3.4vw,40px);font-weight:300;margin:58px 0 10px">Perguntas <em>frequentes</em></h2>
   <details class="faq-item" data-kt><summary class="faq-q">Precisa de inscrição para comprar pelo Minha Casa Minha Vida?</summary><p class="faq-a">Para comprar com financiamento, não. Você escolhe o imóvel e a Caixa analisa o crédito. Inscrição e sorteio são das moradias subsidiadas da Faixa 1, com a prefeitura.</p></details>
   <details class="faq-item" data-kt><summary class="faq-q">Onde sai a lista de contemplados do MCMV em Santa Maria?</summary><p class="faq-a">Nas moradias subsidiadas da Faixa 1, a prefeitura envia os candidatos à Caixa, que confere as regras, e a prefeitura divulga a lista dos selecionados.</p></details>
-  <details class="faq-item" data-kt><summary class="faq-q">Quem pode participar do sorteio da Faixa 1?</summary><p class="faq-a">Famílias com renda de até R$ 3.200 por mês, com Cadastro Único atualizado, sem imóvel residencial no país, sem financiamento habitacional ativo e sem benefício parecido nos últimos 10 anos.</p></details>
+  <details class="faq-item" data-kt><summary class="faq-q">Quem pode participar do sorteio da Faixa 1?</summary><p class="faq-a">Famílias com renda de até R$ 3.200 por mês, com Cadastro Único atualizado, sem imóvel residencial no país, sem financiamento habitacional ativo e sem benefício parecido nos últimos 10 anos. A inscrição é feita na prefeitura de Santa Maria, não com corretor.</p></details>
 
   <div class="g-cta rv">
     <img src="images/santa-maria/sm-vista-cidade-md.webp" srcset="images/santa-maria/sm-vista-cidade-md.webp 900w, images/santa-maria/sm-vista-cidade.webp 1800w" sizes="(max-width: 820px) 100vw, 820px" alt="Vista de Santa Maria" loading="lazy" decoding="async">
