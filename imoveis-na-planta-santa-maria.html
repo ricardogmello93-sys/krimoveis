@@ -341,6 +341,9 @@ fbq('track', 'PageView');
 
 
 
+
+
+
 <style id="krsanta">
 .kr-pm{display:inline-flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:5px;margin-left:18px;padding:2px 0 2px 18px;border-left:1px solid rgba(201,168,76,.34);line-height:1;flex:none}
 .kr-pm small{font:500 8.5px/1 'DM Sans',system-ui,sans-serif;letter-spacing:2.2px;text-transform:uppercase;color:#d8cba6;opacity:.85}
@@ -384,7 +387,7 @@ html.smn-lock{overflow:hidden}
 .smn-home span{display:block;font-size:13px;color:rgba(244,242,238,.72);margin-top:2px}
 .smn-home em{display:inline-block;margin-top:6px;font-style:normal;font-size:9.5px;letter-spacing:1.6px;text-transform:uppercase;color:#14110a;background:#e2c77e;padding:3px 8px;border-radius:100px}
 .smn-h{margin:22px 0 8px;font-size:11px;letter-spacing:2.6px;text-transform:uppercase;color:#c4b8f7}
-.smn-gl{display:grid;gap:2px}
+.smn-gl{display:grid;gap:2px}.smn-b2{grid-template-columns:1fr 1fr}
 .smn-gl a{display:block;padding:10px 14px;border-radius:12px;border:1px solid transparent}
 .smn-gl a:hover{background:rgba(255,255,255,.05)}
 .smn-gl a.on{border-color:rgba(226,199,126,.6);background:rgba(226,199,126,.08)}
@@ -582,6 +585,14 @@ details.faq-item .faq-a{padding:0 0 20px}
   
   
   
+  
+  
+  
+  
+  
+  
+  
+  
   <div class="byline"><img src="images/kamila-avatar.webp" alt="Kamila Xavier" width="50" height="50"><p>Por <strong>Kamila Xavier</strong>, corretora de imóveis em Santa Maria (CRECI/RS 78710)<br>Atualizado em novembro de 2026</p></div>
   <p class="lead">Comprar na planta costuma ter preço de lançamento menor e condições de pagamento facilitadas durante a obra. Só compensa, porém, se a construtora e o contrato forem sólidos. Veja como funcionam as formas de pagar e o que avaliar antes de assinar.</p>
   <nav class="toc" aria-label="Neste guia"><span class="toc-title">Neste guia</span><ol>
@@ -604,13 +615,14 @@ details.faq-item .faq-a{padding:0 0 20px}
   
   
   <h2 id="como-funciona">Como funciona a <em>compra na planta</em></h2><!--kt:l--><p class="cl-lead">Você fecha com a construtora antes de o prédio ficar pronto. <b>O que muda de um lançamento para outro é como você paga.</b></p><!--/kt:l-->
-  <!--kt:o:257-->
-  <!--kt:o:258--><!--kt:vm--><details class="vm"><summary>Ver mais</summary><div class="vm-b"><!--kt:m:257--><p>Na compra na planta você fecha negócio com a construtora antes de o prédio ficar pronto. O que muda de um empreendimento para outro é <strong>como você paga e como financia</strong>: há lançamentos financiados pelo banco desde o início, outros com parcelamento direto com a construtora e outros com repasse bancário só na entrega. Mais abaixo explicamos cada caminho.</p><!--/kt:m-->
-<!--kt:m:258--><p>Alguns lançamentos têm unidades que se enquadram no <a class="inline" href="mcmv-santa-maria.html">Minha Casa Minha Vida</a>, dependendo do valor do imóvel e da sua renda familiar.</p><!--/kt:m--></div></details><!--/kt:vm-->
+  <!--kt:o:304-->
+  <!--kt:o:305--><!--kt:vm--><details class="vm"><summary>Ver mais</summary><div class="vm-b"><!--kt:m:304--><p>Na compra na planta você fecha negócio com a construtora antes de o prédio ficar pronto. O que muda de um empreendimento para outro é <strong>como você paga e como financia</strong>: há lançamentos financiados pelo banco desde o início, outros com parcelamento direto com a construtora e outros com repasse bancário só na entrega. Mais abaixo explicamos cada caminho.</p><!--/kt:m-->
+<!--kt:m:305--><p>Alguns lançamentos têm unidades que se enquadram no <a class="inline" href="mcmv-santa-maria.html">Minha Casa Minha Vida</a>, dependendo do valor do imóvel e da sua renda familiar.</p><!--/kt:m--></div></details><!--/kt:vm-->
+
 
 
   <h2 id="vantagens"><em>Vantagens</em> de comprar na planta</h2><!--kt:l--><p class="cl-lead">Preço de lançamento e pagamento em etapas. <b>A tabela costuma subir ao longo da obra.</b></p><!--/kt:l-->
-  <!--kt:o:259--><!--kt:vm--><details class="vm"><summary>Ver mais</summary><div class="vm-b"><!--kt:m:259--><ul class="bullets">
+  <!--kt:o:306--><!--kt:vm--><details class="vm"><summary>Ver mais</summary><div class="vm-b"><!--kt:m:306--><ul class="bullets">
     <li><strong>Preço de lançamento:</strong> em geral menor que o de um imóvel pronto equivalente, com tabela que costuma subir ao longo da obra.</li>
     <li><strong>Condições de pagamento:</strong> em vez de juntar tudo de uma vez, você paga em etapas durante a construção, e alguns empreendimentos podem ser financiados desde a planta.</li>
     <li><strong>Escolha da unidade:</strong> andar, posição solar e planta antes de as melhores unidades acabarem.</li>
@@ -619,32 +631,35 @@ details.faq-item .faq-a{padding:0 0 20px}
   </ul><!--/kt:m--></div></details><!--/kt:vm-->
 
 
+
   <h2 id="formas-pagamento">Três formas de <em>pagar e financiar</em> na planta</h2><!--kt:l--><p class="cl-lead">Banco desde a planta, direto com a construtora ou repasse na entrega. <b>Cada caminho pesa diferente no seu bolso.</b></p><!--/kt:l-->
-  <!--kt:o:260-->
-  <!--kt:o:261-->
-  <!--kt:o:262-->
-  <!--kt:o:263-->
-  <!--kt:o:264-->
-  <!--kt:o:265-->
-  <!--kt:o:266--><!--kt:vm--><details class="vm"><summary>Ver mais</summary><div class="vm-b"><!--kt:m:260--><h3>1. Financiamento bancário desde a planta</h3><!--/kt:m-->
-<!--kt:m:261--><p>Alguns empreendimentos têm parceria com a Caixa e podem ser financiados desde a planta. Você assina o financiamento no início e o banco libera o dinheiro à construtora conforme a obra avança. Durante a obra, em geral, você paga só os encargos sobre o valor já liberado, e a parcela cheia começa depois da entrega, conforme as regras do banco e do contrato. Isso só vale para empreendimentos aprovados pelo banco, e por isso conferimos antes de você se encantar por um projeto.</p><!--/kt:m-->
-<!--kt:m:262--><h3>2. Parcelamento direto com a construtora</h3><!--/kt:m-->
-<!--kt:m:263--><p>Aqui a própria construtora monta o fluxo de pagamento, sem banco no começo. Um exemplo comum em lançamentos de Santa Maria: <strong>10% de entrada, reforços anuais de 10% durante 3 ou 4 anos, 10% nas chaves e o restante dividido em 120 ou 132 parcelas mensais</strong>. Cada construtora tem o seu fluxo, e as parcelas costumam ser corrigidas por um índice previsto em contrato. Vale comparar o custo total desse parcelamento com o de um financiamento bancário.</p><!--/kt:m-->
-<!--kt:m:264--><h3>3. Entrada parcelada e repasse bancário na entrega</h3><!--/kt:m-->
-<!--kt:m:265--><p>Você paga a entrada à construtora durante a obra e, quando sai o habite-se, financia o saldo em um banco (repasse). Nessa modalidade, sua renda e seu crédito serão analisados no momento da entrega.</p><!--/kt:m-->
-<!--kt:m:266--><p>Em qualquer dos três caminhos, o <strong>FGTS</strong> pode ser usado em muitos casos, conforme as regras do banco e do contrato. Para entender juros, requisitos e modalidades, veja nosso guia de <a class="inline" href="financiamento-santa-maria.html">financiamento imobiliário em Santa Maria</a>.</p><!--/kt:m--></div></details><!--/kt:vm-->
+  <!--kt:o:307-->
+  <!--kt:o:308-->
+  <!--kt:o:309-->
+  <!--kt:o:310-->
+  <!--kt:o:311-->
+  <!--kt:o:312-->
+  <!--kt:o:313--><!--kt:vm--><details class="vm"><summary>Ver mais</summary><div class="vm-b"><!--kt:m:307--><h3>1. Financiamento bancário desde a planta</h3><!--/kt:m-->
+<!--kt:m:308--><p>Alguns empreendimentos têm parceria com a Caixa e podem ser financiados desde a planta. Você assina o financiamento no início e o banco libera o dinheiro à construtora conforme a obra avança. Durante a obra, em geral, você paga só os encargos sobre o valor já liberado, e a parcela cheia começa depois da entrega, conforme as regras do banco e do contrato. Isso só vale para empreendimentos aprovados pelo banco, e por isso conferimos antes de você se encantar por um projeto.</p><!--/kt:m-->
+<!--kt:m:309--><h3>2. Parcelamento direto com a construtora</h3><!--/kt:m-->
+<!--kt:m:310--><p>Aqui a própria construtora monta o fluxo de pagamento, sem banco no começo. Um exemplo comum em lançamentos de Santa Maria: <strong>10% de entrada, reforços anuais de 10% durante 3 ou 4 anos, 10% nas chaves e o restante dividido em 120 ou 132 parcelas mensais</strong>. Cada construtora tem o seu fluxo, e as parcelas costumam ser corrigidas por um índice previsto em contrato. Vale comparar o custo total desse parcelamento com o de um financiamento bancário.</p><!--/kt:m-->
+<!--kt:m:311--><h3>3. Entrada parcelada e repasse bancário na entrega</h3><!--/kt:m-->
+<!--kt:m:312--><p>Você paga a entrada à construtora durante a obra e, quando sai o habite-se, financia o saldo em um banco (repasse). Nessa modalidade, sua renda e seu crédito serão analisados no momento da entrega.</p><!--/kt:m-->
+<!--kt:m:313--><p>Em qualquer dos três caminhos, o <strong>FGTS</strong> pode ser usado em muitos casos, conforme as regras do banco e do contrato. Para entender juros, requisitos e modalidades, veja nosso guia de <a class="inline" href="financiamento-santa-maria.html">financiamento imobiliário em Santa Maria</a>.</p><!--/kt:m--></div></details><!--/kt:vm-->
+
 
 
   <h2 id="riscos">Os <em>riscos</em> que pouca gente conta</h2><!--kt:l--><p class="cl-lead">Atraso na entrega e correção das parcelas. <b>Os riscos que pouca gente conta.</b></p><!--/kt:l-->
-  <!--kt:o:267-->
-  <!--kt:o:268--><!--kt:vm--><details class="vm"><summary>Ver mais</summary><div class="vm-b"><!--kt:m:267--><ul class="bullets">
+  <!--kt:o:314-->
+  <!--kt:o:315--><!--kt:vm--><details class="vm"><summary>Ver mais</summary><div class="vm-b"><!--kt:m:314--><ul class="bullets">
     <li><strong>Atraso na entrega:</strong> muitos contratos preveem uma tolerância de até 180 dias além do prazo. Passado esse período, a lei dá direitos ao comprador (veja as perguntas frequentes).</li>
     <li><strong>Correção das parcelas:</strong> durante a obra, as parcelas normalmente são corrigidas por um índice da construção civil (como o INCC). O valor total final sobe.</li>
     <li><strong>Aprovação na entrega:</strong> quando o saldo é financiado só no repasse, o banco analisa sua renda e seu crédito de novo. Se algo mudou nesse meio tempo, o financiamento pode ser negado.</li>
     <li><strong>Diferença do prometido:</strong> acabamentos do memorial descritivo podem ser diferentes do apartamento decorado.</li>
     <li><strong>Construtora frágil:</strong> o risco mais sério. Obra parada é o pior cenário.</li>
   </ul><!--/kt:m-->
-<!--kt:m:268--><div class="note"><p>Por isso a escolha da construtora pesa mais do que o desconto de lançamento.</p></div><!--/kt:m--></div></details><!--/kt:vm-->
+<!--kt:m:315--><div class="note"><p>Por isso a escolha da construtora pesa mais do que o desconto de lançamento.</p></div><!--/kt:m--></div></details><!--/kt:vm-->
+
 
   <div class="cta-inline">
     <p><strong>Quer ver isso aplicado ao seu caso?</strong> Fale com a gente. É gratuito e sem compromisso.</p>
@@ -654,7 +669,7 @@ details.faq-item .faq-a{padding:0 0 20px}
   </div>
 
   <h2 id="checklist">Checklist <em>antes de assinar</em></h2><!--kt:l--><p class="cl-lead">Comece pelo histórico da construtora e pelo registro da incorporação. <b>O checklist completo antes de assinar.</b></p><!--/kt:l-->
-  <!--kt:o:269--><!--kt:vm--><details class="vm"><summary>Ver mais</summary><div class="vm-b"><!--kt:m:269--><div class="steps">
+  <!--kt:o:316--><!--kt:vm--><details class="vm"><summary>Ver mais</summary><div class="vm-b"><!--kt:m:316--><div class="steps">
     <div class="step"><span class="step-num">1</span><div class="step-content"><span class="step-title">Pesquise o histórico da construtora</span><span class="step-desc">Obras entregues, prazos cumpridos, reclamações e a opinião de quem já comprou. Visite um empreendimento entregue, se possível.</span></div></div>
     <div class="step"><span class="step-num">2</span><div class="step-content"><span class="step-title">Confira o registro da incorporação</span><span class="step-desc">Antes de vender, a incorporadora deve registrar o empreendimento no Registro de Imóveis. Peça o número do registro e confirme na matrícula.</span></div></div>
     <div class="step"><span class="step-num">3</span><div class="step-content"><span class="step-title">Verifique o patrimônio de afetação</span><span class="step-desc">Quando a obra é submetida a esse regime, o dinheiro dos compradores fica separado do restante do patrimônio da construtora, o que aumenta a proteção.</span></div></div>
@@ -664,35 +679,39 @@ details.faq-item .faq-a{padding:0 0 20px}
   </div><!--/kt:m--></div></details><!--/kt:vm-->
 
 
+
   <h2 id="estrategia">A estratégia do investidor: <em>na obra você paga, depois o inquilino paga</em></h2><!--kt:l--><p class="cl-lead">Na obra você paga; depois da entrega, o aluguel ajuda nas parcelas. <b>Só vale se a conta fechar.</b></p><!--/kt:l-->
-  <!--kt:o:270-->
-  <!--kt:o:271-->
-  <!--kt:o:272-->
-  <!--kt:o:273-->
-  <!--kt:o:274--><!--kt:vm--><details class="vm"><summary>Ver mais</summary><div class="vm-b"><!--kt:m:270--><p>Muitos investidores usam a compra na planta de forma planejada: durante a obra, quem paga é o comprador, no fluxo combinado. Depois da entrega, o imóvel pode ser alugado, e o aluguel ajuda a cobrir as parcelas que restam, seja a do banco ou as 120 ou 132 parcelas do fluxo direto com a construtora.</p><!--/kt:m-->
-<!--kt:m:271--><p>A estratégia só funciona se a conta fechar. Antes de decidir, confira:</p><!--/kt:m-->
-<!--kt:m:272--><ul class="bullets">
+  <!--kt:o:317-->
+  <!--kt:o:318-->
+  <!--kt:o:319-->
+  <!--kt:o:320-->
+  <!--kt:o:321--><!--kt:vm--><details class="vm"><summary>Ver mais</summary><div class="vm-b"><!--kt:m:317--><p>Muitos investidores usam a compra na planta de forma planejada: durante a obra, quem paga é o comprador, no fluxo combinado. Depois da entrega, o imóvel pode ser alugado, e o aluguel ajuda a cobrir as parcelas que restam, seja a do banco ou as 120 ou 132 parcelas do fluxo direto com a construtora.</p><!--/kt:m-->
+<!--kt:m:318--><p>A estratégia só funciona se a conta fechar. Antes de decidir, confira:</p><!--/kt:m-->
+<!--kt:m:319--><ul class="bullets">
     <li>O aluguel esperado de um imóvel pronto semelhante, na mesma região, comparado com a parcela que você vai pagar.</li>
     <li>Vacância (meses sem inquilino), condomínio, IPTU e imposto sobre o aluguel.</li>
     <li>A correção das parcelas até o final do pagamento.</li>
     <li>Se você tem fôlego para pagar a entrada e os reforços durante a obra.</li>
   </ul><!--/kt:m-->
-<!--kt:m:273--><div class="note"><p>Valorização é possível, mas não é garantida. Ninguém deve comprar contando apenas com o aluguel de um imóvel que ainda não existe.</p></div><!--/kt:m-->
-<!--kt:m:274--><p>Regiões com alta procura por locação, como o <a class="inline" href="imoveis-centro-santa-maria.html">Centro, perto da UFN</a>, costumam ser as mais avaliadas para essa estratégia. Veja mais em <a class="inline" href="investir-em-imoveis-santa-maria.html">investir em imóveis em Santa Maria</a>.</p><!--/kt:m--></div></details><!--/kt:vm-->
+<!--kt:m:320--><div class="note"><p>Valorização é possível, mas não é garantida. Ninguém deve comprar contando apenas com o aluguel de um imóvel que ainda não existe.</p></div><!--/kt:m-->
+<!--kt:m:321--><p>Regiões com alta procura por locação, como o <a class="inline" href="imoveis-centro-santa-maria.html">Centro, perto da UFN</a>, costumam ser as mais avaliadas para essa estratégia. Veja mais em <a class="inline" href="investir-em-imoveis-santa-maria.html">investir em imóveis em Santa Maria</a>.</p><!--/kt:m--></div></details><!--/kt:vm-->
+
 
 
   <h2 id="para-quem">Para quem <em>faz sentido</em></h2><!--kt:l--><p class="cl-lead">Quem pode esperar de 2 a 3 anos pela entrega. <b>E quer parcelar a entrada nesse período.</b></p><!--/kt:l-->
-  <!--kt:o:275-->
-  <!--kt:o:276--><!--kt:vm--><details class="vm"><summary>Ver mais</summary><div class="vm-b"><!--kt:m:275--><ul class="bullets">
+  <!--kt:o:322-->
+  <!--kt:o:323--><!--kt:vm--><details class="vm"><summary>Ver mais</summary><div class="vm-b"><!--kt:m:322--><ul class="bullets">
     <li>Quem pode esperar de 2 a 3 anos pela entrega e quer parcelar a entrada nesse período.</li>
     <li>Quem quer investir e conta com valorização até a entrega (veja <a class="inline" href="investir-em-imoveis-santa-maria.html">investir em imóveis em Santa Maria</a>).</li>
     <li>Quem valoriza imóvel novo, com garantia de obra e sem reforma.</li>
   </ul><!--/kt:m-->
-<!--kt:m:276--><p>Se você precisa mudar em menos de um ano, um imóvel pronto costuma ser a escolha mais segura.</p><!--/kt:m--></div></details><!--/kt:vm-->
+<!--kt:m:323--><p>Se você precisa mudar em menos de um ano, um imóvel pronto costuma ser a escolha mais segura.</p><!--/kt:m--></div></details><!--/kt:vm-->
+
 
 
   <h2 id="como-ajudamos">Como a <em>Kamila</em> ajuda</h2><!--kt:l--><p class="cl-lead">A Kamila compara os lançamentos e negocia com as construtoras. <b>E simula a entrega antes de você assinar.</b></p><!--/kt:l-->
-  <!--kt:o:277--><!--kt:vm--><details class="vm"><summary>Ver mais</summary><div class="vm-b"><!--kt:m:277--><p>A Kamila compara os lançamentos de Santa Maria, negocia condições com as construtoras e acompanha você até o repasse. Com a formação de engenheira civil, ela avalia o que está sendo prometido no memorial e na planta, e simula o financiamento da entrega antes de você assinar, para não ter surpresa no final.</p><!--/kt:m--></div></details><!--/kt:vm-->
+  <!--kt:o:324--><!--kt:vm--><details class="vm"><summary>Ver mais</summary><div class="vm-b"><!--kt:m:324--><p>A Kamila compara os lançamentos de Santa Maria, negocia condições com as construtoras e acompanha você até o repasse. Com a formação de engenheira civil, ela avalia o que está sendo prometido no memorial e na planta, e simula o financiamento da entrega antes de você assinar, para não ter surpresa no final.</p><!--/kt:m--></div></details><!--/kt:vm-->
+
 
 
   
@@ -767,7 +786,7 @@ details.faq-item .faq-a{padding:0 0 20px}
     <div class="smn-top"><span>Menu</span><button type="button" class="smn-x" aria-label="Fechar menu">×</button></div>
     <a class="smn-home" href="santa-maria/"><strong>Santa Maria</strong><span>Lançamentos, prontos, casas, mapa e simulador</span></a>
     <p class="smn-h">Comprar</p><div class="smn-gl"><a href="imoveis-na-planta-santa-maria.html" class="on"><b>Na planta</b><span>Lançamentos em Santa Maria</span></a><a href="santa-maria/#prontos"><b>Prontos</b><span>Prontos para morar</span></a><a href="mcmv-santa-maria.html"><b>MCMV</b><span>Minha Casa Minha Vida</span></a><a href="casas-santa-maria.html"><b>Casas</b><span>Casas e condomínios fechados</span></a><a href="terreno-lote-santa-maria.html"><b>Terrenos</b><span>Terrenos e lotes</span></a><a href="apartamento-2-dormitorios-santa-maria.html"><b>Apartamentos</b><span>Apartamento de 2 dormitórios</span></a></div>
-    <p class="smn-h">Bairros</p><div class="smn-gl"><a href="imoveis-camobi-santa-maria.html"><b>Camobi</b><span>Imóveis em Camobi, perto da UFSM</span></a><a href="imoveis-centro-santa-maria.html"><b>Centro</b><span>Imóveis no Centro</span></a></div>
+    <p class="smn-h">Bairros</p><div class="smn-gl smn-b2"><a href="imoveis-camobi-santa-maria.html"><b>Camobi</b><span>Imóveis perto da UFSM</span></a><a href="imoveis-centro-santa-maria.html"><b>Centro</b><span>Imóveis no Centro</span></a><a href="imoveis-dores-santa-maria.html"><b>Dores</b><span>Imóveis e preços</span></a><a href="imoveis-medianeira-santa-maria.html"><b>Medianeira</b><span>Imóveis e preços</span></a><a href="imoveis-fatima-santa-maria.html"><b>Fátima</b><span>Imóveis e preços</span></a><a href="imoveis-rosario-santa-maria.html"><b>Rosário</b><span>Imóveis e preços</span></a><a href="imoveis-bonfim-santa-maria.html"><b>Bonfim</b><span>Imóveis e preços</span></a><a href="imoveis-pinheiro-machado-santa-maria.html"><b>Pinheiro Machado</b><span>Imóveis e preços</span></a></div>
     <p class="smn-h">Simulador e guias</p><div class="smn-gl"><a href="simulador-financiamento-santa-maria.html"><b>Simulador</b><span>Simule financiamento ou pagamento direto</span></a><a href="imoveis-minha-casa-minha-vida-santa-maria.html"><b>Imóveis do MCMV</b><span>O que cabe na sua renda</span></a><a href="financiamento-santa-maria.html"><b>Financiamento</b><span>Financiamento e FGTS em Santa Maria</span></a><a href="documentos-financiar-imovel-santa-maria.html"><b>Documentos</b><span>Documentos para financiar</span></a><a href="novidades-mcmv-financiamento-santa-maria.html"><b>Novidades</b><span>MCMV e financiamento: o que mudou</span></a><a href="aluguel-ou-financiamento-santa-maria.html"><b>Aluguel</b><span>Sair do aluguel: vale a pena?</span></a><a href="bairros-santa-maria-onde-morar.html"><b>Onde morar</b><span>Bairros de Santa Maria por perfil</span></a><a href="imoveis-para-militares-santa-maria.html"><b>Militares</b><span>Imóveis para militares</span></a><a href="investir-em-imoveis-santa-maria.html"><b>Investir</b><span>Investir em imóveis em Santa Maria</span></a><a href="comprar-imovel-santa-maria-morando-fora.html"><b>Outra cidade</b><span>Comprar morando fora</span></a><a href="vender-imovel-santa-maria.html"><b>Vender</b><span>Vender ou avaliar seu imóvel</span></a></div>
     <p class="smn-h">Outra região</p><div class="smn-gl"><a href="litoral-sc/" class="sc"><b>Litoral SC</b><span>Itapema e Porto Belo com o Ricardo</span></a></div>
     <a class="smn-wa" href="https://wa.me/5555991346393?text=Ol%C3%A1%20Kamila!%20Vim%20pelo%20site%20e%20quero%20ver%20im%C3%B3veis%20em%20Santa%20Maria." target="_blank" rel="noopener" data-corretor="Kamila" data-origem="sm_menu"><span class="smn-dot"></span>Falar com Kamila Xavier</a>
